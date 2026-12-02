@@ -112,6 +112,9 @@ def asked_for(req) -> dict[str, int]:
     return {k: int(v) for k, v in (getattr(req, "required_subs", None) or {}).items() if int(v) > 0}
 
 
+UNRAVELING_ID = 24132  # epic sublimation: critical mastery becomes elemental mastery
+
+
 def usable(req, focus: list[str]) -> list[Family]:
     """Families the builder may use for this request."""
     banned = {b.lower() for b in (getattr(req, "banned_subs", None) or [])}
@@ -133,6 +136,13 @@ def usable(req, focus: list[str]) -> list[Family]:
             continue  # Blood Carapace: only when a berserk player said they need it
         if f.condition == "hp_above_90" and "berserk" in focus:
             continue  # berserk mastery wants HP below 50%: "HP above 90%" sublimations work against it
+        if f.condition == "no_secondary":
+            # "if secondary masteries are <= 0": not for a player who asked for melee / distance / rear / berserk,
+            # and critical mastery only goes to 0 with Unraveling (it turns it into elemental mastery)
+            if any(x in focus for x in ("melee", "distance", "rear", "berserk")):
+                continue
+            if "crit" in focus and getattr(req, "epic_sublimation", None) != UNRAVELING_ID:
+                continue
         if f.condition == "hp_below_50" and "berserk" not in focus:
             continue  # "when HP < 50%" only makes sense for a berserk build
         if f.condition == "hp_above_90" and getattr(req, "full_hp", True) is False:

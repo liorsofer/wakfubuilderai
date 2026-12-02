@@ -11,7 +11,8 @@ const ICON_URLS = (gfx) => [
 const ELEMENTS = ["fire", "water", "earth", "air"];
 const SECONDARIES = ["melee", "distance", "rear", "berserk", "crit"];
 const GOALS = [
-  ["min_crit", "crit", 0, 100],
+  ["min_crit", "critMinGoal", 0, 100],
+  ["max_crit", "critMaxGoal", 0, 100],
   ["min_res", "res", 0, 90],
   ["min_ap", "ap", 0, 20],
   ["min_mp", "mp", 0, 12],
@@ -27,7 +28,7 @@ const GOALS = [
 const T = {
   en: {
     character: "Character", class: "Class", level: "Level", elements: "Elements", secondary: "Secondary masteries", goals: "Goals",
-    epicSub: "Epic sublimation", relicSub: "Relic sublimation", none: "None", excludeShop: "Leave out shop items", useSubs: "Normal sublimations (crit, AP/MP, block…)", allowLowDi: "Damage inflicted may drop (allows Swiftness)", askDi: "Do you care about damage inflicted? If not, Swiftness can be used: +1 MP for −20% damage inflicted.", diYes: "Yes, keep my damage", pinMust: "Must use", fxNotCounted: "you asked for it; its effect isn't counted in the stats", freeSpots: (s) => `Free for your own sublimation (e.g. a damage one): ${s}. The builder leaves a spot empty when a scroll would add too little.`, whiteSocket: "white socket", useWhite: "Use white sockets (up to 2) on items with a sublimation", askCarapace: "Berserk: do you need Blood Carapace to get below 50% HP? If yes, the build carries it at level 6 (2 × Blood Carapace III).", carapaceYes: "Yes, I need it", carapaceNo: "No, I get berserk another way", needCarapace: "Berserk needs Blood Carapace (level 6)", armorFromHp: (p) => `${p}% of current HP → Armor each turn`, fullHp: "Count sublimations that need HP above 90%", fullWp: "Count sublimations that need full WP", diNo: "No, MP matters more", secondaryShort: "secondary masteries", subCond: { hp_above_90: "(when HP is above 90%)", hp_below_50: "(when HP is below 50%)", full_wp: "(when starting the turn with full WP)", no_secondary: "(needs every secondary mastery at 0 or below)", light_weapons: "(no off-hand, no two-handed weapon)" }, extras: "Extras", pinsTitle: "Your choices (re-run to apply)", pinLocked: "Always", pinBanned: "Never", pinRemove: "Remove", pointsTipEmpty: "Find a build to see where these points go", change: "Change", close: "Close", usePet: "Pet (level 50) or Lucky Charm", valuesNeeded: "values not filled in yet", statShort: { mastery_all: "mastery", res_all: "res", hp: "HP" },
+    epicSub: "Epic sublimation", relicSub: "Relic sublimation", none: "None", excludeShop: "Leave out shop items", useSubs: "Normal sublimations (crit, AP/MP, block…)", allowLowDi: "Damage inflicted may drop (allows Swiftness)", askDi: "Do you care about damage inflicted? If not, Swiftness can be used: +1 MP for −20% damage inflicted.", diYes: "Yes, keep my damage", critMinGoal: "Crit min %", critMaxGoal: "Crit max %", popTitle: (c, lv) => `Common sublimations · ${c} ${lv}`, popMinimize: "Minimize", popShow: "Show", popIgnore: "Ignore", popIgnoreHint: "Hide these suggestions for this class and level", popToggle: "Suggest common sublimations (Wakfuli)", indirectDamage: "Indirect damage", unravelNote: (n) => `${n} turned into elemental by Unraveling`, rangeHint: "Empty: no goal (items with negative range allowed). 0: never below 0.", popKind: { normal: "Sublimations", epic: "Epic", relic: "Relic" }, popIntro: (c, lv, n) => `Common for ${c} at level ${lv} on Wakfuli (${n} public builds). Pick any you want in the build, or use them all:`, popIntroAll: (c, lv, n) => `Too few ${c} builds at level ${lv} on Wakfuli, so this is what all classes use there (${n} public builds). Pick any you want, or use them all:`, popAll: "Use them all", popRebuild: "Rebuild with my picks", popNote: "Suggestions only: nothing here is used unless you pick it. Picked sublimations show as Must use chips; a picked epic or relic fills the Epic / Relic fields.", popTooMany: (n) => `${n} scrolls picked: more than most builds can carry. Drop a few if no set is found.`, pinMust: "Must use", fxNotCounted: "you asked for it; its effect isn't counted in the stats", freeSpots: (s) => `Free for your own sublimation (e.g. a damage one): ${s}. The builder leaves a spot empty when a scroll would add too little.`, whiteSocket: "white socket", useWhite: "Use white sockets (up to 2) on items with a sublimation", askCarapace: "Berserk: do you need Blood Carapace to get below 50% HP? If yes, the build carries it at level 6 (2 × Blood Carapace III).", carapaceYes: "Yes, I need it", carapaceNo: "No, I get berserk another way", needCarapace: "Berserk needs Blood Carapace (level 6)", armorFromHp: (p) => `${p}% of current HP → Armor each turn`, fullHp: "Count sublimations that need HP above 90%", fullWp: "Count sublimations that need full WP", diNo: "No, MP matters more", secondaryShort: "secondary masteries", subCond: { hp_above_90: "(when HP is above 90%)", hp_below_50: "(when HP is below 50%)", full_wp: "(when starting the turn with full WP)", no_secondary: "(needs every secondary mastery at 0 or below)", light_weapons: "(no off-hand, no two-handed weapon)" }, extras: "Extras", pinsTitle: "Your choices (re-run to apply)", pinLocked: "Always", pinBanned: "Never", pinRemove: "Remove", pointsTipEmpty: "Find a build to see where these points go", change: "Change", close: "Close", usePet: "Pet (level 50) or Lucky Charm", valuesNeeded: "values not filled in yet", statShort: { mastery_all: "mastery", res_all: "res", hp: "HP" },
     findGear: "Find the best gear", promptLabel: "Describe the build you want", buildIt: "Build it", stats: "Stats",
     items: "Items", sublimations: "Sublimations", spells: "Class spells", rules: "Rules", ruleBroken: "Breaks a game rule:", ruleOn: "Checked on every build", rulePlanned: "Not checked yet",
     promptPlaceholder: "e.g. level 200 Sram, 100 crit, 75% resistance on every element, max melee mastery, epic Elementalism, relic Alternation 2",
@@ -41,12 +42,12 @@ const T = {
     use: (goal, v) => ({ min_crit: `Lower crit to ${v}%`, min_res: `Lower resistance to ${v}%`, min_ap: `Lower AP to ${v}`, min_mp: `Lower MP to ${v}` })[goal],
     emptyDoll: "Pick a class and goals, or describe your build above, then find the best gear.",
     hp: "HP", block: "Block %", critMastery: "Critical mastery", masteries: "Elemental mastery", resistances: "Resistances",
-    secondaryM: "Secondary masteries", points: "Characteristic points", majors: "Major points", notCounted: "Not counted yet: epic and relic sublimation effects. Normal sublimations are counted.", runes: "Runes", condition: "Condition", doubled: "doubled", doubledNote: (a, b) => `doubled on this slot: ${a} → ${b} each`, runeLvl: "rune lvl",
+    secondaryM: "Secondary masteries", points: "Characteristic points", majors: "Major points", notCounted: "Not counted yet: most epic and relic sublimation effects (Unraveling is counted), and effects that depend on play (per WP spent, per spell...). Normal sublimations are counted.", runes: "Runes", condition: "Condition", doubled: "doubled", doubledNote: (a, b) => `doubled on this slot: ${a} → ${b} each`, runeLvl: "rune lvl",
     search: "Search", allSlots: "All slots", allRarities: "All rarities", sort: "Sort", showMore: "Show more", lock: "Keep in build",
     unlock: "Stop keeping", ban: "Never use", unban: "Allow again", close: "Close", lvl: "lvl", noItems: "No items match these filters.",
     epic: "Epic", relic: "Relic", normal: "Normal", noEffect: "No effect text yet.", unofficial: "unofficial translation",
     startOfCombat: "Start of combat", resource: "Resource", passives: "Passives", spellsTitle: "Spells", stub: "No data on the wiki yet.",
-    aiOn: "AI reading on", aiFailed: "The AI didn\u2019t answer, so only the built-in rules read this (hover for the error)", aiOff: "Rule-based reading", majorNames: { major_ap: "+1 AP", major_mp: "+1 MP & 20 mastery", major_range: "+1 range & 40 mastery", major_wp: "+2 WP", major_damage: "+10% damage", major_res: "+50 resistance" },
+    aiOn: "AI reading on", aiFailed: "The AI didn\u2019t answer, so only the built-in rules read this (hover for the error)", aiOff: "Rule-based reading", majorNames: { major_ap: "+1 AP", major_mp: "+1 MP & 20 mastery", major_range: "+1 range & 40 mastery", major_wp: "+2 WP", major_damage: "+10% damage", major_res: "+50 resistance", major_indirect: "+10% indirect & 40 mastery" },
     pointNames: { int_res: "Int: resistance", int_hp: "Int: % HP", str_em: "Str: elemental mastery", str_melee: "Str: melee", str_distance: "Str: distance", str_hp: "Str: HP", fort_crit: "Fortune: crit", fort_block: "Fortune: block", fort_crit_mastery: "Fortune: crit mastery", fort_rear: "Fortune: rear", fort_berserk: "Fortune: berserk" },
     slotNames: { HEAD: "Helmet", NECK: "Amulet", CHEST: "Breastplate", BACK: "Cloak", SHOULDERS: "Epaulettes", BELT: "Belt", LEGS: "Boots", LEFT_HAND: "Ring", RIGHT_HAND: "Ring", FIRST_WEAPON: "Weapon", SECOND_WEAPON: "Off-hand", ACCESSORY: "Emblem", PET: "Pet / Lucky Charm" },
     rarities: { common: "Common", unusual: "Unusual", rare: "Rare", mythical: "Mythical", legendary: "Legendary", relic: "Relic", souvenir: "Souvenir", epic: "Epic" },
@@ -56,7 +57,7 @@ const T = {
   },
   fr: {
     character: "Personnage", class: "Classe", level: "Niveau", elements: "Éléments", secondary: "Maîtrises secondaires", goals: "Objectifs",
-    epicSub: "Sublimation épique", relicSub: "Sublimation relique", none: "Aucune", excludeShop: "Exclure les objets de la boutique", useSubs: "Sublimations normales (crit, PA/PM, parade…)", allowLowDi: "Les dommages infligés peuvent baisser (autorise Rapidité)", askDi: "Les dommages infligés comptent-ils pour vous ? Sinon, Rapidité peut être utilisée : +1 PM pour −20 % de dommages infligés.", diYes: "Oui, garder mes dommages", pinMust: "À utiliser", fxNotCounted: "demandée ; son effet n'est pas compté dans les stats", freeSpots: (s) => `Libre pour votre propre sublimation (ex. une de dommages) : ${s}. Le builder laisse une place vide quand un parchemin apporterait trop peu.`, whiteSocket: "châsse blanche", useWhite: "Utiliser des châsses blanches (jusqu'à 2) sur les objets sublimés", askCarapace: "Berserk : avez-vous besoin de Carapace sanguine pour passer sous 50 % PV ? Si oui, le build la porte au niveau 6 (2 × Carapace sanguine III).", carapaceYes: "Oui, j'en ai besoin", carapaceNo: "Non, je passe berserk autrement", needCarapace: "Le berserk a besoin de Carapace sanguine (niveau 6)", armorFromHp: (p) => `${p} % des PV actuels → Armure chaque tour`, fullHp: "Compter les sublimations à plus de 90 % PV", fullWp: "Compter les sublimations à PW pleins", diNo: "Non, les PM comptent plus", secondaryShort: "maîtrises secondaires", subCond: { hp_above_90: "(PV au-dessus de 90 %)", hp_below_50: "(PV sous 50 %)", full_wp: "(début de tour avec tous ses PW)", no_secondary: "(toutes les maîtrises secondaires à 0 ou moins)", light_weapons: "(pas de seconde main ni d'arme à deux mains)" }, extras: "Extras", pinsTitle: "Vos choix (relancez pour appliquer)", pinLocked: "Toujours", pinBanned: "Jamais", pinRemove: "Retirer", pointsTipEmpty: "Lancez une recherche pour voir où vont ces points", change: "Changer", close: "Fermer", usePet: "Familier (niveau 50) ou Porte-bonheur", valuesNeeded: "valeurs pas encore saisies", statShort: { mastery_all: "maîtrise", res_all: "rés", hp: "PV" },
+    epicSub: "Sublimation épique", relicSub: "Sublimation relique", none: "Aucune", excludeShop: "Exclure les objets de la boutique", useSubs: "Sublimations normales (crit, PA/PM, parade…)", allowLowDi: "Les dommages infligés peuvent baisser (autorise Rapidité)", askDi: "Les dommages infligés comptent-ils pour vous ? Sinon, Rapidité peut être utilisée : +1 PM pour −20 % de dommages infligés.", diYes: "Oui, garder mes dommages", critMinGoal: "Crit min %", critMaxGoal: "Crit max %", popTitle: (c, lv) => `Sublimations courantes · ${c} ${lv}`, popMinimize: "Réduire", popShow: "Afficher", popIgnore: "Ignorer", popIgnoreHint: "Masquer ces suggestions pour cette classe et ce niveau", popToggle: "Suggérer les sublimations courantes (Wakfuli)", indirectDamage: "Dommages indirects", unravelNote: (n) => `${n} converties en élémentaire par Dénouement`, rangeHint: "Vide : pas d'objectif (objets à portée négative permis). 0 : jamais en dessous de 0.", popKind: { normal: "Sublimations", epic: "Épique", relic: "Relique" }, popIntro: (c, lv, n) => `Courant pour ${c} au niveau ${lv} sur Wakfuli (${n} builds publics). Choisissez celles à mettre dans le build, ou prenez-les toutes :`, popIntroAll: (c, lv, n) => `Trop peu de builds ${c} au niveau ${lv} sur Wakfuli : voici ce qu'utilisent toutes les classes (${n} builds publics). Choisissez, ou prenez-les toutes :`, popAll: "Toutes les utiliser", popRebuild: "Relancer avec mes choix", popNote: "Simples suggestions : rien n'est utilisé sans votre choix. Les sublimations choisies apparaissent dans les puces « À utiliser » ; l'épique ou la relique choisie remplit les champs Épique / Relique.", popTooMany: (n) => `${n} parchemins choisis : plus que la plupart des builds ne peuvent porter. Retirez-en si aucun ensemble n'est trouvé.`, pinMust: "À utiliser", fxNotCounted: "demandée ; son effet n'est pas compté dans les stats", freeSpots: (s) => `Libre pour votre propre sublimation (ex. une de dommages) : ${s}. Le builder laisse une place vide quand un parchemin apporterait trop peu.`, whiteSocket: "châsse blanche", useWhite: "Utiliser des châsses blanches (jusqu'à 2) sur les objets sublimés", askCarapace: "Berserk : avez-vous besoin de Carapace sanguine pour passer sous 50 % PV ? Si oui, le build la porte au niveau 6 (2 × Carapace sanguine III).", carapaceYes: "Oui, j'en ai besoin", carapaceNo: "Non, je passe berserk autrement", needCarapace: "Le berserk a besoin de Carapace sanguine (niveau 6)", armorFromHp: (p) => `${p} % des PV actuels → Armure chaque tour`, fullHp: "Compter les sublimations à plus de 90 % PV", fullWp: "Compter les sublimations à PW pleins", diNo: "Non, les PM comptent plus", secondaryShort: "maîtrises secondaires", subCond: { hp_above_90: "(PV au-dessus de 90 %)", hp_below_50: "(PV sous 50 %)", full_wp: "(début de tour avec tous ses PW)", no_secondary: "(toutes les maîtrises secondaires à 0 ou moins)", light_weapons: "(pas de seconde main ni d'arme à deux mains)" }, extras: "Extras", pinsTitle: "Vos choix (relancez pour appliquer)", pinLocked: "Toujours", pinBanned: "Jamais", pinRemove: "Retirer", pointsTipEmpty: "Lancez une recherche pour voir où vont ces points", change: "Changer", close: "Fermer", usePet: "Familier (niveau 50) ou Porte-bonheur", valuesNeeded: "valeurs pas encore saisies", statShort: { mastery_all: "maîtrise", res_all: "rés", hp: "PV" },
     findGear: "Trouver le meilleur équipement", promptLabel: "Décrivez le build que vous voulez", buildIt: "Construire", stats: "Caractéristiques",
     items: "Objets", sublimations: "Sublimations", spells: "Sorts de classe", rules: "Règles", ruleBroken: "Enfreint une règle du jeu :", ruleOn: "Vérifiée sur chaque build", rulePlanned: "Pas encore vérifiée",
     promptPlaceholder: "ex. Sram niveau 200, 100 crit, 75 % de résistance partout, maîtrise mêlée max, épique Élémentalisme, relique Alternance 2",
@@ -70,12 +71,12 @@ const T = {
     use: (goal, v) => ({ min_crit: `Baisser le crit à ${v} %`, min_res: `Baisser la résistance à ${v} %`, min_ap: `Baisser les PA à ${v}`, min_mp: `Baisser les PM à ${v}` })[goal],
     emptyDoll: "Choisissez une classe et des objectifs, ou décrivez votre build ci-dessus, puis lancez la recherche.",
     hp: "PV", block: "Parade %", critMastery: "Maîtrise critique", masteries: "Maîtrise élémentaire", resistances: "Résistances",
-    secondaryM: "Maîtrises secondaires", points: "Points de caractéristique", majors: "Points majeurs", notCounted: "Pas encore pris en compte : effets des sublimations épiques et reliques. Les sublimations normales sont comptées.", runes: "Runes", condition: "Condition", doubled: "doublé", doubledNote: (a, b) => `doublé sur cet emplacement : ${a} → ${b} chacune`, runeLvl: "rune niv.",
+    secondaryM: "Maîtrises secondaires", points: "Points de caractéristique", majors: "Points majeurs", notCounted: "Pas encore pris en compte : la plupart des sublimations épiques et reliques (Dénouement est compté) et les effets qui dépendent du jeu (par PW dépensé, par sort...). Les sublimations normales sont comptées.", runes: "Runes", condition: "Condition", doubled: "doublé", doubledNote: (a, b) => `doublé sur cet emplacement : ${a} → ${b} chacune`, runeLvl: "rune niv.",
     search: "Rechercher", allSlots: "Tous les emplacements", allRarities: "Toutes les raretés", sort: "Trier", showMore: "Afficher plus", lock: "Garder dans le build",
     unlock: "Ne plus garder", ban: "Ne jamais utiliser", unban: "Autoriser", close: "Fermer", lvl: "niv.", noItems: "Aucun objet ne correspond.",
     epic: "Épique", relic: "Relique", normal: "Normale", noEffect: "Pas encore de texte d'effet.", unofficial: "traduction non officielle",
     startOfCombat: "Début de combat", resource: "Ressource", passives: "Passifs", spellsTitle: "Sorts", stub: "Pas encore de données sur le wiki.",
-    aiOn: "Lecture par IA", aiFailed: "L\u2019IA n\u2019a pas répondu : seules les règles intégrées ont lu ceci (survolez pour l\u2019erreur)", aiOff: "Lecture par règles", majorNames: { major_ap: "+1 PA", major_mp: "+1 PM et 20 maîtrise", major_range: "+1 portée et 40 maîtrise", major_wp: "+2 PW", major_damage: "+10 % dommages", major_res: "+50 résistance" },
+    aiOn: "Lecture par IA", aiFailed: "L\u2019IA n\u2019a pas répondu : seules les règles intégrées ont lu ceci (survolez pour l\u2019erreur)", aiOff: "Lecture par règles", majorNames: { major_ap: "+1 PA", major_mp: "+1 PM et 20 maîtrise", major_range: "+1 portée et 40 maîtrise", major_wp: "+2 PW", major_damage: "+10 % dommages", major_res: "+50 résistance", major_indirect: "+10 % indirects et 40 maîtrise" },
     pointNames: { int_res: "Int : résistance", int_hp: "Int : % PV", str_em: "Force : maîtrise élém.", str_melee: "Force : mêlée", str_distance: "Force : distance", str_hp: "Force : PV", fort_crit: "Chance : crit", fort_block: "Chance : parade", fort_crit_mastery: "Chance : maîtrise crit.", fort_rear: "Chance : dos", fort_berserk: "Chance : berserk" },
     slotNames: { HEAD: "Coiffe", NECK: "Amulette", CHEST: "Plastron", BACK: "Cape", SHOULDERS: "Épaulettes", BELT: "Ceinture", LEGS: "Bottes", LEFT_HAND: "Anneau", RIGHT_HAND: "Anneau", FIRST_WEAPON: "Arme", SECOND_WEAPON: "Seconde main", ACCESSORY: "Emblème", PET: "Familier / Porte-bonheur" },
     rarities: { common: "Commun", unusual: "Inhabituel", rare: "Rare", mythical: "Mythique", legendary: "Légendaire", relic: "Relique", souvenir: "Souvenir", epic: "Épique" },
@@ -85,7 +86,7 @@ const T = {
   },
   es: {
     character: "Personaje", class: "Clase", level: "Nivel", elements: "Elementos", secondary: "Dominios secundarios", goals: "Objetivos",
-    epicSub: "Sublimación épica", relicSub: "Sublimación reliquia", none: "Ninguna", excludeShop: "Excluir objetos de la tienda", useSubs: "Sublimaciones normales (crít., PA/PM, anticipación…)", allowLowDi: "Los daños infligidos pueden bajar (permite Rapidez)", askDi: "¿Te importan los daños infligidos? Si no, se puede usar Rapidez: +1 PM a cambio de −20 % de daños infligidos.", diYes: "Sí, mantener mis daños", pinMust: "Usar", fxNotCounted: "la pediste; su efecto no se cuenta en las stats", freeSpots: (s) => `Libre para tu propia sublimación (p. ej. una de daños): ${s}. El builder deja un hueco vacío cuando un pergamino aportaría muy poco.`, whiteSocket: "engarce blanco", useWhite: "Usar engarces blancos (hasta 2) en objetos con sublimación", askCarapace: "Berserker: ¿necesitas Carapazón sangriento para bajar del 50 % de PdV? Si es así, la build lo lleva a nivel 6 (2 × Carapazón sangriento III).", carapaceYes: "Sí, lo necesito", carapaceNo: "No, llego a berserker de otra forma", needCarapace: "El berserker necesita Carapazón sangriento (nivel 6)", armorFromHp: (p) => `${p} % de los PdV actuales → Armadura cada turno`, fullHp: "Contar sublimaciones con PdV por encima del 90 %", fullWp: "Contar sublimaciones con PW completos", diNo: "No, los PM importan más", secondaryShort: "dominios secundarios", subCond: { hp_above_90: "(PdV por encima del 90 %)", hp_below_50: "(PdV por debajo del 50 %)", full_wp: "(empezar el turno con todos los PW)", no_secondary: "(todos los dominios secundarios a 0 o menos)", light_weapons: "(sin segunda mano ni arma a dos manos)" }, extras: "Extras", pinsTitle: "Tus elecciones (vuelve a buscar para aplicar)", pinLocked: "Siempre", pinBanned: "Nunca", pinRemove: "Quitar", pointsTipEmpty: "Busca una build para ver dónde van estos puntos", change: "Cambiar", close: "Cerrar", usePet: "Mascota (nivel 50) o amuleto de la suerte", valuesNeeded: "valores aún sin rellenar", statShort: { mastery_all: "dominio", res_all: "res", hp: "PdV" },
+    epicSub: "Sublimación épica", relicSub: "Sublimación reliquia", none: "Ninguna", excludeShop: "Excluir objetos de la tienda", useSubs: "Sublimaciones normales (crít., PA/PM, anticipación…)", allowLowDi: "Los daños infligidos pueden bajar (permite Rapidez)", askDi: "¿Te importan los daños infligidos? Si no, se puede usar Rapidez: +1 PM a cambio de −20 % de daños infligidos.", diYes: "Sí, mantener mis daños", critMinGoal: "Crít. mín %", critMaxGoal: "Crít. máx %", popTitle: (c, lv) => `Sublimaciones comunes · ${c} ${lv}`, popMinimize: "Minimizar", popShow: "Mostrar", popIgnore: "Ignorar", popIgnoreHint: "Ocultar estas sugerencias para esta clase y nivel", popToggle: "Sugerir sublimaciones comunes (Wakfuli)", indirectDamage: "Daños indirectos", unravelNote: (n) => `${n} convertidos en elemental por Desenlace`, rangeHint: "Vacío: sin objetivo (se permiten objetos con alcance negativo). 0: nunca por debajo de 0.", popKind: { normal: "Sublimaciones", epic: "Épica", relic: "Reliquia" }, popIntro: (c, lv, n) => `Común para ${c} a nivel ${lv} en Wakfuli (${n} builds públicas). Elige las que quieras en la build, o úsalas todas:`, popIntroAll: (c, lv, n) => `Muy pocas builds de ${c} a nivel ${lv} en Wakfuli: esto es lo que usan todas las clases (${n} builds públicas). Elige, o úsalas todas:`, popAll: "Usarlas todas", popRebuild: "Rehacer con mi selección", popNote: "Solo sugerencias: nada se usa si no lo eliges. Las sublimaciones elegidas aparecen en las fichas «Usar»; la épica o reliquia elegida rellena los campos Épica / Reliquia.", popTooMany: (n) => `${n} pergaminos elegidos: más de lo que la mayoría de builds puede llevar. Quita algunos si no se encuentra ningún conjunto.`, pinMust: "Usar", fxNotCounted: "la pediste; su efecto no se cuenta en las stats", freeSpots: (s) => `Libre para tu propia sublimación (p. ej. una de daños): ${s}. El builder deja un hueco vacío cuando un pergamino aportaría muy poco.`, whiteSocket: "engarce blanco", useWhite: "Usar engarces blancos (hasta 2) en objetos con sublimación", askCarapace: "Berserker: ¿necesitas Carapazón sangriento para bajar del 50 % de PdV? Si es así, la build lo lleva a nivel 6 (2 × Carapazón sangriento III).", carapaceYes: "Sí, lo necesito", carapaceNo: "No, llego a berserker de otra forma", needCarapace: "El berserker necesita Carapazón sangriento (nivel 6)", armorFromHp: (p) => `${p} % de los PdV actuales → Armadura cada turno`, fullHp: "Contar sublimaciones con PdV por encima del 90 %", fullWp: "Contar sublimaciones con PW completos", diNo: "No, los PM importan más", secondaryShort: "dominios secundarios", subCond: { hp_above_90: "(PdV por encima del 90 %)", hp_below_50: "(PdV por debajo del 50 %)", full_wp: "(empezar el turno con todos los PW)", no_secondary: "(todos los dominios secundarios a 0 o menos)", light_weapons: "(sin segunda mano ni arma a dos manos)" }, extras: "Extras", pinsTitle: "Tus elecciones (vuelve a buscar para aplicar)", pinLocked: "Siempre", pinBanned: "Nunca", pinRemove: "Quitar", pointsTipEmpty: "Busca una build para ver dónde van estos puntos", change: "Cambiar", close: "Cerrar", usePet: "Mascota (nivel 50) o amuleto de la suerte", valuesNeeded: "valores aún sin rellenar", statShort: { mastery_all: "dominio", res_all: "res", hp: "PdV" },
     findGear: "Buscar el mejor equipo", promptLabel: "Describe el build que quieres", buildIt: "Construir", stats: "Características",
     items: "Objetos", sublimations: "Sublimaciones", spells: "Hechizos de clase", rules: "Reglas", ruleBroken: "Rompe una regla del juego:", ruleOn: "Se comprueba en cada build", rulePlanned: "Aún no se comprueba",
     promptPlaceholder: "p. ej. Sram nivel 200, 100 crit, 75 % de resistencia en todo, dominio de melé máximo, épica Elementalismo, reliquia Alternancia 2",
@@ -99,12 +100,12 @@ const T = {
     use: (goal, v) => ({ min_crit: `Bajar el crítico a ${v} %`, min_res: `Bajar la resistencia a ${v} %`, min_ap: `Bajar los PA a ${v}`, min_mp: `Bajar los PM a ${v}` })[goal],
     emptyDoll: "Elige una clase y objetivos, o describe tu build arriba, y busca el mejor equipo.",
     hp: "PdV", block: "Anticipación %", critMastery: "Dominio crítico", masteries: "Dominio elemental", resistances: "Resistencias",
-    secondaryM: "Dominios secundarios", points: "Puntos de característica", majors: "Puntos mayores", notCounted: "Aún no se cuentan: efectos de sublimaciones épicas y reliquia. Las sublimaciones normales sí se cuentan.", runes: "Runas", condition: "Condición", doubled: "doble", doubledNote: (a, b) => `doble en esta ranura: ${a} → ${b} cada una`, runeLvl: "runa niv.",
+    secondaryM: "Dominios secundarios", points: "Puntos de característica", majors: "Puntos mayores", notCounted: "Aún no se cuentan: la mayoría de sublimaciones épicas y reliquia (Desenlace sí se cuenta) y los efectos que dependen del juego (por PW gastado, por hechizo...). Las sublimaciones normales sí se cuentan.", runes: "Runas", condition: "Condición", doubled: "doble", doubledNote: (a, b) => `doble en esta ranura: ${a} → ${b} cada una`, runeLvl: "runa niv.",
     search: "Buscar", allSlots: "Todas las ranuras", allRarities: "Todas las rarezas", sort: "Ordenar", showMore: "Mostrar más", lock: "Mantener en el build",
     unlock: "Dejar de mantener", ban: "No usar nunca", unban: "Permitir", close: "Cerrar", lvl: "niv.", noItems: "Ningún objeto coincide.",
     epic: "Épica", relic: "Reliquia", normal: "Normal", noEffect: "Aún no hay texto de efecto.", unofficial: "traducción no oficial",
     startOfCombat: "Inicio del combate", resource: "Recurso", passives: "Pasivos", spellsTitle: "Hechizos", stub: "Aún no hay datos en la wiki.",
-    aiOn: "Lectura con IA", aiFailed: "La IA no respondió: solo las reglas integradas leyeron esto (pasa el ratón para ver el error)", aiOff: "Lectura por reglas", majorNames: { major_ap: "+1 PA", major_mp: "+1 PM y 20 dominio", major_range: "+1 alcance y 40 dominio", major_wp: "+2 PW", major_damage: "+10 % daños", major_res: "+50 resistencia" },
+    aiOn: "Lectura con IA", aiFailed: "La IA no respondió: solo las reglas integradas leyeron esto (pasa el ratón para ver el error)", aiOff: "Lectura por reglas", majorNames: { major_ap: "+1 PA", major_mp: "+1 PM y 20 dominio", major_range: "+1 alcance y 40 dominio", major_wp: "+2 PW", major_damage: "+10 % daños", major_res: "+50 resistencia", major_indirect: "+10 % indirectos y 40 dominio" },
     pointNames: { int_res: "Int: resistencia", int_hp: "Int: % PdV", str_em: "Fuerza: dominio elem.", str_melee: "Fuerza: melé", str_distance: "Fuerza: distancia", str_hp: "Fuerza: PdV", fort_crit: "Suerte: crítico", fort_block: "Suerte: anticipación", fort_crit_mastery: "Suerte: dominio crítico", fort_rear: "Suerte: espalda", fort_berserk: "Suerte: berserker" },
     slotNames: { HEAD: "Casco", NECK: "Amuleto", CHEST: "Coraza", BACK: "Capa", SHOULDERS: "Hombreras", BELT: "Cinturón", LEGS: "Botas", LEFT_HAND: "Anillo", RIGHT_HAND: "Anillo", FIRST_WEAPON: "Arma", SECOND_WEAPON: "Segunda mano", ACCESSORY: "Emblema", PET: "Mascota / Amuleto de la suerte" },
     rarities: { common: "Común", unusual: "Inusual", rare: "Raro", mythical: "Mítico", legendary: "Legendario", relic: "Reliquia", souvenir: "Recuerdo", epic: "Épico" },
@@ -119,7 +120,7 @@ const state = {
   meta: null,
   form: {
     char_class: "sram", level: 200, elements: ["fire", "water", "air"], secondary: ["melee"],
-    min_crit: 0, min_res: 0, min_ap: 0, min_mp: 0, min_range: 0, min_wp: 0, min_mastery: 0, min_res_el: {}, min_lock: 0, min_dodge: 0, min_block: 0, min_initiative: 0,
+    min_crit: 0, max_crit: 100, min_res: 0, min_ap: 0, min_mp: 0, min_range: null, min_wp: 0, min_mastery: 0, min_res_el: {}, min_lock: 0, min_dodge: 0, min_block: 0, min_initiative: 0,
     bonuses: null, use_sublimations: true, full_hp: true, full_wp: true, care_di: null, blood_carapace: null, white_sockets: null, banned_subs: [], required_subs: {},
     epic_sublimation: null, relic_sublimation: null, locked: [], banned: [],
   },
@@ -258,8 +259,14 @@ function renderSecondary() {
 }
 function renderGoals() {
   $("#goals").replaceChildren(...GOALS.map(([key, label, min, max]) => {
-    const input = el("input", { type: "number", min, max, value: state.form[key] || 0, id: `goal-${key}`, "aria-label": t(label) });
-    input.addEventListener("change", () => { state.form[key] = Math.max(min, Math.min(max, Number(input.value) || 0)); input.value = state.form[key]; });
+    // Range: empty = no goal (negative range allowed), 0 = never below 0
+    const optional = key === "min_range";
+    const shown = optional ? (state.form[key] ?? "") : key === "max_crit" ? (state.form[key] ?? 100) : (state.form[key] || 0);
+    const input = el("input", { type: "number", min, max, value: shown, id: `goal-${key}`, "aria-label": t(label), placeholder: optional ? "–" : null, title: optional ? t("rangeHint") : null });
+    input.addEventListener("change", () => {
+      if (optional && input.value.trim() === "") { state.form[key] = null; return; }
+      state.form[key] = Math.max(min, Math.min(max, Number(input.value) || 0)); input.value = state.form[key];
+    });
     return el("label", { class: "goal", for: `goal-${key}` }, t(label), input);
   }), el("div", { class: "res-el" }, el("span", { class: "field-hint" }, t("resPerElement")),
     ...ELEMENTS.map((e) => {
@@ -303,15 +310,16 @@ async function runSolve() {
       status.className = "status error";
       const goalName = (g) => (g.startsWith("min_res_") ? `${t(g.slice(8))} ${t("goalShort").min_res}` : t("goalShort")[g]);
       status.textContent = `${t("closest")} ${result.missed.map((m) => `${goalName(m.goal)} ${t("ofAsked")(m.got, m.asked)}`).join(", ")}.`;
-      renderDoll(); renderStats(); renderGuide(); renderPoints();
+      renderDoll(); renderStats(); renderGuide(); renderPoints(); renderPopular();
     } else if (result.ok) {
       status.textContent = t("found")(result.seconds, result.candidates, result.status);
-      renderDoll(); renderStats(); renderGuide(); renderPoints();
+      renderDoll(); renderStats(); renderGuide(); renderPoints(); renderPopular();
     } else {
       status.className = "status error";
       status.textContent = result.broken?.length ? `${t("ruleBroken")} ${result.broken.map((b) => b.detail).join("; ")}` : (result.status === "UNKNOWN" ? t("timeOut") : result.status === "BAD_REQUEST" ? result.message : t("noSet"));
       renderDoll(); renderStats(); renderGuide(); renderPoints();
       renderTradeoffs(result.tradeoffs || []);
+      renderPopular();
     }
   } catch (err) {
     status.className = "status error"; status.textContent = String(err.message || err);
@@ -319,6 +327,76 @@ async function runSolve() {
     btn.disabled = false; $("#promptBtn").disabled = false;
   }
 }
+/* ---------- common sublimations (Wakfuli public builds): suggestions only, the player picks ---------- */
+async function loadPopular() {
+  const key = `${state.form.char_class}:${state.form.level}`;
+  if (state.popularKey !== key) {
+    state.popularKey = key;
+    state.popular = await api(`/api/popular?cls=${encodeURIComponent(state.form.char_class)}&level=${state.form.level}`).catch(() => null);
+  }
+  return state.popular;
+}
+const popularPicked = (kind, row) => kind === "normal"
+  ? Boolean((state.form.required_subs || {})[row.name])
+  : state.form[`${kind}_sublimation`] === row.id;
+function togglePopular(kind, row, on) {
+  if (kind === "normal") {
+    const subs = { ...(state.form.required_subs || {}) };
+    if (on) subs[row.name] = row.copies; else delete subs[row.name];
+    state.form.required_subs = subs;
+  } else {
+    state.form[`${kind}_sublimation`] = on ? row.id : null;  // one epic and one relic at most
+  }
+}
+function usePopularAll(pop) {
+  for (const row of pop.normal) togglePopular("normal", row, true);
+  for (const kind of ["epic", "relic"]) if (pop[kind][0]) togglePopular(kind, pop[kind][0], true);
+}
+async function renderPopular() {
+  const box = $("#popular");
+  if (!state.form.char_class || state.form.use_sublimations === false) { box.hidden = true; return; }
+  const pop = await loadPopular();
+  if (!pop?.available || !(pop.normal.length || pop.epic.length || pop.relic.length)) { box.hidden = true; return; }
+  const className = state.meta.classes.find((c) => c.id === state.form.char_class)?.name || state.form.char_class;
+  const chip = (kind, row) => {
+    const on = popularPicked(kind, row);
+    const label = `${row.name}${kind === "normal" && row.copies > 1 ? ` ×${row.copies}` : ""} · ${Math.round(row.pct)}%`;
+    return el("button", { type: "button", class: `pop-chip${on ? " on" : ""}`, "aria-pressed": on ? "true" : "false",
+      onclick: () => { togglePopular(kind, row, !on); renderPins(); renderPopular(); } }, label);
+  };
+  const group = (kind) => pop[kind].length
+    ? el("div", { class: "pop-group" }, el("span", { class: "pop-kind" }, t("popKind")[kind]), ...pop[kind].map((r) => chip(kind, r)))
+    : null;
+  const copies = Object.values(state.form.required_subs || {}).reduce((a, b) => a + b, 0);
+  // Ignore: hidden for this class and level (comes back for another class or level, or from Extras).
+  // Minimize: one line with a Show button; remembered between searches and visits.
+  const ignoreKey = `${state.form.char_class}:${pop.bracket}`;
+  const ignored = (localStorageGet("popIgnored") || "").split(",").filter(Boolean);
+  if (ignored.includes(ignoreKey) || localStorageGet("popOff") === "1") { box.hidden = true; return; }
+  const minimized = localStorageGet("popMin") === "1";
+  const title = t("popTitle")(className, pop.bracket);
+  const head = el("div", { class: "pop-head" },
+    el("b", {}, title),
+    el("div", { class: "pop-head-actions" },
+      el("button", { type: "button", class: "ghost small", "aria-expanded": minimized ? "false" : "true",
+        onclick: () => { localStorageSet("popMin", minimized ? "0" : "1"); renderPopular(); } }, minimized ? t("popShow") : t("popMinimize")),
+      el("button", { type: "button", class: "ghost small", title: t("popIgnoreHint"),
+        onclick: () => { localStorageSet("popIgnored", [...ignored, ignoreKey].join(",")); renderPopular(); renderExtras(); } }, t("popIgnore"))));
+  box.hidden = false;
+  box.classList.toggle("min", minimized);
+  if (minimized) { box.replaceChildren(head); return; }
+  box.replaceChildren(...[
+    head,
+    el("p", {}, pop.scope === "class" ? t("popIntro")(className, pop.bracket, pop.builds) : t("popIntroAll")(className, pop.bracket, pop.builds)),
+    group("normal"), group("epic"), group("relic"),
+    copies > 10 ? el("p", { class: "field-hint" }, t("popTooMany")(copies)) : null,
+    el("div", { class: "toggle-row" },
+      el("button", { type: "button", class: "ghost small", onclick: () => { usePopularAll(pop); renderPins(); renderPopular(); } }, t("popAll")),
+      el("button", { type: "button", class: "primary small", onclick: () => runSolve() }, t("popRebuild"))),
+    el("p", { class: "field-hint" }, t("popNote")),
+  ].filter(Boolean));
+}
+
 function renderTradeoffs(tips) {
   const box = $("#tradeoffs");
   if (!tips.length) { box.hidden = true; return; }
@@ -358,6 +436,9 @@ function renderExtras() {
     onchange: (e) => { state.form[key] = e.target.checked; } }), el("span", {}, t(label)));
   box.replaceChildren(el("span", { class: "field-label" }, t("extras")), subsToggle, diToggle,
     condToggle("full_hp", "fullHp"), condToggle("full_wp", "fullWp"),
+    el("label", { class: "toggle" }, el("input", { type: "checkbox", checked: localStorageGet("popOff") !== "1" ? "" : null,
+      onchange: (e) => { localStorageSet("popOff", e.target.checked ? "0" : "1"); if (e.target.checked) localStorageSet("popIgnored", ""); renderPopular(); } }),
+      el("span", {}, t("popToggle"))),
     el("label", { class: "toggle" }, el("input", { type: "checkbox", checked: state.form.white_sockets !== 0 ? "" : null,
       onchange: (e) => { state.form.white_sockets = e.target.checked ? null : 0; } }), el("span", {}, t("useWhite"))),
     el("label", { class: "toggle" }, el("input", { type: "checkbox", checked: state.form.blood_carapace === true ? "" : null,
@@ -442,10 +523,10 @@ function renderStats() {
     [t("damageInflicted"), s.damage_inflicted, true], [sn.crit.replace("% ", ""), s.crit, true],
     [sn.block.replace("% ", ""), s.block, true], [sn.initiative, s.initiative],
     [sn.dodge, s.dodge], [sn.lock, s.lock],
-    [sn.fow, s.fow],
+    [sn.fow, s.fow], [t("indirectDamage"), s.indirect_damage || 0, true],
   ]);
   const secondary = rows([
-    [sn.crit_mastery, s.crit_mastery, false, isFocus("crit")], [sn.melee, s.melee, false, isFocus("melee")],
+    [s.critMasteryConverted ? `${sn.crit_mastery} (${t("unravelNote")(s.critMasteryConverted)})` : sn.crit_mastery, s.crit_mastery, false, isFocus("crit")], [sn.melee, s.melee, false, isFocus("melee")],
     [sn.distance, s.distance, false, isFocus("distance")], [sn.rear, s.rear, false, isFocus("rear")],
     [sn.berserk, s.berserk, false, isFocus("berserk")], [sn.heal_mastery, s.heal_mastery],
   ]);
@@ -850,7 +931,12 @@ function askCarapace(out) {
   $("#status").className = "status"; $("#status").textContent = "";
 }
 // follow-up questions, one at a time, then search
-function nextQuestionOrSolve(out) {
+async function nextQuestionOrSolve(out) {
+  if (state.applyPopular) {
+    state.applyPopular = false;
+    const pop = await loadPopular();
+    if (pop?.available) { usePopularAll(pop); renderPins(); }
+  }
   if (needsCarapaceQuestion()) { askCarapace(out); return; }
   if (needsDiQuestion()) { askDi(out); return; }
   $("#question").hidden = true;
@@ -890,7 +976,12 @@ async function runPrompt(ev) {
       state.pending = null;
     } else {
       // a new request starts from a clean slate, then takes what was understood
-      Object.assign(state.form, { element_count: null, care_di: null, blood_carapace: null, banned_subs: [], required_subs: {}, min_res_el: {}, min_lock: 0, min_dodge: 0, min_block: 0, min_initiative: 0, min_crit: 0, min_res: 0, min_ap: 0, min_mp: 0, min_range: 0, min_wp: 0, min_mastery: 0, epic_sublimation: null, relic_sublimation: null });
+      Object.assign(state.form, { element_count: null, care_di: null, blood_carapace: null, banned_subs: [], required_subs: {}, min_res_el: {}, min_lock: 0, min_dodge: 0, min_block: 0, min_initiative: 0, min_crit: 0, max_crit: 100, min_res: 0, min_ap: 0, min_mp: 0, min_range: null, min_wp: 0, min_mastery: 0, epic_sublimation: null, relic_sublimation: null });
+    }
+    // "use the common sublimations": take every suggestion for this class and level before searching
+    if (out.request.use_popular) {
+      delete out.request.use_popular;
+      state.applyPopular = true;
     }
     // items named in the prompt join the locked / never-used lists (those lists stay between prompts)
     Object.assign(state.itemNames, out.itemNames || {});

@@ -8,7 +8,8 @@
     "One normal sublimation per item; it needs its 3 colors among the item's 4 runes (the builder orders them).",
     "Sublimations are optional: each scroll has a small cost, so it is only placed when it helps a goal or mastery.",
     "onRequest: the family is only used when the player asks for it, and then always at its max level (Blood Carapace for berserk builds).",
-    "scrollMinWorth: a scroll is only placed when it adds at least this much damage mastery (or is needed for a goal). Otherwise the spot stays empty for a damage-inflicted sublimation the player adds by hand."
+    "scrollMinWorth (at level 200, scaled with the level): a scroll is only placed when it adds at least this much damage mastery (or is needed for a goal). Otherwise the spot stays empty for a damage-inflicted sublimation the player adds by hand.",
+    "no_secondary sublimations (Neutrality, Ambition, Abandon, Pretension) are never auto-picked when the player chose melee, distance, rear or berserk mastery, nor crit mastery without Unraveling."
   ],
   "stats": "crit, block, ap, mp, wp, range, lock, dodge, fow, res_all, hp_percent, mastery_all, mastery_secondary_all (melee, distance, rear, berserk, critical, healing), di",
   "families": [
@@ -110,7 +111,8 @@
           25,
           25
         ]
-      }
+      },
+      "note": "If no shield, dagger or two-handed weapon: 25% of level as Elemental Mastery per level (75% at level 3, 150% at 6). The +2% damage per level on targets with Armor is not counted: it depends on the target"
     },
     {
       "family": "Healing",
@@ -294,6 +296,46 @@
       "onRequest": true,
       "note": "At start of turn converts 10% of current HP into Armor per level, which drops HP below 50% for berserk. Only used when a berserk player says they need it; then forced to level 6 (usually 2 x Blood Carapace III).",
       "stats": {}
+    },
+    {
+      "family": "Neutrality",
+      "group": "damage",
+      "condition": "no_secondary",
+      "stats": {
+        "di": [
+          8,
+          8
+        ]
+      },
+      "note": "At the start of the first turn, if secondary masteries are <= 0: 8% damage inflicted per level"
+    },
+    {
+      "family": "Ruin",
+      "group": "damage",
+      "stats": {
+        "indirect_damage": [
+          5,
+          5
+        ]
+      },
+      "note": "5% indirect damage per level (shown, not part of the mastery score)"
+    },
+    {
+      "family": "Raw Power",
+      "group": "damage",
+      "stats": {
+        "wp": [
+          -1,
+          0
+        ]
+      },
+      "note": "-1 max WP; +2% damage inflicted for each WP spent during the turn (max 16%) is not counted: it depends on play"
+    },
+    {
+      "family": "Added Value",
+      "group": "damage",
+      "stats": {},
+      "note": "Each time indirect damage is inflicted: -6% direct, +6% indirect damage, up to 40%, lost at start of turn. Conditional, not counted"
     }
   ],
   "leftOut": "Effects that only last one turn or build up over turns (Stupefaction, Slow Influence, Critical Scale, Paradoxical Influence, Escape, Slow Escape) are not counted.",

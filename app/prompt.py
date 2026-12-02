@@ -113,6 +113,17 @@ def parse_rules(prompt: str) -> tuple[dict, list[str]]:
         req["level"] = max(1, min(level, 245))
         understood.append(f"level {req['level']}")
 
+    # a crit ceiling: "max 60 crit", "at most 60% crit", "crit max 60", "60 max crit", "crit under 60"
+    MAX_WORDS = r"(?:max(?:imum)?|at\s+most|up\s+to|no\s+more\s+than|under|below|<=?)"
+    crit_max = (_num(MAX_WORDS + r"\s*(\d{1,3})\s*%?\s*(?:crit|critical|cc|critique)", text)
+                or _num(r"(?:crit|critical|cc|critique)\w*\s*" + MAX_WORDS + r"\s*(\d{1,3})", text)
+                or _num(r"(\d{1,3})\s*%?\s*max\s*(?:crit|critical|cc)", text))
+    if crit_max is not None:
+        req["max_crit"] = min(crit_max, 100)
+        understood.append(f"at most {req['max_crit']}% critical hit")
+        # take the ceiling out before reading the minimum, so "max 60 crit" is not also read as "at least 60"
+        text = re.sub(MAX_WORDS + r"\s*\d{1,3}\s*%?\s*(?:crit|critical|cc|critique)\w*|(?:crit|critical|cc|critique)\w*\s*"
+                      + MAX_WORDS + r"\s*\d{1,3}|\d{1,3}\s*%?\s*max\s*(?:crit|critical|cc)\w*", " ", text)
     crit = _num(r"(\d{1,3})\s*%?\s*(?:of\s+)?(?:crit|critical|cc|critique|crítico|critico)", text) or _num(
         r"(?:crit|critical|cc|critique)\w*\s*(?:of\s*)?(\d{1,3})", text
     )
@@ -150,6 +161,13 @@ def parse_rules(prompt: str) -> tuple[dict, list[str]]:
         understood.append(f"at least {mastery} mastery (elemental + secondary)")
 
     count = _num(r"(?<![\d.])([0-4])\s*(?:[eé]l[eé][a-zé]*|elem\w*)", text)
+    if count is None:  # "one element", "mono element", "bi-element", "un élément", "dos elementos" (typos too)
+        word = re.search(r"(?<![a-z])(no|zero|one|single|mono|un|une|uno|two|bi|dual|deux|dos|three|tri|trois|tres|four|quad|quatre|cuatro)"
+                         r"[\s-]*(?:[eé]l[eé]\w*|elem\w*)", text)
+        if word:
+            count = {"no": 0, "zero": 0, "one": 1, "single": 1, "mono": 1, "un": 1, "une": 1, "uno": 1, "two": 2, "bi": 2,
+                     "dual": 2, "deux": 2, "dos": 2, "three": 3, "tri": 3, "trois": 3, "tres": 3, "four": 4, "quad": 4,
+                     "quatre": 4, "cuatro": 4}[word.group(1)]
     elements = [e for e, words in ELEMENT_WORDS.items() if _has(words, text)]
     if count is not None and not elements:
         req["element_count"] = count
@@ -182,6 +200,11 @@ def parse_rules(prompt: str) -> tuple[dict, list[str]]:
     if ban_ids:
         req["banned"] = ban_ids
         understood.append("won't use: " + ", ".join(_item_name(i) for i in ban_ids))
+
+    # "use the common / meta / popular sublimations": take what Wakfuli players use at this class and level
+    if re.search(r"(?:common|popular|meta|usual|standard)\s+(?:sub(?:lim\w*)?s?|scrolls?)|sub(?:lim\w*)?s?\s+(?:from\s+)?(?:the\s+)?meta", text):
+        req["use_popular"] = True
+        understood.append("use the common sublimations for this class and level")
 
     # sublimations the player wants by name, with a level: "save2, profit2 x3, bloodstains3"
     required = _required_subs(text, banned_subs)
@@ -263,11 +286,12 @@ elements (list of fire/water/earth/air), element_count (0-4: "2 elements" withou
 secondary (list of the masteries to focus on, from melee/distance/rear/berserk/crit;
 crit means critical mastery; "zerk" means berserk; leave out anything the user says to ignore),
 min_crit (0-100), min_res (percent on every element, 0-90), min_res_el (object element -> percent, for one element:
-"85 fire res, others 70" = min_res 70 and min_res_el {"fire": 85}), min_mastery (elemental + secondary mastery), min_ap, min_mp, min_range, min_wp, min_lock, min_dodge, min_block (percent), min_initiative, care_di (false when the user says damage
+"85 fire res, others 70" = min_res 70 and min_res_el {"fire": 85}), min_mastery (elemental + secondary mastery), max_crit (only when the user asks for a crit ceiling, e.g. "max 60 crit"), min_ap, min_mp, min_range, min_wp, min_lock, min_dodge, min_block (percent), min_initiative, care_di (false when the user says damage
 inflicted / DI doesn't matter, true when they say it matters), blood_carapace (true when the user needs the Blood Carapace
 sublimation to reach berserk, false when they say they don't need it or get berserk before the fight),
 banned_subs (list of normal sublimations the user does not want, e.g. "don't use influence 3" -> ["Influence III"],
 "no devastate" -> ["Devastate"]; keep the level as a roman numeral when one is given),
+use_popular (true when the user asks for the common / meta / popular sublimations of their class and level),
 locked_items (item names the user says they must use, e.g. "must use clockmaker v" -> ["Clockmaker V Emblem"]),
 banned_items (item names the user does not want), elements only as fire/water/earth/air names (never a number),
 required_subs (normal sublimation scrolls the user wants on the build, with how many copies, e.g.
@@ -293,7 +317,7 @@ PROVIDERS = [
 ]
 ALLOWED = {
     "char_class": str, "level": int, "elements": list, "element_count": int, "secondary": list,
-    "min_crit": int, "min_res": int, "min_mastery": int, "min_ap": int, "min_mp": int, "min_range": int, "min_wp": int, "min_lock": int, "min_dodge": int, "min_block": int, "min_initiative": int, "care_di": bool, "blood_carapace": bool, "banned_subs": list, "required_subs": "subs", "locked_items": list, "banned_items": list,
+    "min_crit": int, "max_crit": int, "min_res": int, "min_mastery": int, "min_ap": int, "min_mp": int, "min_range": int, "min_wp": int, "min_lock": int, "min_dodge": int, "min_block": int, "min_initiative": int, "care_di": bool, "blood_carapace": bool, "banned_subs": list, "required_subs": "subs", "use_popular": bool, "locked_items": list, "banned_items": list,
     "epic_sublimation": str, "relic_sublimation": str, "min_res_el": dict,
 }
 LAST_AI_ERROR: dict[str, str] = {}  # shown by /api/meta so a wrong key is easy to spot
@@ -332,6 +356,10 @@ def _clean(raw: dict) -> dict:
                 v = str(v)
         except (TypeError, ValueError):
             continue
+        if k == "max_crit" and not 0 < v < 100:
+            continue  # 0 or 100 from the AI means "no ceiling"
+        if k == "min_range" and v == 0:
+            continue  # the AI often answers 0 for "not mentioned"; a real "0 range" is read by the rules
         out[k] = v
     if "char_class" in out:
         out["char_class"] = out["char_class"].lower()

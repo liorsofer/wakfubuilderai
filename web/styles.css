@@ -459,3 +459,16 @@ select { width: 100%; }
 
 /* normal sublimation on an item */
 .sub-note { display: flex; align-items: center; gap: 4px; margin-top: 3px; font-size: 0.76rem; color: #e7c8ff; }
+
+/* common sublimations (suggestions the player picks from) */
+.popular { margin: 12px 0 0; padding: 14px 16px; border: 1px dashed var(--line); border-radius: var(--radius-m); display: grid; gap: 10px; }
+.popular p { margin: 0; max-width: 75ch; }
+.pop-group { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.pop-kind { font-size: 0.8rem; color: var(--muted); min-width: 92px; }
+.pop-chip { font: inherit; font-size: 0.82rem; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); background: transparent; color: inherit; cursor: pointer; }
+.pop-chip:hover { border-color: var(--wakfu); }
+.pop-chip.on { border-color: var(--wakfu); background: var(--wakfu-soft); color: var(--wakfu); }
+.pop-chip:focus-visible { outline: 2px solid var(--wakfu); outline-offset: 2px; }
+.pop-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.pop-head-actions { display: flex; gap: 6px; }
+.popular.min { padding: 8px 12px; }

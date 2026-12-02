@@ -16,6 +16,8 @@ data/
 │   ├── item-conditions.json      equip conditions of single items (Bonta Sword needs Bonta Ring...)
 │   ├── bonuses.json              mount, guild and Haven World bonuses; pet level
 │   └── spells/<class>.json       every spell and passive of each class
+├── community/                    made by scripts/wakfuli_sublimations.py from Wakfuli public builds
+│   └── sublimation-popularity.json  % of builds using each sublimation, per class and level
 ├── game/                         the game data itself: ids, numbers, links. No text.
 │   ├── items/                    gear and everything needed to understand an item
 │   ├── sublimations/             all sublimations, split by type

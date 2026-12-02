@@ -43,6 +43,24 @@ Then:
 
 Not counted yet: runes, sublimation effects, conditional effects ("below 50% HP…"), pets and mounts. See `TODO.md`.
 
+## Community data: which sublimations players use
+
+`scripts/wakfuli_sublimations.py` reads the public builds on [Wakfuli](https://wakfuli.com/builder/public) (no account needed) and counts, per class and level, how many builds use each normal, epic and relic sublimation. The result goes to `data/community/sublimation-popularity.json`.
+
+```
+python scripts/wakfuli_sublimations.py                     # every level, 20-245
+python scripts/wakfuli_sublimations.py --levels 245        # one level
+python scripts/wakfuli_sublimations.py --levels 200,245    # a few levels
+python scripts/wakfuli_sublimations.py --levels 170-245    # a range
+python scripts/wakfuli_sublimations.py --min-likes 1       # only count builds someone liked
+python scripts/wakfuli_sublimations.py --since 2026-06-01  # only count builds updated since then
+python scripts/wakfuli_sublimations.py --from-cache --min-likes 1   # recount the last downloads, no new requests
+```
+
+After each search, the page shows what is common for your class and level (or for every class, when Wakfuli has fewer than 10 builds of yours there) as chips you can pick. Nothing is used unless you pick it, or write "use the common sublimations" in the prompt.
+
+Scanning a level throws away everything stored for that level and keeps only the fresh download, so the numbers follow the current meta. Levels you don't scan keep their last download; the output file shows when each level was last fetched (`levelsFetchedAt`). Wakfuli builds sit on the usual level steps (20, 35, 50 ... 230, 245), so a range only finds builds at those levels. A full scan takes a few minutes: the script waits a little between requests to be gentle with the site.
+
 ## Project layout
 
 | Folder | Contents |

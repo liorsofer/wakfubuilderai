@@ -148,6 +148,45 @@ def items(
     return {"total": len(rows), "items": rows[offset:offset + limit]}
 
 
+POPULAR_MIN_BUILDS = 10  # below this many builds for a class, show what every class uses at that level
+POPULAR_MIN_PCT = 15.0   # only suggest what at least this share of builds uses
+
+
+@app.get("/api/popular")
+def popular(cls: str, level: int = Query(200, ge=1, le=245)):
+    """What Wakfuli players commonly use at this class and level (data/community/sublimation-popularity.json).
+    Suggestions only: the page offers them, the player picks."""
+    import json
+    path = ROOT / "data" / "community" / "sublimation-popularity.json"
+    if not path.exists():
+        return {"available": False}
+    pop = json.loads(path.read_text(encoding="utf-8"))
+    levels = sorted(int(x) for x in pop.get("allClasses", {}))
+    if not levels:
+        return {"available": False}
+    bracket = max([x for x in levels if x <= level] or [levels[0]])
+    mine = pop.get("classes", {}).get(cls, {}).get(str(bracket))
+    scope, data = ("class", mine) if mine and mine["builds"] >= POPULAR_MIN_BUILDS else ("all", pop["allClasses"][str(bracket)])
+    from .sublimations import families
+    caps = {sc.name: (f.max_level, sc.level) for f in families() for sc in f.scrolls}
+    ids = {}
+    for kind in ("epic", "relic"):
+        rows = json.loads((ROOT / "data" / "game" / "sublimations" / f"{kind}.json").read_text(encoding="utf-8"))
+        ids[kind] = {r["name"]: r["id"] for r in rows}
+    normal = []
+    for r in data["normal"]:
+        if r["pct"] < POPULAR_MIN_PCT or r["name"] not in caps:
+            continue
+        max_level, lv = caps[r["name"]]
+        copies = max(1, min(round(r.get("avgCopies", 1)), max_level // lv))  # never above the stacking cap
+        normal.append({"name": r["name"], "pct": r["pct"], "copies": copies})
+    pick = lambda kind: [{"id": ids[kind][r["name"]], "name": r["name"], "pct": r["pct"]}  # noqa: E731
+                         for r in data[kind] if r["name"] in ids[kind] and r["pct"] >= 5][:3]
+    return {"available": True, "class": cls, "level": level, "bracket": bracket, "scope": scope, "builds": data["builds"],
+            "fetchedAt": pop.get("levelsFetchedAt", {}).get(str(bracket)), "normal": normal[:8],
+            "epic": pick("epic"), "relic": pick("relic")}
+
+
 @app.get("/api/sublimations")
 def sublimations(lang: str = "en", type: str | None = None, q: str = "", max_level: int = 245):
     lang = lang_of(lang)
@@ -196,10 +235,11 @@ class SolveBody(BaseModel):
     element_count: int | None = Field(None, ge=0, le=4)
     secondary: list[str] | str = ["melee"]
     min_crit: int = Field(0, ge=0, le=100)
+    max_crit: int | None = Field(None, ge=0, le=100)
     min_res: int = Field(0, ge=0, le=90)
     min_ap: int = Field(0, ge=0, le=20)
     min_mp: int = Field(0, ge=0, le=12)
-    min_range: int = Field(0, ge=0, le=10)
+    min_range: int | None = Field(None, ge=0, le=10)  # None = no goal; 0 = never negative
     min_wp: int = Field(0, ge=0, le=20)
     min_lock: int = Field(0, ge=0, le=5000)
     min_dodge: int = Field(0, ge=0, le=5000)

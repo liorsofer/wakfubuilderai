@@ -38,7 +38,15 @@ def focus_of(req) -> list[str]:
     if isinstance(sec, str):
         sec = [] if sec in ("none", "") else [sec]
     return [x for x in sec if x in SECONDARY]
-DI_MAJOR_WORTH = 100  # the 10% damage-inflicted Major point, counted as this much mastery
+UNRAVELING_ID = 24132  # epic: converts 100% of critical mastery to elemental mastery at 40% crit or more
+UNRAVELING_MIN_CRIT = 40
+
+
+def di_worth(level: int) -> int:
+    """What 1% damage inflicted is worth, in objective units (100 = one point of mastery).
+    Damage grows with (1 + mastery/100) x (1 + DI/100), so 1% DI is worth about (100 + mastery)/100 points of
+    mastery; the mastery a build of this level usually reaches is estimated as 25 x level (5375 at 215)."""
+    return 100 + 25 * level
 PER_SLOT = 30  # candidates kept per slot after pre-filtering
 SINGLE_SLOTS = ("HEAD", "NECK", "CHEST", "BACK", "SHOULDERS", "BELT", "LEGS", "ACCESSORY", "PET")
 
@@ -51,11 +59,12 @@ class Request:
     element_count: int | None = None  # "2 elements": the solver picks which N elements; 0 = only plain Elemental Mastery
     secondary: list[str] | str = field(default_factory=lambda: ["melee"])
     min_crit: int = 0
+    max_crit: int | None = None  # crit ceiling (None or 100 = no ceiling)
     min_res: int = 0  # percent, on every element
     min_res_el: dict = field(default_factory=dict)  # percent for one element, e.g. {"fire": 85}
     min_ap: int = 0
     min_mp: int = 0
-    min_range: int = 0
+    min_range: int | None = None  # None = no goal; 0 = no negative range
     min_wp: int = 0
     min_lock: int = 0
     min_dodge: int = 0
@@ -177,10 +186,14 @@ SHORTFALL_WEIGHT = {"min_crit": 100, "min_ap": 3000, "min_mp": 3000, "min_range"
                     "min_lock": 2, "min_dodge": 2, "min_block": 100, "min_initiative": 3}
 
 
-def solve(req: Request, with_tradeoffs: bool = True, maximize: str | None = None, soft: bool = False) -> dict:
+def solve(req: Request, with_tradeoffs: bool = True, maximize: str | None = None, soft: bool = False,
+          retry: bool = True) -> dict:
     """maximize: instead of the normal objective, push one goal as high as possible (used for trade-offs)."""
     t0 = time.time()
     data = get_data()
+    if req.max_crit is not None and req.max_crit < req.min_crit:
+        return {"ok": False, "status": "BAD_REQUEST", "tradeoffs": [], "seconds": 0.0,
+                "message": f"Crit max ({req.max_crit}%) is below crit min ({req.min_crit}%)."}
     pre = check_build([], req.level, req.epic_sublimation, req.relic_sublimation)
     pre = [b for b in pre if b["rule"] == "sublimation-kind"]
     if pre:
@@ -206,10 +219,11 @@ def solve(req: Request, with_tradeoffs: bool = True, maximize: str | None = None
     m = cp_model.CpModel()
     shortfall = []  # soft mode: (goal, slack variable)
 
-    def goal(expr, target, name):
+    def goal(expr, target, name, zero_counts=False):
         """expr >= target; in soft mode it may fall short, and the shortfall is minimised first.
-        A goal of 0 (or less) means "no goal": nothing is added, so items with e.g. -1 Range stay allowed."""
-        if target is None or target <= 0:
+        A goal of 0 (or less) means "no goal", except with zero_counts (Range: 0 means "never below 0";
+        no goal at all is None, so items with e.g. -1 Range stay allowed)."""
+        if target is None or (target <= 0 and not zero_counts):
             return
         if not soft:
             m.Add(expr >= target)
@@ -264,7 +278,8 @@ def solve(req: Request, with_tradeoffs: bool = True, maximize: str | None = None
         return m.NewIntVar(0, min(cap, pts[branch]) if cap else pts[branch], name)
 
     P = {name: point_var(name) for name in POINT_OPTIONS}
-    M = {name: m.NewBoolVar(name) for name in ("major_ap", "major_mp", "major_range", "major_wp", "major_damage", "major_res")}
+    M = {name: m.NewBoolVar(name) for name in ("major_ap", "major_mp", "major_range", "major_wp", "major_damage", "major_res",
+                                                 "major_indirect")}
     m.Add(P["int_res"] + P["int_hp"] <= pts["intelligence"])
     m.Add(P["str_em"] + P["str_melee"] + P["str_distance"] + P["str_hp"] <= pts["strength"])
     m.Add(P["agi_lock"] + P["agi_dodge"] + P["agi_initiative"] + P["agi_lock_dodge"] + P["agi_fow"] <= pts["agility"])
@@ -281,6 +296,7 @@ def solve(req: Request, with_tradeoffs: bool = True, maximize: str | None = None
         rune_stats.add("initiative")
     rune_stats.update(SEC_STAT[f] for f in focus_of(req))
     sub_fams = usable(req, focus_of(req))
+    unravel = req.epic_sublimation == UNRAVELING_ID
     asked = asked_for(req)
     if asked and not maximize:
         # scrolls asked for by name: they must exist and fit under their family's level cap
@@ -425,7 +441,7 @@ def solve(req: Request, with_tradeoffs: bool = True, maximize: str | None = None
         "ap": 6 + M["major_ap"] + gear("ap"),
         "mp": 3 + bonus.get("mp", 0) + M["major_mp"] + gear("mp"),
         "range": bonus.get("range", 0) + M["major_range"] + gear("range"),
-        "wp": 6 + 2 * M["major_wp"] + gear("wp"),
+        "wp": 6 + bonus.get("wp", 0) + 2 * M["major_wp"] + gear("wp"),
         "crit": 3 + bonus.get("crit", 0) + P["fort_crit"] + gear("crit"),
         "block": P["fort_block"] + gear("block"),
         "crit_mastery": 4 * P["fort_crit_mastery"] + gear("crit_mastery"),
@@ -434,18 +450,24 @@ def solve(req: Request, with_tradeoffs: bool = True, maximize: str | None = None
         "rear": 6 * P["fort_rear"] + gear("rear"),
         "berserk": 8 * P["fort_berserk"] + gear("berserk"),
     }
+    if req.char_class == "eliotrope":  # Eliotrope: +1 MP when range is 2 or more
+        eli_mp = m.NewBoolVar("eliotrope_mp")
+        m.Add(totals["range"] >= 2).OnlyEnforceIf(eli_mp)
+        totals["mp"] = totals["mp"] + eli_mp
     if maximize != "min_crit":
         goal(totals["crit"], req.min_crit, "min_crit")
     if maximize != "min_ap":
         goal(totals["ap"], req.min_ap, "min_ap")
     if maximize != "min_mp":
         goal(totals["mp"], req.min_mp, "min_mp")
-    goal(totals["range"], req.min_range, "min_range")
+    goal(totals["range"], req.min_range, "min_range", zero_counts=True)
     goal(totals["wp"], req.min_wp, "min_wp")
+    if req.max_crit is not None and req.max_crit < 100:
+        m.Add(totals["crit"] <= req.max_crit)
     # sublimations "if secondary masteries are <= 0" (Ambition, Abandon, Pretension): every secondary mastery <= 0
     for f in sub_fams:
         if f.condition == "no_secondary":
-            for stat in ("melee", "distance", "rear", "berserk", "crit_mastery"):
+            for stat in ("melee", "distance", "rear", "berserk", *(() if unravel else ("crit_mastery",))):
                 m.Add(totals[stat] <= 0).OnlyEnforceIf(fam_used[f.family])
             m.Add(gear("heal_mastery") <= 0).OnlyEnforceIf(fam_used[f.family])
 
@@ -517,7 +539,10 @@ def solve(req: Request, with_tradeoffs: bool = True, maximize: str | None = None
         m.Add(lowest_res <= res[e])
 
     mastery = {}
-    em_points = 5 * P["str_em"] + 20 * M["major_mp"] + 40 * M["major_range"]
+    em_points = 5 * P["str_em"] + 20 * M["major_mp"] + 40 * M["major_range"] + 40 * M["major_indirect"]
+    if unravel:  # Unraveling: critical mastery becomes elemental mastery (needs 40% crit)
+        m.Add(totals["crit"] >= UNRAVELING_MIN_CRIT)
+        em_points = em_points + totals["crit_mastery"]
     for e in elements:
         mastery[e] = gear("mastery_all") + gear(f"mastery_{e}") + em_points + sum(mas_rand[e])
     weakest = m.NewIntVar(-10000, 100000, "weakest")
@@ -533,11 +558,14 @@ def solve(req: Request, with_tradeoffs: bool = True, maximize: str | None = None
     focus = focus_of(req)
     crit_weight = _crit_weight(req)
     hp = 50 + 10 * req.level + bonus.get("hp_per_level", 0) * req.level + 20 * P["str_hp"] + gear("hp")
-    objective = 100 * weakest + crit_weight * totals["crit_mastery"] + 100 * DI_MAJOR_WORTH * M["major_damage"]
+    # damage inflicted (Major point, Neutrality, Swiftness...) is worth real mastery: see di_worth
+    damage_inflicted = 10 * M["major_damage"] + sub("di")
+    objective = (100 * weakest + (0 if unravel else crit_weight) * totals["crit_mastery"]
+                 + di_worth(req.level) * damage_inflicted)
     for f in focus:
         if f != "crit":
             objective += 100 * totals[SEC_STAT[f]]
-    damage_mastery = weakest + sum(totals[SEC_STAT[f]] for f in focus)
+    damage_mastery = weakest + sum(totals[SEC_STAT[f]] for f in focus if not (unravel and f == "crit"))
     if maximize != "min_mastery" and req.min_mastery:
         goal(damage_mastery, req.min_mastery, "min_mastery")
     if maximize == "min_mastery":
@@ -563,7 +591,7 @@ def solve(req: Request, with_tradeoffs: bool = True, maximize: str | None = None
         # (a goal, or mastery). Without this, scrolls that add nothing useful (e.g. crit above the goal) could be placed.
         # an empty sublimation spot is worth something too: the player can add a damage-inflicted sublimation by hand
         # later. So a scroll is only placed when it is worth at least scroll_min_worth mastery (or reaches a goal).
-        main_objective -= (100 * scroll_min_worth() + 20) * sum(S.values())
+        main_objective -= (100 * scroll_min_worth(req.level) + 20) * sum(S.values())
         if soft and shortfall:
             # closest build, in two steps: first get as close to the goals as possible, then the best build at that distance
             penalty = sum(SHORTFALL_WEIGHT[n] * var for n, var in shortfall)
@@ -580,10 +608,26 @@ def solve(req: Request, with_tradeoffs: bool = True, maximize: str | None = None
     solver = cp_model.CpSolver()
     solver.parameters.max_time_in_seconds = req.time_limit
     solver.parameters.num_workers = req.workers
+    if sub_fams and not exact:
+        # keep the last good gear sets found on the way to the best one (for the exact sublimation step)
+        try:
+            solver.parameters.solution_pool_size = 32  # many share the same gear; distinct sets are kept below
+            solver.parameters.fill_additional_solutions_in_response = True
+        except (AttributeError, ValueError):  # older OR-Tools: no pool, only the best set is checked
+            pass
     status = solver.Solve(m)
+    seen_sets: list[set[int]] = []
+    if sub_fams and not exact and status in (cp_model.OPTIMAL, cp_model.FEASIBLE):
+        try:
+            for sol in solver.ResponseProto().additional_solutions:
+                ids = {i for i, var in x.items() if sol.values[var.Index()]}
+                if ids not in seen_sets:
+                    seen_sets.append(ids)
+        except (AttributeError, IndexError):
+            pass
     status_name = solver.StatusName(status)
 
-    if status == cp_model.UNKNOWN and not maximize and req.time_limit < MAX_TIME:
+    if status == cp_model.UNKNOWN and retry and not maximize and req.time_limit < MAX_TIME:
         # ran out of time before finding any set: that is not "impossible" - search again with more time
         again = solve(Request(**dict(req.__dict__, time_limit=min(MAX_TIME, req.time_limit * 3))), with_tradeoffs, soft)
         again["seconds"] = round(time.time() - t0, 1)
@@ -619,14 +663,25 @@ def solve(req: Request, with_tradeoffs: bool = True, maximize: str | None = None
                 "broken": broken, "tradeoffs": [], "seconds": round(time.time() - t0, 1)}
     slot_of = _assign_slots(chosen)
     if sub_fams and not exact:
-        # step 2: same gear, place each sublimation on an item whose runes can carry its colors
-        fixed = solve(Request(**dict(req.__dict__, only_items=[it.id for it in chosen], locked=[it.id for it in chosen])),
-                      with_tradeoffs=False, soft=soft)
-        if fixed.get("ok"):
-            fixed["seconds"] = round(time.time() - t0, 1)
-            fixed["candidates"] = len(items)
-            fixed["request"] = dict(fixed["request"], only_items=None, locked=req.locked)
-            return fixed
+        # Step 2: place each sublimation exactly (each item's runes must carry its scroll's colors). Step 1 is
+        # optimistic about colors, so its favourite gear set is not always the best once scrolls are placed for real.
+        # So: collect the next few gear sets step 1 likes (a couple of seconds each), pool all their items, and
+        # place the scrolls exactly over that pool, which can also mix items from different sets.
+        pool = {it.id for it in chosen}
+        for ids in seen_sets[:GEAR_TRIES]:  # other good gear sets step 1 found on its way to the best one
+            pool |= ids
+        best = solve(Request(**dict(req.__dict__, only_items=sorted(pool))), with_tradeoffs=False, soft=soft, retry=False)
+        if not best.get("ok"):  # pool too hard in the time: fall back to the first gear set alone
+            ids = [it.id for it in chosen]
+            best = solve(Request(**dict(req.__dict__, only_items=ids, locked=ids)), with_tradeoffs=False, soft=soft)
+        if best.get("ok"):
+            best["seconds"] = round(time.time() - t0, 1)
+            best["candidates"] = len(items)
+            best["gearPool"] = len(pool)
+            if best.get("status") == "OPTIMAL":
+                best["status"] = "FEASIBLE"  # best among the gear sets compared: not proven over every item
+            best["request"] = dict(best["request"], only_items=None, locked=req.locked)
+            return best
     sub_plan = _sub_plan(chosen, {k: v(var) for k, var in S.items()}, scroll_of, data, per_item)
     rune_plan = _rune_plan(chosen, slot_of, {k: v(var) for k, var in R.items()}, data, per_item,
                            {iid: p["pattern"] for iid, p in sub_plan.items()})
@@ -654,6 +709,7 @@ def solve(req: Request, with_tradeoffs: bool = True, maximize: str | None = None
         "characteristics": _sheet_guide({name: v(var) for name, var in P.items()}, [n for n, var in M.items() if v(var)], pts),
         "stats": {
             **stats,
+            **({"crit_mastery": 0, "critMasteryConverted": stats["crit_mastery"]} if unravel else {}),
             "hp": hp_val,
             "mastery": ({"any": v(mastery["any"])} if n_free == 0 else
                         {e: v(mastery[e]) for e in elements}),
@@ -695,7 +751,8 @@ POINT_OPTIONS = {
     "fort_berserk": ("fortune", "berserk_mastery"),
 }
 MAJOR_OPTIONS = {"major_ap": "ap", "major_mp": "mp_and_damage", "major_range": "range_and_damage", "major_wp": "wp",
-                 "major_damage": "damage_inflicted_percent", "major_res": "elemental_resistance"}
+                 "major_damage": "damage_inflicted_percent", "major_res": "elemental_resistance",
+                 "major_indirect": "indirect_damage"}
 
 
 def _sheet_guide(points: dict[str, int], majors: list[str], pts: dict[str, int]) -> dict:
@@ -714,12 +771,16 @@ def _sheet_guide(points: dict[str, int], majors: list[str], pts: dict[str, int])
     return out
 
 
+GEAR_TRIES = 4  # good gear sets (found on the way to the best) pooled for the exact sublimation placement
 MAX_TIME = 72.0  # seconds: a search that finds nothing in time is retried with 3x the time, up to this
 
 
-def scroll_min_worth() -> int:
+def scroll_min_worth(level: int = 200) -> int:
+    """Mastery a scroll must add to be worth a sublimation spot. scrollMinWorth is for level 200 and scales with
+    the level (20 at level 50, 98 at 245), since every sublimation gives less at low level."""
     from .sublimations import MODEL_FILE
-    return int(json.loads(MODEL_FILE.read_text(encoding="utf-8")).get("scrollMinWorth", 0))
+    at_200 = int(json.loads(MODEL_FILE.read_text(encoding="utf-8")).get("scrollMinWorth", 0))
+    return round(at_200 * level / 200)
 
 
 def white_sockets_default() -> int:
@@ -895,6 +956,7 @@ def _extra_stats(chosen: list[Item], rune_plan: dict, pts: dict, majors: list[st
         "armor_given": t("armor_given"),
         "armor_received": t("armor_received"),
         "damage_inflicted": (10 if "major_damage" in majors else 0) + sub_value("di"),
+        "indirect_damage": t("indirect_damage") + (10 if "major_indirect" in majors else 0),
     }
 
 

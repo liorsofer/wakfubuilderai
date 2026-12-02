@@ -69,13 +69,17 @@ CLASS_IDS = (
     "bellaphone", "cra", "ecaflip", "eliotrope", "eniripsa", "enutrof", "feca", "foggernaut", "huppermage",
     "iop", "masqueraider", "osamodas", "ouginak", "pandawa", "rogue", "sacrier", "sadida", "sram", "xelor",
 )
-# Start-of-combat / permanent class bonuses that change gear math (from data/manual/classes.json).
+# Permanent class bonuses that change gear math. Checked against Wakfuli's builder code (Dec 2026), which has
+# the full list: Eniripsa +2 HP/level, Sacrier +4 HP/level, Xelor +6 WP, Cra +1 range, Iop +1 MP,
+# Eliotrope +1 MP when range >= 2 (handled in the solver), Sram and Ecaflip +20% crit.
 CLASS_BONUSES: dict[str, dict] = {
+    "eniripsa": {"hp_per_level": 2},
     "sram": {"crit": 20},
     "ecaflip": {"crit": 20},
     "iop": {"mp": 1},
     "cra": {"range": 1},
     "sacrier": {"hp_per_level": 4},
+    "xelor": {"wp": 6},  # Xelors start with 12 WP instead of 6
 }
 
 
