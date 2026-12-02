@@ -1,0 +1,44 @@
+{
+  "40": {
+    "name": "Panadero"
+  },
+  "64": {
+    "name": "Campesino"
+  },
+  "71": {
+    "name": "Leñador"
+  },
+  "72": {
+    "name": "Herbolario"
+  },
+  "73": {
+    "name": "Minero"
+  },
+  "74": {
+    "name": "Peletero"
+  },
+  "75": {
+    "name": "Pescador"
+  },
+  "76": {
+    "name": "Cocinero"
+  },
+  "77": {
+    "name": "Armero"
+  },
+  "78": {
+    "name": "Joyero"
+  },
+  "79": {
+    "name": "Sastre"
+  },
+  "80": {
+    "name": "Marroquinero"
+  },
+  "81": {
+    "name": "Ebanista"
+  },
+  "83": {
+    "name": "Maestro de armas"
+  }
+}

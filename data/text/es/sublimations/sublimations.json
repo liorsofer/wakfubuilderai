@@ -1,0 +1,3246 @@
+{
+  "14186": {
+    "name": "Robusto",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "24130": {
+    "name": "Inflexibilidad",
+    "description": "Esta runa se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "24131": {
+    "name": "Constancia",
+    "description": "Esta runa se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "24132": {
+    "name": "Desenlace",
+    "description": "Esta runa se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "24133": {
+    "name": "Precisión quirúrgica",
+    "description": "Esta runa se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "24134": {
+    "name": "Medida",
+    "description": "Esta runa se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "24135": {
+    "name": "Rompecaparazón",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "24136": {
+    "name": "Alternancia",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador.",
+    "effects": ["Si el portador solo ha utilizado un elemento para ocasionar daños en su turno, gana +20% a los daños infligidos y curas realizadas con los otros elementos.", "Si el portador solo ha utilizado un elemento para causar daños durante su turno, gana +20% de dominio elemental en sus otros elementos."]
+  },
+  "24137": {
+    "name": "Confianza",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "24138": {
+    "name": "Brasero",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "25793": {
+    "name": "Salud de hierro",
+    "description": "Esta runa se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "25794": {
+    "name": "Ciencia del Posicionamiento",
+    "description": "Esta runa se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "25795": {
+    "name": "Anatomía",
+    "description": "Esta runa se engarza en un objeto épico para aumentar las características de su portador.",
+    "effects": ["Convierte el 50% del dominio elemental en dominio espalda (con una tasa de 1 por 1.3) en el lanzamiento del combate.", "Al principio del combate, si el dominio elemental más alto es mayor que el dominio de espaldas:", "-20% de daños infligidos", "40% de daños infligidos por la espalda"]
+  },
+  "25796": {
+    "name": "Brutalidad",
+    "description": "Esta runa se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "25797": {
+    "name": "Fuerza Hercúlea",
+    "description": "Esta runa se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "25798": {
+    "name": "Alternancia II",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador.",
+    "effects": ["Si el portador inflige daños con un elemento, gana +15% a los daños infligidos y curas realizadas con los otros elementos en el próximo hechizo.", "Solo se tiene en cuenta la primera línea de daños ocasionados por el hechizo."]
+  },
+  "25799": {
+    "name": "Exceso",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "25800": {
+    "name": "Sangre del Martirio",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "25801": {
+    "name": "Guardia Levantada",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "25802": {
+    "name": "Aura de Llamas",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "27111": {
+    "name": "Ruina II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["5% de daños indirectos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de daños indirectos",
+    "translation": "unofficial"
+  },
+  "27112": {
+    "name": "Devastación II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 3.",
+    "effects": ["1 PW, -30 voluntad"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10 voluntad",
+    "translation": "unofficial"
+  },
+  "27113": {
+    "name": "Estragos II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al principio del combate: todos los dominios +5% del nivel, todas las resistencias +3"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% del nivel en dominios, +3 de resistencias",
+    "translation": "unofficial"
+  },
+  "27114": {
+    "name": "Carnicería II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cuando los PdV están por encima del 90%: 15% del nivel en dominio elemental"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +15% del nivel en dominios elementales",
+    "translation": "unofficial"
+  },
+  "27115": {
+    "name": "Cicatrización II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["5% de puntos de vida (bonificación al modificador de PdV)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de PdV",
+    "translation": "unofficial"
+  },
+  "27116": {
+    "name": "Emboscada II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["4% de daños infligidos a los objetivos en contacto"]
+  },
+  "27117": {
+    "name": "Escapatoria II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Al principio del combate: 5% de anticipación (1 turno)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de anticipación",
+    "translation": "unofficial"
+  },
+  "27118": {
+    "name": "Determinación II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["-15% de daños indirectos recibidos"],
+    "effectsAtLevel": 2,
+    "perLevel": "Cada 2 niveles adicionales: -15% de daños indirectos recibidos",
+    "translation": "unofficial"
+  },
+  "27119": {
+    "name": "Tenacidad II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al final del turno, si el portador tiene 2 PA o más: 25 de resistencia elemental (1 turno)"],
+    "effectsAtLevel": 2,
+    "perLevel": "Cada 2 niveles adicionales: +25 de resistencia elemental",
+    "translation": "unofficial"
+  },
+  "27120": {
+    "name": "Solidez II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Reduce en un 400% del nivel los daños directos recibidos superiores al 20% de los PdV máx. (una vez por ronda)"],
+    "effectsAtLevel": 2,
+    "translation": "unofficial"
+  },
+  "27121": {
+    "name": "Firmeza II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 3.",
+    "effects": ["Tras sufrir una pérdida de 3 PA: 10 voluntad (3 turnos)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10 voluntad",
+    "translation": "unofficial"
+  },
+  "27122": {
+    "name": "Ligereza II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 3.",
+    "effects": ["Tras sufrir una pérdida de 3 PM: 10 voluntad (3 turnos)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10 voluntad",
+    "translation": "unofficial"
+  },
+  "27123": {
+    "name": "Topología II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 3.",
+    "effects": ["Al principio del combate: toda la esquiva del portador se convierte en armadura. La esquiva convertida se pierde"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: la armadura obtenida aumenta un 100%",
+    "translation": "unofficial"
+  },
+  "27124": {
+    "name": "Reprobación II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["-20 voluntad. Reduce en 1 la próxima pérdida de PA sufrida. El efecto se vuelve a aplicar cada turno"],
+    "effectsAtLevel": 2,
+    "perLevel": "Cada 2 niveles adicionales: reduce 1 pérdida de PA más",
+    "translation": "unofficial"
+  },
+  "27125": {
+    "name": "Estupefacción II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al principio del combate: 5% de golpe crítico (1 turno) y 5% del nivel en dominio crítico (1 turno)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% en ambos efectos",
+    "translation": "unofficial"
+  },
+  "27126": {
+    "name": "Frenesí II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["-20% de daños infligidos. Al principio del turno: 10% de daños infligidos por cada enemigo golpeado en el turno anterior"],
+    "effectsAtLevel": 2,
+    "translation": "unofficial"
+  },
+  "27127": {
+    "name": "Dimensionalidad II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["En el primer turno del portador: 1 PW (no regenerable)"],
+    "effectsAtLevel": 2,
+    "translation": "unofficial"
+  },
+  "27128": {
+    "name": "Teoría de la materia II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["50% de golpe crítico, -50% de daños y curas"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +50% de golpe crítico, -50% de daños y curas",
+    "translation": "unofficial"
+  },
+  "27129": {
+    "name": "Devolución de PA II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Recupera 1 PA al matar a un enemigo (1 activación por turno)"]
+  },
+  "27130": {
+    "name": "Aguante II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["-5% a los malus de características recibidos. Afecta a todos los malus de características (dominios, resistencias, armadura, golpe crítico, etc.) recibidos en combate y lanzados por una entidad distinta del portador. El valor siempre se redondea hacia abajo"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: -5%",
+    "translation": "unofficial"
+  },
+  "27131": {
+    "name": "Fragmentos de luna II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["3% de armadura recibida"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de armadura recibida",
+    "translation": "unofficial"
+  },
+  "27132": {
+    "name": "Velocidad II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["1 PM, -20% de daños infligidos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10% de daños infligidos",
+    "translation": "unofficial"
+  },
+  "27133": {
+    "name": "Guardado II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Al final del turno: los PA no utilizados se trasladan al turno siguiente (1 PA máx.)"],
+    "effectsAtLevel": 2,
+    "perLevel": "Cada 2 niveles adicionales: +1 PA máx.",
+    "translation": "unofficial"
+  },
+  "27134": {
+    "name": "Buena acción",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Según el pergamino, puede aumentar la potencia del efecto si se aplica en otros objetos equipables. Acumulación máx.: 1"
+  },
+  "27135": {
+    "name": "Vivacidad II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["1 PA, -150 de resistencia elemental"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +75 de resistencias",
+    "translation": "unofficial"
+  },
+  "27136": {
+    "name": "Crítico berserker II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cuando los PdV están por debajo del 50%: 5% de golpe crítico"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de golpe crítico",
+    "translation": "unofficial"
+  },
+  "27137": {
+    "name": "Visibilidad II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["1 alcance, -300 placaje, -300 esquiva"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +150 placaje, +150 esquiva",
+    "translation": "unofficial"
+  },
+  "27138": {
+    "name": "Ruina cíclica II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["20% de daños indirectos en los turnos pares"],
+    "effectsAtLevel": 2,
+    "translation": "unofficial"
+  },
+  "27139": {
+    "name": "Placaje berserker II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cuando los PdV están por debajo del 50%: 50% del nivel en placaje"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +50% del nivel en placaje",
+    "translation": "unofficial"
+  },
+  "27140": {
+    "name": "Estragos secundarios II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Al principio del combate: 3% de golpe crítico, 3% de anticipación, 3 voluntad"],
+    "effectsAtLevel": 2,
+    "perLevel": "Cada 2 niveles adicionales: +3% de golpe crítico, +3% de anticipación, +3 voluntad",
+    "translation": "unofficial"
+  },
+  "27141": {
+    "name": "Escapatoria lenta II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["3% de anticipación por turno (máx. 40)"],
+    "effectsAtLevel": 2,
+    "perLevel": "Por nivel adicional: +3% de anticipación",
+    "translation": "unofficial"
+  },
+  "27142": {
+    "name": "Emboscada alejada II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["4% de daños infligidos a los objetivos a 2 casillas (1 casilla entre el portador y el objetivo)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de daños",
+    "translation": "unofficial"
+  },
+  "27143": {
+    "name": "Espinas II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Realizar una anticipación otorga Preparación (+1 niv.)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +1 niv. de Preparación",
+    "translation": "unofficial"
+  },
+  "27144": {
+    "name": "Esquiva berserker II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cuando los PdV están por debajo del 50%: 50% del nivel en esquiva"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +50% del nivel en esquiva",
+    "translation": "unofficial"
+  },
+  "27145": {
+    "name": "Barrera a distancia II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Reduce los daños a distancia sufridos en un 50% del nivel, 2 veces por turno"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2 veces por turno",
+    "translation": "unofficial"
+  },
+  "27146": {
+    "name": "Barrera en melé II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Reduce los daños cuerpo a cuerpo sufridos en un 50% del nivel, 2 veces por turno"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2 veces por turno",
+    "translation": "unofficial"
+  },
+  "27147": {
+    "name": "Persistencia II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Al final del turno, si el portador tiene 6 PA o más: 60 de resistencia elemental (2 turnos)"],
+    "effectsAtLevel": 2,
+    "translation": "unofficial"
+  },
+  "27148": {
+    "name": "Terquedad II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Tras sufrir una pérdida de 2 PA: 5 voluntad (3 turnos)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5 voluntad",
+    "translation": "unofficial"
+  },
+  "27149": {
+    "name": "Soltura II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Tras sufrir una pérdida de 2 PM: 5 voluntad (3 turnos)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5 voluntad",
+    "translation": "unofficial"
+  },
+  "27150": {
+    "name": "Anticipación berserker II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cuando los PdV están por debajo del 50%: 5% de anticipación"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de anticipación",
+    "translation": "unofficial"
+  },
+  "27151": {
+    "name": "Pozo de vitalidad II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Aumenta un 5% los robos de vida realizados"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de robo de vida",
+    "translation": "unofficial"
+  },
+  "27152": {
+    "name": "Influjo II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["3% de golpe crítico"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de golpe crítico",
+    "translation": "unofficial"
+  },
+  "27153": {
+    "name": "Furor II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["-15% de daños infligidos. Al principio del turno: 5% de daños infligidos por cada entidad golpeada en el turno anterior"],
+    "effectsAtLevel": 2,
+    "translation": "unofficial"
+  },
+  "27154": {
+    "name": "Muralla II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al principio del combate: 150% del nivel en armadura"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +150% del nivel en armadura",
+    "translation": "unofficial"
+  },
+  "27155": {
+    "name": "Ciclotimia II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Turnos pares: 10 voluntad. Turnos impares: -10 voluntad"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10 voluntad en turnos pares, -10 voluntad en turnos impares",
+    "translation": "unofficial"
+  },
+  "27156": {
+    "name": "Devolución de PM II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Recupera 1 PM al matar a un enemigo (2 activaciones por turno)"],
+    "effectsAtLevel": 2,
+    "perLevel": "Cada 2 niveles adicionales: +1 PM",
+    "translation": "unofficial"
+  },
+  "27157": {
+    "name": "Prosperidad II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["3% a las bonificaciones de características recibidas. Afecta a todas las bonificaciones de características (dominios, resistencias, armadura) recibidas en combate y lanzadas por una entidad distinta del portador. El valor siempre se redondea hacia abajo"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% a las bonificaciones de características",
+    "translation": "unofficial"
+  },
+  "27158": {
+    "name": "Clamor II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["-20 voluntad. Reduce en 1 la próxima pérdida de PM sufrida. El efecto se vuelve a aplicar cada turno"],
+    "effectsAtLevel": 2,
+    "perLevel": "Cada 2 niveles adicionales: reduce 1 pérdida de PM más",
+    "translation": "unofficial"
+  },
+  "27159": {
+    "name": "Focalización II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["-15% de daños infligidos. Al principio del turno: 25% de daños infligidos si se golpeó a un solo enemigo en el turno anterior"],
+    "effectsAtLevel": 2,
+    "translation": "unofficial"
+  },
+  "27160": {
+    "name": "Longitud II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["2% de daños infligidos a los objetivos alineados a 2 casillas o más del portador"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños infligidos",
+    "translation": "unofficial"
+  },
+  "27161": {
+    "name": "Experto en anticipación II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["-50 de resistencia elemental, -15% de daños recibidos durante una anticipación"],
+    "effectsAtLevel": 2,
+    "translation": "unofficial"
+  },
+  "27162": {
+    "name": "Envoltorio rocoso II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["3% de armadura dada"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de armadura dada",
+    "translation": "unofficial"
+  },
+  "27163": {
+    "name": "Influjo lento II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["1% de golpe crítico por turno (máx. 30)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +1% de golpe crítico por turno",
+    "translation": "unofficial"
+  },
+  "27164": {
+    "name": "Experto en golpes críticos II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al final del turno, si se ha realizado un golpe crítico: cura un 2% de los PdV perdidos del lanzador"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de los PdV perdidos",
+    "translation": "unofficial"
+  },
+  "27186": {
+    "name": "Manejo: Dos manos",
+    "description": "Esta runa se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "27187": {
+    "name": "Manejo: Daga",
+    "description": "Esta runa se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "27188": {
+    "name": "Manejo: Escudo",
+    "description": "Esta runa se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "27189": {
+    "name": "Pacto Wakfu",
+    "description": "Esta runa se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "27190": {
+    "name": "Concentración Elemental",
+    "description": "Esta runa se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "27191": {
+    "name": "Brisa",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "27192": {
+    "name": "Directivas",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "27193": {
+    "name": "Seh",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "27194": {
+    "name": "Stasificación",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "27195": {
+    "name": "Arma de Luz",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "27282": {
+    "name": "Cicatrización",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Según el pergamino, puede aumentar la potencia del efecto si se aplica en otros objetos equipables. Acumulación máx.: 3",
+    "effects": ["5% de puntos de vida (bonificación al modificador de PdV)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de PdV",
+    "translation": "unofficial"
+  },
+  "27957": {
+    "name": "Integridad II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Al curar a un aliado con menos del 15% de PdV: cura un 7% de los PdV máx. del objetivo"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: cura al aliado +7% de los PdV máx. del objetivo",
+    "translation": "unofficial"
+  },
+  "27958": {
+    "name": "Lobo solitario II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Si no hay aliados a 1-4 casillas del portador: 2% de daños infligidos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños",
+    "translation": "unofficial"
+  },
+  "27959": {
+    "name": "Secreto de la vida II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Al principio del combate: reduce el dominio cura a 0, 10% de curas realizadas"],
+    "effectsAtLevel": 2,
+    "translation": "unofficial"
+  },
+  "27960": {
+    "name": "Tolerancia II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Al final del turno: el 50% de los PM no utilizados se trasladan al turno siguiente (1 PM máx.)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +1 PM máx.",
+    "translation": "unofficial"
+  },
+  "28383": {
+    "name": "Furia",
+    "description": "Esta runa se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "28384": {
+    "name": "Furia II",
+    "description": "Esta runa se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "28385": {
+    "name": "Pilar",
+    "description": "Esta runa se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "28386": {
+    "name": "Control del Espacio",
+    "description": "Esta runa se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "28387": {
+    "name": "Longevidad",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "28388": {
+    "name": "Energía ancestral",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador.",
+    "effects": ["Al principio del turno, con 6 PW o más:", "(Nivel máximo: 3)", "El estado se pierde si el personaje comienza su turno con menos de 6 PW"]
+  },
+  "28389": {
+    "name": "Salvación",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "28390": {
+    "name": "Apacible",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "28798": {
+    "name": "Arma sólida II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Al infligir daños a un enemigo con un arma: ese enemigo inflige -5% de daños al portador (1 turno, no acumulable). El portador debe llevar un escudo equipado"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: reduce los daños un -5% adicional",
+    "translation": "unofficial"
+  },
+  "28799": {
+    "name": "Potencia bruta II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al principio del combate: -1 PW máx. Por cada PW gastado durante el turno: 2% de daños infligidos (1 turno, máx. 30)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: -1 PW máx., +2% de daños",
+    "translation": "unofficial"
+  },
+  "28800": {
+    "name": "Respuesta ardiente II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Gana un 50% del nivel en Llameante al matar a un enemigo (1 activación por turno)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +50% del nivel",
+    "translation": "unofficial"
+  },
+  "28801": {
+    "name": "Influjo del Wakfu II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Cuando el portador empieza su turno con todos sus PW (o todo su SC): 10% de golpe crítico (1 turno)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10% de golpe crítico",
+    "translation": "unofficial"
+  },
+  "28802": {
+    "name": "Wakfu berserker II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Cuando el portador empieza su turno con el 50% o menos de sus PW (o de su SC): 3% de daños críticos infligidos (1 turno) y 100% del nivel en armadura"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de daños críticos, +100% del nivel en armadura",
+    "translation": "unofficial"
+  },
+  "28803": {
+    "name": "Arma envenenada II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["-20% de daños infligidos con un arma. Al infligir daños a un enemigo con un arma a dos manos: Incurable (nivel: coste en PA del arma) sobre el enemigo y el portador"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de daños infligidos con un arma",
+    "translation": "unofficial"
+  },
+  "28804": {
+    "name": "Robo de placaje II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["-10% de daños infligidos con un arma. Al infligir daños a un enemigo con un arma a dos manos: roba un 15% del nivel en placaje (1 turno, no acumulable)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: roba +15% del nivel en placaje",
+    "translation": "unofficial"
+  },
+  "28805": {
+    "name": "Robo de esquiva II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["-10% de daños infligidos con un arma. Al infligir daños a un enemigo con un arma a dos manos: roba un 15% del nivel en esquiva (1 turno, no acumulable)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +15% del nivel en esquiva",
+    "translation": "unofficial"
+  },
+  "28806": {
+    "name": "Contraataque II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cuando el portador sufre daños directos cuerpo a cuerpo (una vez por turno del atacante): inflige daños de luz al atacante (10% del nivel)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10% del nivel en daños",
+    "translation": "unofficial"
+  },
+  "28807": {
+    "name": "Experto en armas ligeras II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Si no hay escudo, daga ni arma a dos manos equipados al principio del combate: 25% del nivel en dominio elemental y 2% de daños infligidos a un objetivo con armadura"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +25% del nivel en dominio elemental, +2% de daños infligidos a un objetivo con armadura",
+    "translation": "unofficial"
+  },
+  "28808": {
+    "name": "Arcanos II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Si el portador del estado no posee armadura al final del turno:", "100% del nivel en armadura", "230 Armadura"]
+  },
+  "28809": {
+    "name": "Relaciones sociales II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["2% de daños por la espalda en los turnos pares, 2% de daños de frente en los turnos impares"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% en ambos efectos",
+    "translation": "unofficial"
+  },
+  "28810": {
+    "name": "Vuelta vital II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Cura: 10% de los PdV perdidos del lanzador al matar a un enemigo (2 activaciones por turno)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10% de PdV",
+    "translation": "unofficial"
+  },
+  "28811": {
+    "name": "Destrucción II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["3% de daños por la espalda, -2% de daños de frente y de lado"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de daños por la espalda, -2% de daños de frente/lado",
+    "translation": "unofficial"
+  },
+  "28812": {
+    "name": "Ser sensible II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Si hay dos aliados o más a 1-4 casillas del portador: 2% de daños infligidos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños",
+    "translation": "unofficial"
+  },
+  "28813": {
+    "name": "Longitud de armadura II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["8% de armadura dada a un aliado en línea y a distancia"]
+  },
+  "28814": {
+    "name": "Altruismo II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["4% curas realizadas a un aliado en línea y a distancia"]
+  },
+  "28815": {
+    "name": "Manía II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Los daños cuerpo a cuerpo quitan un 50% del nivel en armadura al objetivo, -3% de armadura recibida"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +50% del nivel en armadura quitada, -3% de armadura recibida",
+    "translation": "unofficial"
+  },
+  "28816": {
+    "name": "Naturaleza II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["2% de curas realizadas a un aliado adyacente a otro aliado"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de curas",
+    "translation": "unofficial"
+  },
+  "28817": {
+    "name": "Último aliento II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cuando el portador empieza su turno por debajo del 20% de PdV: 3% de daños infligidos (1 turno) y 50% del nivel en armadura"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de daños infligidos, +50% del nivel en armadura",
+    "translation": "unofficial"
+  },
+  "28818": {
+    "name": "Mano aliada II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Terminar el turno en contacto con un enemigo le aplica -5% de armadura recibida (1 turno)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: -5% de armadura recibida",
+    "translation": "unofficial"
+  },
+  "28819": {
+    "name": "Pie firme II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Terminar el turno en contacto con un enemigo le aplica -5% de curas realizadas (1 turno)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: -5% de curas",
+    "translation": "unofficial"
+  },
+  "28822": {
+    "name": "Ruina I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["5% de daños indirectos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de daños indirectos",
+    "translation": "unofficial"
+  },
+  "28823": {
+    "name": "Ruina III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["5% de daños indirectos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de daños indirectos",
+    "translation": "unofficial"
+  },
+  "28824": {
+    "name": "Devastación I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 3.",
+    "effects": ["1 PW, -30 voluntad"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10 voluntad",
+    "translation": "unofficial"
+  },
+  "28825": {
+    "name": "Devastación III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 3.",
+    "effects": ["1 PW, -30 voluntad"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10 voluntad",
+    "translation": "unofficial"
+  },
+  "28826": {
+    "name": "Estragos I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al principio del combate: todos los dominios +5% del nivel, todas las resistencias +3"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% del nivel en dominios, +3 de resistencias",
+    "translation": "unofficial"
+  },
+  "28827": {
+    "name": "Estragos III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al principio del combate: todos los dominios +5% del nivel, todas las resistencias +3"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% del nivel en dominios, +3 de resistencias",
+    "translation": "unofficial"
+  },
+  "28828": {
+    "name": "Carnicería I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cuando los PdV están por encima del 90%: 15% del nivel en dominio elemental"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +15% del nivel en dominios elementales",
+    "translation": "unofficial"
+  },
+  "28829": {
+    "name": "Carnicería III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cuando los PdV están por encima del 90%: 15% del nivel en dominio elemental"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +15% del nivel en dominios elementales",
+    "translation": "unofficial"
+  },
+  "28830": {
+    "name": "Cicatrización I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["5% de puntos de vida (bonificación al modificador de PdV)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de PdV",
+    "translation": "unofficial"
+  },
+  "28831": {
+    "name": "Cicatrización III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["5% de puntos de vida (bonificación al modificador de PdV)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de PdV",
+    "translation": "unofficial"
+  },
+  "28832": {
+    "name": "Emboscada I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["2% de daños infligidos a los objetivos en contacto"]
+  },
+  "28833": {
+    "name": "Emboscada III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["6% de daños infligidos a los objetivos en contacto"]
+  },
+  "28834": {
+    "name": "Escapatoria I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Al principio del combate: 5% de anticipación (1 turno)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de anticipación",
+    "translation": "unofficial"
+  },
+  "28835": {
+    "name": "Escapatoria III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Al principio del combate: 5% de anticipación (1 turno)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de anticipación",
+    "translation": "unofficial"
+  },
+  "28836": {
+    "name": "Firmeza I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 3.",
+    "effects": ["Tras sufrir una pérdida de 3 PA: 10 voluntad (3 turnos)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10 voluntad",
+    "translation": "unofficial"
+  },
+  "28837": {
+    "name": "Firmeza III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 3.",
+    "effects": ["Tras sufrir una pérdida de 3 PA: 10 voluntad (3 turnos)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10 voluntad",
+    "translation": "unofficial"
+  },
+  "28838": {
+    "name": "Ligereza I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 3.",
+    "effects": ["Tras sufrir una pérdida de 3 PM: 10 voluntad (3 turnos)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10 voluntad",
+    "translation": "unofficial"
+  },
+  "28839": {
+    "name": "Ligereza III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 3.",
+    "effects": ["Tras sufrir una pérdida de 3 PM: 10 voluntad (3 turnos)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10 voluntad",
+    "translation": "unofficial"
+  },
+  "28840": {
+    "name": "Topología I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 3.",
+    "effects": ["Al principio del combate: toda la esquiva del portador se convierte en armadura. La esquiva convertida se pierde"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: la armadura obtenida aumenta un 100%",
+    "translation": "unofficial"
+  },
+  "28841": {
+    "name": "Topología III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 3.",
+    "effects": ["Al principio del combate: toda la esquiva del portador se convierte en armadura. La esquiva convertida se pierde"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: la armadura obtenida aumenta un 100%",
+    "translation": "unofficial"
+  },
+  "28842": {
+    "name": "Teoría de la materia I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["50% de golpe crítico, -50% de daños y curas"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +50% de golpe crítico, -50% de daños y curas",
+    "translation": "unofficial"
+  },
+  "28843": {
+    "name": "Aguante I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["-5% a los malus de características recibidos. Afecta a todos los malus de características (dominios, resistencias, armadura, golpe crítico, etc.) recibidos en combate y lanzados por una entidad distinta del portador. El valor siempre se redondea hacia abajo"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: -5%",
+    "translation": "unofficial"
+  },
+  "28844": {
+    "name": "Aguante III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["-5% a los malus de características recibidos. Afecta a todos los malus de características (dominios, resistencias, armadura, golpe crítico, etc.) recibidos en combate y lanzados por una entidad distinta del portador. El valor siempre se redondea hacia abajo"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: -5%",
+    "translation": "unofficial"
+  },
+  "28845": {
+    "name": "Fragmentos de luna I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["3% de armadura recibida"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de armadura recibida",
+    "translation": "unofficial"
+  },
+  "28846": {
+    "name": "Fragmentos de luna III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["3% de armadura recibida"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de armadura recibida",
+    "translation": "unofficial"
+  },
+  "28847": {
+    "name": "Velocidad I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["1 PM, -20% de daños infligidos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10% de daños infligidos",
+    "translation": "unofficial"
+  },
+  "28848": {
+    "name": "Vivacidad I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["1 PA, -150 de resistencia elemental"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +75 de resistencias",
+    "translation": "unofficial"
+  },
+  "28849": {
+    "name": "Crítico berserker I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cuando los PdV están por debajo del 50%: 5% de golpe crítico"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de golpe crítico",
+    "translation": "unofficial"
+  },
+  "28850": {
+    "name": "Crítico berserker III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cuando los PdV están por debajo del 50%: 5% de golpe crítico"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de golpe crítico",
+    "translation": "unofficial"
+  },
+  "28851": {
+    "name": "Visibilidad I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["1 alcance, -300 placaje, -300 esquiva"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +150 placaje, +150 esquiva",
+    "translation": "unofficial"
+  },
+  "28852": {
+    "name": "Placaje berserker I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cuando los PdV están por debajo del 50%: 50% del nivel en placaje"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +50% del nivel en placaje",
+    "translation": "unofficial"
+  },
+  "28853": {
+    "name": "Placaje berserker III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cuando los PdV están por debajo del 50%: 50% del nivel en placaje"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +50% del nivel en placaje",
+    "translation": "unofficial"
+  },
+  "28854": {
+    "name": "Emboscada alejada I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["4% de daños infligidos a los objetivos a 2 casillas (1 casilla entre el portador y el objetivo)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de daños",
+    "translation": "unofficial"
+  },
+  "28855": {
+    "name": "Emboscada alejada III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["4% de daños infligidos a los objetivos a 2 casillas (1 casilla entre el portador y el objetivo)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de daños",
+    "translation": "unofficial"
+  },
+  "28856": {
+    "name": "Espinas I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Realizar una anticipación otorga Preparación (+1 niv.)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +1 niv. de Preparación",
+    "translation": "unofficial"
+  },
+  "28857": {
+    "name": "Espinas III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Realizar una anticipación otorga Preparación (+1 niv.)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +1 niv. de Preparación",
+    "translation": "unofficial"
+  },
+  "28858": {
+    "name": "Esquiva berserker I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cuando los PdV están por debajo del 50%: 50% del nivel en esquiva"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +50% del nivel en esquiva",
+    "translation": "unofficial"
+  },
+  "28859": {
+    "name": "Esquiva berserker III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cuando los PdV están por debajo del 50%: 50% del nivel en esquiva"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +50% del nivel en esquiva",
+    "translation": "unofficial"
+  },
+  "28860": {
+    "name": "Barrera a distancia I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Reduce los daños a distancia sufridos en un 50% del nivel, 2 veces por turno"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2 veces por turno",
+    "translation": "unofficial"
+  },
+  "28861": {
+    "name": "Barrera a distancia III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Reduce los daños a distancia sufridos en un 50% del nivel, 2 veces por turno"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2 veces por turno",
+    "translation": "unofficial"
+  },
+  "28862": {
+    "name": "Barrera en melé I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Reduce los daños cuerpo a cuerpo sufridos en un 50% del nivel, 2 veces por turno"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2 veces por turno",
+    "translation": "unofficial"
+  },
+  "28863": {
+    "name": "Barrera en melé III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Reduce los daños cuerpo a cuerpo sufridos en un 50% del nivel, 2 veces por turno"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2 veces por turno",
+    "translation": "unofficial"
+  },
+  "28864": {
+    "name": "Terquedad I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Tras sufrir una pérdida de 2 PA: 5 voluntad (3 turnos)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5 voluntad",
+    "translation": "unofficial"
+  },
+  "28865": {
+    "name": "Firmeza II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 3.",
+    "effects": ["Tras sufrir una pérdida de 3 PA: 10 voluntad (3 turnos)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10 voluntad",
+    "translation": "unofficial"
+  },
+  "28866": {
+    "name": "Soltura I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Tras sufrir una pérdida de 2 PM: 5 voluntad (3 turnos)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5 voluntad",
+    "translation": "unofficial"
+  },
+  "28867": {
+    "name": "Anticipación berserker I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cuando los PdV están por debajo del 50%: 5% de anticipación"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de anticipación",
+    "translation": "unofficial"
+  },
+  "28868": {
+    "name": "Anticipación berserker III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cuando los PdV están por debajo del 50%: 5% de anticipación"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de anticipación",
+    "translation": "unofficial"
+  },
+  "28869": {
+    "name": "Pozo de vitalidad I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Aumenta un 5% los robos de vida realizados"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de robo de vida",
+    "translation": "unofficial"
+  },
+  "28870": {
+    "name": "Pozo de vitalidad III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Aumenta un 5% los robos de vida realizados"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de robo de vida",
+    "translation": "unofficial"
+  },
+  "28871": {
+    "name": "Influjo I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["3% de golpe crítico"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de golpe crítico",
+    "translation": "unofficial"
+  },
+  "28872": {
+    "name": "Influjo III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["3% de golpe crítico"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de golpe crítico",
+    "translation": "unofficial"
+  },
+  "28873": {
+    "name": "Muralla I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al principio del combate: 150% del nivel en armadura"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +150% del nivel en armadura",
+    "translation": "unofficial"
+  },
+  "28874": {
+    "name": "Muralla III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al principio del combate: 150% del nivel en armadura"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +150% del nivel en armadura",
+    "translation": "unofficial"
+  },
+  "28875": {
+    "name": "Ciclotimia I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Turnos pares: 10 voluntad. Turnos impares: -10 voluntad"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10 voluntad en turnos pares, -10 voluntad en turnos impares",
+    "translation": "unofficial"
+  },
+  "28876": {
+    "name": "Prosperidad I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["3% a las bonificaciones de características recibidas. Afecta a todas las bonificaciones de características (dominios, resistencias, armadura) recibidas en combate y lanzadas por una entidad distinta del portador. El valor siempre se redondea hacia abajo"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% a las bonificaciones de características",
+    "translation": "unofficial"
+  },
+  "28877": {
+    "name": "Prosperidad III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["3% a las bonificaciones de características recibidas. Afecta a todas las bonificaciones de características (dominios, resistencias, armadura) recibidas en combate y lanzadas por una entidad distinta del portador. El valor siempre se redondea hacia abajo"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% a las bonificaciones de características",
+    "translation": "unofficial"
+  },
+  "28878": {
+    "name": "Longitud I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["2% de daños infligidos a los objetivos alineados a 2 casillas o más del portador"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños infligidos",
+    "translation": "unofficial"
+  },
+  "28879": {
+    "name": "Longitud III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["2% de daños infligidos a los objetivos alineados a 2 casillas o más del portador"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños infligidos",
+    "translation": "unofficial"
+  },
+  "28880": {
+    "name": "Envoltorio rocoso I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["3% de armadura dada"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de armadura dada",
+    "translation": "unofficial"
+  },
+  "28881": {
+    "name": "Envoltorio rocoso III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["3% de armadura dada"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de armadura dada",
+    "translation": "unofficial"
+  },
+  "28882": {
+    "name": "Influjo lento I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["1% de golpe crítico por turno (máx. 30)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +1% de golpe crítico por turno",
+    "translation": "unofficial"
+  },
+  "28883": {
+    "name": "Influjo lento III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["1% de golpe crítico por turno (máx. 30)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +1% de golpe crítico por turno",
+    "translation": "unofficial"
+  },
+  "28884": {
+    "name": "Experto en golpes críticos I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al final del turno, si se ha realizado un golpe crítico: cura un 2% de los PdV perdidos del lanzador"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de los PdV perdidos",
+    "translation": "unofficial"
+  },
+  "28885": {
+    "name": "Experto en golpes críticos III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al final del turno, si se ha realizado un golpe crítico: cura un 2% de los PdV perdidos del lanzador"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de los PdV perdidos",
+    "translation": "unofficial"
+  },
+  "28886": {
+    "name": "Estupefacción I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al principio del combate: 5% de golpe crítico (1 turno) y 5% del nivel en dominio crítico (1 turno)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% en ambos efectos",
+    "translation": "unofficial"
+  },
+  "28887": {
+    "name": "Estupefacción III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al principio del combate: 5% de golpe crítico (1 turno) y 5% del nivel en dominio crítico (1 turno)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% en ambos efectos",
+    "translation": "unofficial"
+  },
+  "28888": {
+    "name": "Integridad I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Al curar a un aliado con menos del 15% de PdV: cura un 7% de los PdV máx. del objetivo"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: cura al aliado +7% de los PdV máx. del objetivo",
+    "translation": "unofficial"
+  },
+  "28889": {
+    "name": "Lobo solitario I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Si no hay aliados a 1-4 casillas del portador: 2% de daños infligidos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños",
+    "translation": "unofficial"
+  },
+  "28890": {
+    "name": "Lobo solitario III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Si no hay aliados a 1-4 casillas del portador: 2% de daños infligidos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños",
+    "translation": "unofficial"
+  },
+  "28891": {
+    "name": "Tolerancia I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Al final del turno: el 50% de los PM no utilizados se trasladan al turno siguiente (1 PM máx.)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +1 PM máx.",
+    "translation": "unofficial"
+  },
+  "28893": {
+    "name": "Arma sólida I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Al infligir daños a un enemigo con un arma: ese enemigo inflige -5% de daños al portador (1 turno, no acumulable). El portador debe llevar un escudo equipado"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: reduce los daños un -5% adicional",
+    "translation": "unofficial"
+  },
+  "28894": {
+    "name": "Potencia bruta I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al principio del combate: -1 PW máx. Por cada PW gastado durante el turno: 2% de daños infligidos (1 turno, máx. 30)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: -1 PW máx., +2% de daños",
+    "translation": "unofficial"
+  },
+  "28895": {
+    "name": "Potencia bruta III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al principio del combate: -1 PW máx. Por cada PW gastado durante el turno: 2% de daños infligidos (1 turno, máx. 30)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: -1 PW máx., +2% de daños",
+    "translation": "unofficial"
+  },
+  "28896": {
+    "name": "Respuesta ardiente I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Gana un 50% del nivel en Llameante al matar a un enemigo (1 activación por turno)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +50% del nivel",
+    "translation": "unofficial"
+  },
+  "28897": {
+    "name": "Influjo del Wakfu I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Cuando el portador empieza su turno con todos sus PW (o todo su SC): 10% de golpe crítico (1 turno)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10% de golpe crítico",
+    "translation": "unofficial"
+  },
+  "28898": {
+    "name": "Wakfu berserker I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Cuando el portador empieza su turno con el 50% o menos de sus PW (o de su SC): 3% de daños críticos infligidos (1 turno) y 100% del nivel en armadura"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de daños críticos, +100% del nivel en armadura",
+    "translation": "unofficial"
+  },
+  "28899": {
+    "name": "Wakfu berserker III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Cuando el portador empieza su turno con el 50% o menos de sus PW (o de su SC): 3% de daños críticos infligidos (1 turno) y 100% del nivel en armadura"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de daños críticos, +100% del nivel en armadura",
+    "translation": "unofficial"
+  },
+  "28900": {
+    "name": "Arma envenenada I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["-20% de daños infligidos con un arma. Al infligir daños a un enemigo con un arma a dos manos: Incurable (nivel: coste en PA del arma) sobre el enemigo y el portador"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de daños infligidos con un arma",
+    "translation": "unofficial"
+  },
+  "28901": {
+    "name": "Arma envenenada III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["-20% de daños infligidos con un arma. Al infligir daños a un enemigo con un arma a dos manos: Incurable (nivel: coste en PA del arma) sobre el enemigo y el portador"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de daños infligidos con un arma",
+    "translation": "unofficial"
+  },
+  "28902": {
+    "name": "Robo de placaje I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["-10% de daños infligidos con un arma. Al infligir daños a un enemigo con un arma a dos manos: roba un 15% del nivel en placaje (1 turno, no acumulable)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: roba +15% del nivel en placaje",
+    "translation": "unofficial"
+  },
+  "28903": {
+    "name": "Robo de placaje III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["-10% de daños infligidos con un arma. Al infligir daños a un enemigo con un arma a dos manos: roba un 15% del nivel en placaje (1 turno, no acumulable)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: roba +15% del nivel en placaje",
+    "translation": "unofficial"
+  },
+  "28904": {
+    "name": "Robo de esquiva I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["-10% de daños infligidos con un arma. Al infligir daños a un enemigo con un arma a dos manos: roba un 15% del nivel en esquiva (1 turno, no acumulable)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +15% del nivel en esquiva",
+    "translation": "unofficial"
+  },
+  "28905": {
+    "name": "Robo de esquiva III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["-10% de daños infligidos con un arma. Al infligir daños a un enemigo con un arma a dos manos: roba un 15% del nivel en esquiva (1 turno, no acumulable)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +15% del nivel en esquiva",
+    "translation": "unofficial"
+  },
+  "28906": {
+    "name": "Contraataque I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cuando el portador sufre daños directos cuerpo a cuerpo (una vez por turno del atacante): inflige daños de luz al atacante (10% del nivel)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10% del nivel en daños",
+    "translation": "unofficial"
+  },
+  "28907": {
+    "name": "Contraataque III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cuando el portador sufre daños directos cuerpo a cuerpo (una vez por turno del atacante): inflige daños de luz al atacante (10% del nivel)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10% del nivel en daños",
+    "translation": "unofficial"
+  },
+  "28908": {
+    "name": "Experto en armas ligeras I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Si no hay escudo, daga ni arma a dos manos equipados al principio del combate: 25% del nivel en dominio elemental y 2% de daños infligidos a un objetivo con armadura"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +25% del nivel en dominio elemental, +2% de daños infligidos a un objetivo con armadura",
+    "translation": "unofficial"
+  },
+  "28909": {
+    "name": "Experto en armas ligeras III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Si no hay escudo, daga ni arma a dos manos equipados al principio del combate: 25% del nivel en dominio elemental y 2% de daños infligidos a un objetivo con armadura"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +25% del nivel en dominio elemental, +2% de daños infligidos a un objetivo con armadura",
+    "translation": "unofficial"
+  },
+  "28910": {
+    "name": "Arcanos I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Si el portador del estado no posee armadura al final del turno:", "50% del nivel en armadura", "115 Armadura"]
+  },
+  "28911": {
+    "name": "Arcanos III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Si el portador del estado no posee armadura al final del turno:", "150% del nivel en armadura", "345 Armadura"]
+  },
+  "28912": {
+    "name": "Relaciones sociales I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["2% de daños por la espalda en los turnos pares, 2% de daños de frente en los turnos impares"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% en ambos efectos",
+    "translation": "unofficial"
+  },
+  "28913": {
+    "name": "Relaciones sociales III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["2% de daños por la espalda en los turnos pares, 2% de daños de frente en los turnos impares"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% en ambos efectos",
+    "translation": "unofficial"
+  },
+  "28914": {
+    "name": "Vuelta vital I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Cura: 10% de los PdV perdidos del lanzador al matar a un enemigo (2 activaciones por turno)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10% de PdV",
+    "translation": "unofficial"
+  },
+  "28915": {
+    "name": "Destrucción I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["3% de daños por la espalda, -2% de daños de frente y de lado"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de daños por la espalda, -2% de daños de frente/lado",
+    "translation": "unofficial"
+  },
+  "28916": {
+    "name": "Destrucción III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["3% de daños por la espalda, -2% de daños de frente y de lado"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de daños por la espalda, -2% de daños de frente/lado",
+    "translation": "unofficial"
+  },
+  "28917": {
+    "name": "Ser sensible I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Si hay dos aliados o más a 1-4 casillas del portador: 2% de daños infligidos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños",
+    "translation": "unofficial"
+  },
+  "28918": {
+    "name": "Ser sensible III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Si hay dos aliados o más a 1-4 casillas del portador: 2% de daños infligidos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños",
+    "translation": "unofficial"
+  },
+  "28919": {
+    "name": "Longitud de armadura I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["4% de armadura dada a un aliado en línea y a distancia"]
+  },
+  "28920": {
+    "name": "Longitud de armadura III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["12% de armadura dada a un aliado en línea y a distancia"]
+  },
+  "28921": {
+    "name": "Altruismo I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["2% curas realizadas a un aliado en línea y a distancia"]
+  },
+  "28922": {
+    "name": "Altruismo III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["6% curas realizadas a un aliado en línea y a distancia"]
+  },
+  "28923": {
+    "name": "Manía I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Los daños cuerpo a cuerpo quitan un 50% del nivel en armadura al objetivo, -3% de armadura recibida"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +50% del nivel en armadura quitada, -3% de armadura recibida",
+    "translation": "unofficial"
+  },
+  "28924": {
+    "name": "Manía III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Los daños cuerpo a cuerpo quitan un 50% del nivel en armadura al objetivo, -3% de armadura recibida"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +50% del nivel en armadura quitada, -3% de armadura recibida",
+    "translation": "unofficial"
+  },
+  "28925": {
+    "name": "Naturaleza I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["2% de curas realizadas a un aliado adyacente a otro aliado"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de curas",
+    "translation": "unofficial"
+  },
+  "28926": {
+    "name": "Naturaleza III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["2% de curas realizadas a un aliado adyacente a otro aliado"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de curas",
+    "translation": "unofficial"
+  },
+  "28927": {
+    "name": "Último aliento I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cuando el portador empieza su turno por debajo del 20% de PdV: 3% de daños infligidos (1 turno) y 50% del nivel en armadura"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de daños infligidos, +50% del nivel en armadura",
+    "translation": "unofficial"
+  },
+  "28928": {
+    "name": "Último aliento III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cuando el portador empieza su turno por debajo del 20% de PdV: 3% de daños infligidos (1 turno) y 50% del nivel en armadura"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de daños infligidos, +50% del nivel en armadura",
+    "translation": "unofficial"
+  },
+  "28929": {
+    "name": "Mano aliada I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Terminar el turno en contacto con un enemigo le aplica -5% de armadura recibida (1 turno)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: -5% de armadura recibida",
+    "translation": "unofficial"
+  },
+  "28930": {
+    "name": "Mano aliada III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Terminar el turno en contacto con un enemigo le aplica -5% de armadura recibida (1 turno)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: -5% de armadura recibida",
+    "translation": "unofficial"
+  },
+  "28931": {
+    "name": "Pie firme I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Terminar el turno en contacto con un enemigo le aplica -5% de curas realizadas (1 turno)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: -5% de curas",
+    "translation": "unofficial"
+  },
+  "28932": {
+    "name": "Pie firme III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Terminar el turno en contacto con un enemigo le aplica -5% de curas realizadas (1 turno)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: -5% de curas",
+    "translation": "unofficial"
+  },
+  "28933": {
+    "name": "Media vuelta II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Cuando el portador del estado sufre daños directos en el cuerpo a cuerpo, una vez por turno del atacante:", "El portador del estado se gira hacia él"]
+  },
+  "28942": {
+    "name": "Coraje I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["2% de daños y curas no críticos infligidos, -2% de daños y curas críticos infligidos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños/curas no críticos, -2% de daños/curas críticos",
+    "translation": "unofficial"
+  },
+  "28943": {
+    "name": "Coraje II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["2% de daños y curas no críticos infligidos, -2% de daños y curas críticos infligidos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños/curas no críticos, -2% de daños/curas críticos",
+    "translation": "unofficial"
+  },
+  "28944": {
+    "name": "Coraje III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["2% de daños y curas no críticos infligidos, -2% de daños y curas críticos infligidos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños/curas no críticos, -2% de daños/curas críticos",
+    "translation": "unofficial"
+  },
+  "28988": {
+    "name": "Revigorización I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["-10% de curas realizadas. El portador se cura un 4% de las curas realizadas a sus aliados"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% curado",
+    "translation": "unofficial"
+  },
+  "28989": {
+    "name": "Revigorización II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["-10% de curas realizadas. El portador se cura un 4% de las curas realizadas a sus aliados"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% curado",
+    "translation": "unofficial"
+  },
+  "28990": {
+    "name": "Revigorización III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["-10% de curas realizadas. El portador se cura un 4% de las curas realizadas a sus aliados"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% curado",
+    "translation": "unofficial"
+  },
+  "28991": {
+    "name": "Precaución I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al terminar el turno con menos del 50% de PdV: cura un 5% de los PdV que faltan"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de los PdV que faltan",
+    "translation": "unofficial"
+  },
+  "28992": {
+    "name": "Precaución II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al terminar el turno con menos del 50% de PdV: cura un 5% de los PdV que faltan"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de los PdV que faltan",
+    "translation": "unofficial"
+  },
+  "28993": {
+    "name": "Precaución III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al terminar el turno con menos del 50% de PdV: cura un 5% de los PdV que faltan"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de los PdV que faltan",
+    "translation": "unofficial"
+  },
+  "28994": {
+    "name": "Crítico técnico I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["El primer golpe crítico del turno inflige un 6% de daños adicionales; los siguientes infligen un -3% de daños"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +6% de daños adicionales, -3% de daños",
+    "translation": "unofficial"
+  },
+  "28995": {
+    "name": "Crítico técnico II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["El primer golpe crítico del turno inflige un 6% de daños adicionales; los siguientes infligen un -3% de daños"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +6% de daños adicionales, -3% de daños",
+    "translation": "unofficial"
+  },
+  "28996": {
+    "name": "Anticipación ofensiva I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Al realizar una anticipación ante un ataque enemigo directo: 2% de daños infligidos (1 turno), -10% de anticipación"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños",
+    "translation": "unofficial"
+  },
+  "28997": {
+    "name": "Anticipación ofensiva II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Al realizar una anticipación ante un ataque enemigo directo: 2% de daños infligidos (1 turno), -10% de anticipación"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños",
+    "translation": "unofficial"
+  },
+  "28998": {
+    "name": "Crítico táctico I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["3% de daños críticos infligidos si el objetivo tiene más del 50% de PdV, -3% si tiene el 50% o menos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de daños críticos si PdV > 50%, -3% si PdV <= 50%",
+    "translation": "unofficial"
+  },
+  "28999": {
+    "name": "Crítico táctico II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["3% de daños críticos infligidos si el objetivo tiene más del 50% de PdV, -3% si tiene el 50% o menos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de daños críticos si PdV > 50%, -3% si PdV <= 50%",
+    "translation": "unofficial"
+  },
+  "29000": {
+    "name": "Crítico táctico III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["3% de daños críticos infligidos si el objetivo tiene más del 50% de PdV, -3% si tiene el 50% o menos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de daños críticos si PdV > 50%, -3% si PdV <= 50%",
+    "translation": "unofficial"
+  },
+  "29001": {
+    "name": "Neutralidad I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al principio del primer turno, si los dominios secundarios son <= 0: 8% de daños infligidos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +8% de daños",
+    "translation": "unofficial"
+  },
+  "29002": {
+    "name": "Neutralidad II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al principio del primer turno, si los dominios secundarios son <= 0: 8% de daños infligidos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +8% de daños",
+    "translation": "unofficial"
+  },
+  "29003": {
+    "name": "Neutralidad III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al principio del primer turno, si los dominios secundarios son <= 0: 8% de daños infligidos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +8% de daños",
+    "translation": "unofficial"
+  },
+  "29005": {
+    "name": "Abandono II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Al principio del primer turno, si los dominios secundarios son <= 0:", "1 PW máx. y 1 alcance", "-10% de armadura dada y recibida"]
+  },
+  "29007": {
+    "name": "Pretensión I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Al principio del primer turno, si los dominios secundarios son <= 0: 5% de anticipación"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de anticipación",
+    "translation": "unofficial"
+  },
+  "29008": {
+    "name": "Pretensión II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Al principio del primer turno, si los dominios secundarios son <= 0: 5% de anticipación"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de anticipación",
+    "translation": "unofficial"
+  },
+  "29009": {
+    "name": "Pretensión III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Al principio del primer turno, si los dominios secundarios son <= 0: 5% de anticipación"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de anticipación",
+    "translation": "unofficial"
+  },
+  "29495": {
+    "name": "Armadura Pesada I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["-1 PM máx., 5% de daños infligidos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de daños",
+    "translation": "unofficial"
+  },
+  "29496": {
+    "name": "Armadura Pesada II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["-1 PM máx., 5% de daños infligidos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de daños",
+    "translation": "unofficial"
+  },
+  "29497": {
+    "name": "Caparazón I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["-2 PA máx., 75 de resistencia elemental"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +1 PA",
+    "translation": "unofficial"
+  },
+  "29498": {
+    "name": "Caparazón II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["-2 PA máx., 75 de resistencia elemental"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +1 PA",
+    "translation": "unofficial"
+  },
+  "29499": {
+    "name": "Combate Cercano I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["-1 alcance, +50% del nivel en placaje y esquiva"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +50% del nivel en placaje y esquiva",
+    "translation": "unofficial"
+  },
+  "29500": {
+    "name": "Combate Cercano II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["-1 alcance, +50% del nivel en placaje y esquiva"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +50% del nivel en placaje y esquiva",
+    "translation": "unofficial"
+  },
+  "29504": {
+    "name": "Preparación Crítica I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Cada vez que se realiza un golpe crítico (5 activaciones por turno): Preparación (+2 niv.)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2 niv. de Preparación",
+    "translation": "unofficial"
+  },
+  "29505": {
+    "name": "Preparación Crítica II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Cada vez que se realiza un golpe crítico (5 activaciones por turno): Preparación (+2 niv.)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2 niv. de Preparación",
+    "translation": "unofficial"
+  },
+  "29506": {
+    "name": "Preparación Crítica III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Cada vez que se realiza un golpe crítico (5 activaciones por turno): Preparación (+2 niv.)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2 niv. de Preparación",
+    "translation": "unofficial"
+  },
+  "29507": {
+    "name": "Temporización I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al principio del turno, si no se usó ningún PW en el turno anterior: 4% de daños infligidos y 4% de curas realizadas"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de daños, +4% de curas",
+    "translation": "unofficial"
+  },
+  "29508": {
+    "name": "Temporización II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al principio del turno, si no se usó ningún PW en el turno anterior: 4% de daños infligidos y 4% de curas realizadas"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de daños, +4% de curas",
+    "translation": "unofficial"
+  },
+  "29509": {
+    "name": "Temporización III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al principio del turno, si no se usó ningún PW en el turno anterior: 4% de daños infligidos y 4% de curas realizadas"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de daños, +4% de curas",
+    "translation": "unofficial"
+  },
+  "29510": {
+    "name": "Bloqueo I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["4% de daños infligidos a los objetivos fuera de la línea de visión a 3 casillas o más del portador"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de daños",
+    "translation": "unofficial"
+  },
+  "29511": {
+    "name": "Bloqueo II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["4% de daños infligidos a los objetivos fuera de la línea de visión a 3 casillas o más del portador"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de daños",
+    "translation": "unofficial"
+  },
+  "29512": {
+    "name": "Bloqueo III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["4% de daños infligidos a los objetivos fuera de la línea de visión a 3 casillas o más del portador"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de daños",
+    "translation": "unofficial"
+  },
+  "29513": {
+    "name": "Peso Pluma I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al principio del combate, por cada PM por encima de 4: 2% de daños infligidos (máximo 24)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños infligidos por PM",
+    "translation": "unofficial"
+  },
+  "29514": {
+    "name": "Peso Pluma II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al principio del combate, por cada PM por encima de 4: 2% de daños infligidos (máximo 24)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños infligidos por PM",
+    "translation": "unofficial"
+  },
+  "29515": {
+    "name": "Peso Pluma III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al principio del combate, por cada PM por encima de 4: 2% de daños infligidos (máximo 24)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños infligidos por PM",
+    "translation": "unofficial"
+  },
+  "29591": {
+    "name": "Ambición I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Al principio del primer turno, si los dominios secundarios son <= 0:", "5% de golpe crítico"]
+  },
+  "29592": {
+    "name": "Ambición II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Al principio del primer turno, si los dominios secundarios son <= 0:", "10% de golpe crítico"]
+  },
+  "29593": {
+    "name": "Ambición III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Al principio del primer turno, si los dominios secundarios son <= 0:", "15% de golpe crítico"]
+  },
+  "29871": {
+    "name": "Exceso II",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "29872": {
+    "name": "Lunático",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "29873": {
+    "name": "Control del Espacio II",
+    "description": "Esta sublimación se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "29874": {
+    "name": "Inflexibilidad II",
+    "description": "Esta sublimación se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "29875": {
+    "name": "Centinela",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "29876": {
+    "name": "Asimilación",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador.",
+    "effects": ["-50 resistencia elemental", "Si el portador del estado sufre daños de un enemigo:", "100 de resistencia en el elemento sufrido (1 turno)"]
+  },
+  "30737": {
+    "name": "Arte del Escondite I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["-6% de daños recibidos cuando el portador no está en línea de visión", "3% de daños recibidos cuando el portador está en línea de visión"]
+  },
+  "30738": {
+    "name": "Arte del Escondite II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["-12% de daños recibidos cuando el portador no está en línea de visión", "6% de daños recibidos cuando el portador está en línea de visión"]
+  },
+  "30739": {
+    "name": "Arte del Escondite III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["-18% de daños recibidos cuando el portador no está en línea de visión", "9% de daños recibidos cuando el portador está en línea de visión"]
+  },
+  "30740": {
+    "name": "Locura I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["6% de daños infligidos en diagonal"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +6% de daños",
+    "translation": "unofficial"
+  },
+  "30741": {
+    "name": "Locura II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["6% de daños infligidos en diagonal"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +6% de daños",
+    "translation": "unofficial"
+  },
+  "30742": {
+    "name": "Locura III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["6% de daños infligidos en diagonal"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +6% de daños",
+    "translation": "unofficial"
+  },
+  "30743": {
+    "name": "Caparagolpiza I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["6% de daños infligidos a un objetivo con armadura"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +6% de daños",
+    "translation": "unofficial"
+  },
+  "30744": {
+    "name": "Caparagolpiza II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["6% de daños infligidos a un objetivo con armadura"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +6% de daños",
+    "translation": "unofficial"
+  },
+  "30745": {
+    "name": "Caparagolpiza III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["6% de daños infligidos a un objetivo con armadura"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +6% de daños",
+    "translation": "unofficial"
+  },
+  "30746": {
+    "name": "Temeridad I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Cuando el portador quita toda la armadura a un objetivo: 3% de daños infligidos durante el resto del turno (30% máximo)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de daños",
+    "translation": "unofficial"
+  },
+  "30747": {
+    "name": "Temeridad II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Cuando el portador quita toda la armadura a un objetivo: 3% de daños infligidos durante el resto del turno (30% máximo)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de daños",
+    "translation": "unofficial"
+  },
+  "30748": {
+    "name": "Temeridad III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Cuando el portador quita toda la armadura a un objetivo: 3% de daños infligidos durante el resto del turno (30% máximo)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de daños",
+    "translation": "unofficial"
+  },
+  "30749": {
+    "name": "Palabra Vampírica I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["-4% de curas recibidas. Cuando el portador inflige daños en diagonal: roba un 4% de los daños infligidos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de daños robados",
+    "translation": "unofficial"
+  },
+  "30750": {
+    "name": "Locura Vampírica II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["-4% de curas recibidas. Cuando el portador inflige daños en diagonal: roba un 4% de los daños infligidos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de daños robados",
+    "translation": "unofficial"
+  },
+  "30751": {
+    "name": "Locura Vampírica III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["-4% de curas recibidas. Cuando el portador inflige daños en diagonal: roba un 4% de los daños infligidos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de daños robados",
+    "translation": "unofficial"
+  },
+  "30752": {
+    "name": "Acumulación I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["-20% de curas realizadas", "Cada turno pasado sin curar:", "5% de curas realizadas", "Acumulable hasta 40%"]
+  },
+  "30753": {
+    "name": "Acumulación II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["-20% de curas realizadas", "Cada turno pasado sin curar:", "10% de curas realizadas", "Acumulable hasta 40%"]
+  },
+  "30754": {
+    "name": "Acumulación III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["-20% de curas realizadas", "Cada turno pasado sin curar:", "15% de curas realizadas", "Acumulable hasta 40%"]
+  },
+  "30763": {
+    "name": "Conservación I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Cuando los PdV están por encima del 90%: 10% de anticipación"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10% de anticipación",
+    "translation": "unofficial"
+  },
+  "30764": {
+    "name": "Conservación II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Cuando los PdV están por encima del 90%: 10% de anticipación"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10% de anticipación",
+    "translation": "unofficial"
+  },
+  "30765": {
+    "name": "Conservación III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Cuando los PdV están por encima del 90%: 10% de anticipación"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10% de anticipación",
+    "translation": "unofficial"
+  },
+  "30946": {
+    "name": "Caparazón Sanguinario I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Al principio del turno: convierte un 10% de los PdV actuales en armadura"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10% de los PdV actuales convertidos",
+    "translation": "unofficial"
+  },
+  "30947": {
+    "name": "Caparazón Sanguinario II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Al principio del turno: convierte un 10% de los PdV actuales en armadura"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10% de los PdV actuales convertidos",
+    "translation": "unofficial"
+  },
+  "30948": {
+    "name": "Caparazón Sanguinario III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Al principio del turno: convierte un 10% de los PdV actuales en armadura"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10% de los PdV actuales convertidos",
+    "translation": "unofficial"
+  },
+  "30949": {
+    "name": "Provecho I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Recupera 1 PA al quitar 1 PA o 1 PM a un enemigo (1 máx. por turno)"],
+    "effectsAtLevel": 2,
+    "perLevel": "Por nivel adicional: +1 máx. por turno",
+    "translation": "unofficial"
+  },
+  "30950": {
+    "name": "Provecho II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Recupera 1 PA al quitar 1 PA o 1 PM a un enemigo (1 máx. por turno)"],
+    "effectsAtLevel": 2,
+    "perLevel": "Por nivel adicional: +1 máx. por turno",
+    "translation": "unofficial"
+  },
+  "30951": {
+    "name": "Provecho III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Recupera 1 PA al quitar 1 PA o 1 PM a un enemigo (1 máx. por turno)"],
+    "effectsAtLevel": 2,
+    "perLevel": "Por nivel adicional: +1 máx. por turno",
+    "translation": "unofficial"
+  },
+  "30952": {
+    "name": "Vuelta de Armadura II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Recupera 5% de los PdV máx. en armadura al matar a un enemigo (2 activaciones por turno)", "2 Armadura"]
+  },
+  "30953": {
+    "name": "Fuerza Ligera I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Mientras el portador no tenga armadura: 3% de daños infligidos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de daños",
+    "translation": "unofficial"
+  },
+  "30954": {
+    "name": "Fuerza Ligera II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Mientras el portador no tenga armadura: 3% de daños infligidos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de daños",
+    "translation": "unofficial"
+  },
+  "30955": {
+    "name": "Fuerza Ligera III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Mientras el portador no tenga armadura: 3% de daños infligidos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de daños",
+    "translation": "unofficial"
+  },
+  "30956": {
+    "name": "Agilidad Vital II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Al principio del turno, si los PdV están por encima del 90%: 1 PM"],
+    "effectsAtLevel": 2,
+    "translation": "unofficial"
+  },
+  "30957": {
+    "name": "Influjo Vital I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cuando los PdV están por encima del 90%: 4% de golpe crítico"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de golpe crítico",
+    "translation": "unofficial"
+  },
+  "30958": {
+    "name": "Influjo Vital II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cuando los PdV están por encima del 90%: 4% de golpe crítico"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de golpe crítico",
+    "translation": "unofficial"
+  },
+  "30959": {
+    "name": "Influjo Vital III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cuando los PdV están por encima del 90%: 4% de golpe crítico"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de golpe crítico",
+    "translation": "unofficial"
+  },
+  "30960": {
+    "name": "Fuerza Vital II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["Al principio del turno, si los PdV están por encima del 90%: 1 PA"],
+    "effectsAtLevel": 2,
+    "translation": "unofficial"
+  },
+  "30961": {
+    "name": "Evasión I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Al principio del combate: 50% del nivel en esquiva"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +50% del nivel en esquiva",
+    "translation": "unofficial"
+  },
+  "30962": {
+    "name": "Evasión II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Al principio del combate: 50% del nivel en esquiva"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +50% del nivel en esquiva",
+    "translation": "unofficial"
+  },
+  "30963": {
+    "name": "Evasión III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Al principio del combate: 50% del nivel en esquiva"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +50% del nivel en esquiva",
+    "translation": "unofficial"
+  },
+  "30964": {
+    "name": "Huida I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "30965": {
+    "name": "Huida II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "30966": {
+    "name": "Huida III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "30967": {
+    "name": "Interceptación I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Al principio del combate: 50% del nivel en placaje"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +50% del nivel en placaje",
+    "translation": "unofficial"
+  },
+  "30968": {
+    "name": "Interceptación II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Al principio del combate: 50% del nivel en placaje"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +50% del nivel en placaje",
+    "translation": "unofficial"
+  },
+  "30969": {
+    "name": "Interceptación III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Al principio del combate: 50% del nivel en placaje"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +50% del nivel en placaje",
+    "translation": "unofficial"
+  },
+  "30970": {
+    "name": "Interposición I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "30971": {
+    "name": "Interposición II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "30972": {
+    "name": "Interposición III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "30973": {
+    "name": "Influjo Paradójico I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Si se realiza un golpe no crítico con un hechizo elemental: 5% de golpe crítico en el turno siguiente"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de golpe crítico",
+    "translation": "unofficial"
+  },
+  "30974": {
+    "name": "Influjo Paradójico II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Si se realiza un golpe no crítico con un hechizo elemental: 5% de golpe crítico en el turno siguiente"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de golpe crítico",
+    "translation": "unofficial"
+  },
+  "30975": {
+    "name": "Influjo Paradójico III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Si se realiza un golpe no crítico con un hechizo elemental: 5% de golpe crítico en el turno siguiente"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de golpe crítico",
+    "translation": "unofficial"
+  },
+  "30993": {
+    "name": "Constancia II",
+    "description": "Esta sublimación se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "30994": {
+    "name": "Elementalismo",
+    "description": "Esta sublimación se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "30995": {
+    "name": "Caos",
+    "description": "Esta sublimación se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "30996": {
+    "name": "Abnegación",
+    "description": "Esta sublimación se engarza en un objeto épico para aumentar las características de su portador.",
+    "effects": ["En el lanzamiento del combate, convierte un 50% del dominio elemental en dominio cura (con una tasa de 1 por 1.3)", "Al principio del combate, si el dominio elemental más alto es mayor que el dominio de cura:", "-15% de daños infligidos", "30% de curas realizadas"]
+  },
+  "30997": {
+    "name": "Compromiso",
+    "description": "Esta sublimación se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "30998": {
+    "name": "Voluntad de Hierro",
+    "description": "Esta sublimación se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "30999": {
+    "name": "Desmesurado",
+    "description": "Esta sublimación se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "31000": {
+    "name": "Burbujeo",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "31001": {
+    "name": "Contacto",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "31002": {
+    "name": "Cara-a-cara",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "31003": {
+    "name": "Hipermétrope",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "31004": {
+    "name": "Distribución",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "31369": {
+    "name": "Alocentrismo I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["5% de armadura dada", "Desembruja objetivo: le quita los efectos"]
+  },
+  "31370": {
+    "name": "Alocentrismo II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["10% de armadura dada", "Desembruja objetivo: le quita los efectos"]
+  },
+  "31371": {
+    "name": "Adrezo I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Al final del turno, por cada enemigo en contacto: 1% de daños infligidos para el turno siguiente"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +1% de daños",
+    "translation": "unofficial"
+  },
+  "31372": {
+    "name": "Adrezo II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Al final del turno, por cada enemigo en contacto: 1% de daños infligidos para el turno siguiente"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +1% de daños",
+    "translation": "unofficial"
+  },
+  "31373": {
+    "name": "Adrezo III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Al final del turno, por cada enemigo en contacto: 1% de daños infligidos para el turno siguiente"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +1% de daños",
+    "translation": "unofficial"
+  },
+  "31600": {
+    "name": "Último instante",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "31601": {
+    "name": "Arrogancia",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador.",
+    "effects": ["-100 resistencia elemental", "Cuando el portador inflige daños en melé:", "Roba el 25% de los daños infligidos"]
+  },
+  "31602": {
+    "name": "Modularidad",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "31603": {
+    "name": "Calibrado",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "31604": {
+    "name": "Vehemencia",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "31605": {
+    "name": "Mas allá del parapeto",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "31606": {
+    "name": "Cota singular",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "31607": {
+    "name": "Calibrado II",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "31608": {
+    "name": "Lunático II",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "31609": {
+    "name": "Aplomo natural",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "31610": {
+    "name": "Petulancia",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "31611": {
+    "name": "Ahínco",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "31612": {
+    "name": "Pesadez involuntaria",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "31613": {
+    "name": "Pilar II",
+    "description": "Esta runa se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "31614": {
+    "name": "Medida II",
+    "description": "Esta runa se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "31615": {
+    "name": "Voluntad directa I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Fuera de tu turno: -4 voluntad. Durante tu turno: 3 voluntad"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: -4 voluntad fuera del turno, +3 voluntad durante el turno",
+    "translation": "unofficial"
+  },
+  "31616": {
+    "name": "Voluntad directa II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Fuera de tu turno: -4 voluntad. Durante tu turno: 3 voluntad"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: -4 voluntad fuera del turno, +3 voluntad durante el turno",
+    "translation": "unofficial"
+  },
+  "31617": {
+    "name": "Voluntad directa III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Fuera de tu turno: -4 voluntad. Durante tu turno: 3 voluntad"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: -4 voluntad fuera del turno, +3 voluntad durante el turno",
+    "translation": "unofficial"
+  },
+  "31618": {
+    "name": "Voluntad indirecta I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Fuera de tu turno: 3 voluntad. Durante tu turno: -4 voluntad"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3 voluntad fuera del turno, -4 voluntad durante el turno",
+    "translation": "unofficial"
+  },
+  "31619": {
+    "name": "Voluntad indirecta II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Fuera de tu turno: 3 voluntad. Durante tu turno: -4 voluntad"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3 voluntad fuera del turno, -4 voluntad durante el turno",
+    "translation": "unofficial"
+  },
+  "31620": {
+    "name": "Voluntad indirecta III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Fuera de tu turno: 3 voluntad. Durante tu turno: -4 voluntad"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3 voluntad fuera del turno, -4 voluntad durante el turno",
+    "translation": "unofficial"
+  },
+  "31621": {
+    "name": "Acribia I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["2% de daños infligidos a los objetivos a 5 casillas o más"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños",
+    "translation": "unofficial"
+  },
+  "31622": {
+    "name": "Acribia II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["2% de daños infligidos a los objetivos a 5 casillas o más"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños",
+    "translation": "unofficial"
+  },
+  "31623": {
+    "name": "Acribia III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["2% de daños infligidos a los objetivos a 5 casillas o más"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños",
+    "translation": "unofficial"
+  },
+  "31624": {
+    "name": "Visión intermedia I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["3% de daños infligidos a los objetivos situados a exactamente 3 casillas"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de daños",
+    "translation": "unofficial"
+  },
+  "31625": {
+    "name": "Visión intermedia II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["3% de daños infligidos a los objetivos situados a exactamente 3 casillas"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de daños",
+    "translation": "unofficial"
+  },
+  "31626": {
+    "name": "Visión intermedia III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["3% de daños infligidos a los objetivos situados a exactamente 3 casillas"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de daños",
+    "translation": "unofficial"
+  },
+  "31627": {
+    "name": "Escapatoria continua I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["3% de anticipación"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de anticipación",
+    "translation": "unofficial"
+  },
+  "31628": {
+    "name": "Escapatoria continua II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["3% de anticipación"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de anticipación",
+    "translation": "unofficial"
+  },
+  "31629": {
+    "name": "Escapatoria continua III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["3% de anticipación"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +3% de anticipación",
+    "translation": "unofficial"
+  },
+  "31630": {
+    "name": "Escudo crítico I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["5 de resistencia crítica"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5 de resistencia crítica",
+    "translation": "unofficial"
+  },
+  "31631": {
+    "name": "Escudo crítico II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["5 de resistencia crítica"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5 de resistencia crítica",
+    "translation": "unofficial"
+  },
+  "31632": {
+    "name": "Escudo crítico III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["5 de resistencia crítica"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5 de resistencia crítica",
+    "translation": "unofficial"
+  },
+  "31633": {
+    "name": "Escudo dorsal I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["5 de resistencia por la espalda"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5 de resistencia por la espalda",
+    "translation": "unofficial"
+  },
+  "31634": {
+    "name": "Escudo dorsal II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["5 de resistencia por la espalda"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5 de resistencia por la espalda",
+    "translation": "unofficial"
+  },
+  "31635": {
+    "name": "Escudo dorsal III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["5 de resistencia por la espalda"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5 de resistencia por la espalda",
+    "translation": "unofficial"
+  },
+  "31636": {
+    "name": "Guardado del wakfu II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 2.",
+    "effects": ["-1 PW máx. +1 PW al final del turno si no se ha gastado ningún PW durante el turno"],
+    "effectsAtLevel": 2,
+    "translation": "unofficial"
+  },
+  "31637": {
+    "name": "Propagación I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al infligir daños directos, una vez por turno: inflige un 10% del nivel en daños de luz a los enemigos alineados con el objetivo"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10% del nivel en daños",
+    "translation": "unofficial"
+  },
+  "31638": {
+    "name": "Propagación II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al infligir daños directos, una vez por turno: inflige un 10% del nivel en daños de luz a los enemigos alineados con el objetivo"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10% del nivel en daños",
+    "translation": "unofficial"
+  },
+  "31639": {
+    "name": "Valor añadido I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Con cada daño indirecto efectuado:", "-2% de daños directos", "2% de daños indirectos", "40% máx., el bonus se pierde al principio de turno"]
+  },
+  "31640": {
+    "name": "Valor añadido II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Con cada daño indirecto efectuado:", "-4% de daños directos", "4% de daños indirectos", "40% máx., el bonus se pierde al principio de turno"]
+  },
+  "31641": {
+    "name": "Valor añadido III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Con cada daño indirecto efectuado:", "-6% de daños directos", "6% de daños indirectos", "40% máx., el bonus se pierde al principio de turno"]
+  },
+  "31642": {
+    "name": "Sanguinolencia I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Por cada malus o pérdida aplicada a un enemigo: Manchas de sangre +2 niv. (Manchas de sangre: 1% de daños recibidos del lanzador, máx. 40%)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2 niv. de Manchas de sangre",
+    "translation": "unofficial"
+  },
+  "31643": {
+    "name": "Sanguinolencia II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Por cada malus o pérdida aplicada a un enemigo: Manchas de sangre +2 niv. (Manchas de sangre: 1% de daños recibidos del lanzador, máx. 40%)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2 niv. de Manchas de sangre",
+    "translation": "unofficial"
+  },
+  "31644": {
+    "name": "Sanguinolencia III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Por cada malus o pérdida aplicada a un enemigo: Manchas de sangre +2 niv. (Manchas de sangre: 1% de daños recibidos del lanzador, máx. 40%)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2 niv. de Manchas de sangre",
+    "translation": "unofficial"
+  },
+  "31645": {
+    "name": "Quemadura I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["4% de daños de fuego"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de daños de fuego",
+    "translation": "unofficial"
+  },
+  "31646": {
+    "name": "Quemadura II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["4% de daños de fuego"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de daños de fuego",
+    "translation": "unofficial"
+  },
+  "31647": {
+    "name": "Quemadura III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["4% de daños de fuego"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de daños de fuego",
+    "translation": "unofficial"
+  },
+  "31648": {
+    "name": "Congelación I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["4% de daños de agua"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de daños de agua",
+    "translation": "unofficial"
+  },
+  "31649": {
+    "name": "Congelación II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["4% de daños de agua"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de daños de agua",
+    "translation": "unofficial"
+  },
+  "31650": {
+    "name": "Congelación III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["4% de daños de agua"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de daños de agua",
+    "translation": "unofficial"
+  },
+  "31651": {
+    "name": "Telurismo I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["4% de daños de tierra"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de daños de tierra",
+    "translation": "unofficial"
+  },
+  "31652": {
+    "name": "Telurismo II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["4% de daños de tierra"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de daños de tierra",
+    "translation": "unofficial"
+  },
+  "31653": {
+    "name": "Telurismo III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["4% de daños de tierra"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de daños de tierra",
+    "translation": "unofficial"
+  },
+  "31654": {
+    "name": "Ventilación I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["4% de daños de aire"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de daños de aire",
+    "translation": "unofficial"
+  },
+  "31655": {
+    "name": "Ventilación II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["4% de daños de aire"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de daños de aire",
+    "translation": "unofficial"
+  },
+  "31656": {
+    "name": "Ventilación III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["4% de daños de aire"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +4% de daños de aire",
+    "translation": "unofficial"
+  },
+  "31657": {
+    "name": "Represalias I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al sufrir daños directos a distancia: 6% de daños infligidos adicionales al atacante (1 turno, no acumulable)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +6% de daños",
+    "translation": "unofficial"
+  },
+  "31658": {
+    "name": "Represalias II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al sufrir daños directos a distancia: 6% de daños infligidos adicionales al atacante (1 turno, no acumulable)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +6% de daños",
+    "translation": "unofficial"
+  },
+  "31659": {
+    "name": "Represalias III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al sufrir daños directos a distancia: 6% de daños infligidos adicionales al atacante (1 turno, no acumulable)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +6% de daños",
+    "translation": "unofficial"
+  },
+  "31660": {
+    "name": "Cáscara I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "31661": {
+    "name": "Cáscara II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "31662": {
+    "name": "Cáscara III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "31663": {
+    "name": "Ruptura violenta I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Cuando haces perder armadura a un enemigo: inflige un 10% del nivel en daños al objetivo (2 activaciones por turno)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10% de daños",
+    "translation": "unofficial"
+  },
+  "31664": {
+    "name": "Ruptura violenta II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Cuando haces perder armadura a un enemigo: inflige un 10% del nivel en daños al objetivo (2 activaciones por turno)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10% de daños",
+    "translation": "unofficial"
+  },
+  "31665": {
+    "name": "Ruptura de PA II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cuando el portador del estado hace que un enemigo pierda su armadura:", "El portador del estado recupera 1 PA", "1 activación por turno"]
+  },
+  "31706": {
+    "name": "Alocentrismo III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["15% de armadura dada", "Desembruja objetivo: le quita los efectos"]
+  },
+  "31709": {
+    "name": "Propagación III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Al infligir daños directos, una vez por turno: inflige un 10% del nivel en daños de luz a los enemigos alineados con el objetivo"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +10% del nivel en daños",
+    "translation": "unofficial"
+  },
+  "31710": {
+    "name": "Balanza crítica I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cada vez que se lanza un hechizo sin golpe crítico: 2% de golpe crítico. La bonificación se pierde con el próximo hechizo crítico"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de golpe crítico",
+    "translation": "unofficial"
+  },
+  "31711": {
+    "name": "Balanza crítica II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cada vez que se lanza un hechizo sin golpe crítico: 2% de golpe crítico. La bonificación se pierde con el próximo hechizo crítico"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de golpe crítico",
+    "translation": "unofficial"
+  },
+  "31712": {
+    "name": "Balanza crítica III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cada vez que se lanza un hechizo sin golpe crítico: 2% de golpe crítico. La bonificación se pierde con el próximo hechizo crítico"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de golpe crítico",
+    "translation": "unofficial"
+  },
+  "31713": {
+    "name": "Consuelo crítico I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Cada vez que se lanza un hechizo sin golpe crítico: +6% de daños críticos (acumulable hasta 40%). La bonificación se pierde con el próximo hechizo crítico"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +6% de daños críticos",
+    "translation": "unofficial"
+  },
+  "31714": {
+    "name": "Consuelo crítico II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Cada vez que se lanza un hechizo sin golpe crítico: +6% de daños críticos (acumulable hasta 40%). La bonificación se pierde con el próximo hechizo crítico"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +6% de daños críticos",
+    "translation": "unofficial"
+  },
+  "31715": {
+    "name": "Consuelo crítico III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["Cada vez que se lanza un hechizo sin golpe crítico: +6% de daños críticos (acumulable hasta 40%). La bonificación se pierde con el próximo hechizo crítico"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +6% de daños críticos",
+    "translation": "unofficial"
+  },
+  "31716": {
+    "name": "Última armadura I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Recibe un 5% de los PdV máx. en armadura al bajar del 20% de los PdV máx. (una vez por combate)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de los PdV máx. en armadura",
+    "translation": "unofficial"
+  },
+  "31717": {
+    "name": "Última armadura II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Recibe un 5% de los PdV máx. en armadura al bajar del 20% de los PdV máx. (una vez por combate)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de los PdV máx. en armadura",
+    "translation": "unofficial"
+  },
+  "31718": {
+    "name": "Última armadura III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Recibe un 5% de los PdV máx. en armadura al bajar del 20% de los PdV máx. (una vez por combate)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +5% de los PdV máx. en armadura",
+    "translation": "unofficial"
+  },
+  "31719": {
+    "name": "Última cura I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cura un 5% de los PdV máx. al bajar del 20% de los PdV máx. (una vez por combate)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: cura +5% de los PdV máx.",
+    "translation": "unofficial"
+  },
+  "31720": {
+    "name": "Última cura II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cura un 5% de los PdV máx. al bajar del 20% de los PdV máx. (una vez por combate)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: cura +5% de los PdV máx.",
+    "translation": "unofficial"
+  },
+  "31721": {
+    "name": "Última cura III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Cura un 5% de los PdV máx. al bajar del 20% de los PdV máx. (una vez por combate)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: cura +5% de los PdV máx.",
+    "translation": "unofficial"
+  },
+  "31722": {
+    "name": "Últimas resistencias I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Recibe 20 de resistencias al bajar del 20% de los PdV máx. (una vez por combate)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +20 de resistencias",
+    "translation": "unofficial"
+  },
+  "31723": {
+    "name": "Últimas resistencias II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Recibe 20 de resistencias al bajar del 20% de los PdV máx. (una vez por combate)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +20 de resistencias",
+    "translation": "unofficial"
+  },
+  "31724": {
+    "name": "Últimas resistencias III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6.",
+    "effects": ["Recibe 20 de resistencias al bajar del 20% de los PdV máx. (una vez por combate)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +20 de resistencias",
+    "translation": "unofficial"
+  },
+  "31725": {
+    "name": "Quemadura secundaria I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["+2% de daños de fuego al lanzar un hechizo de agua, aire o tierra. Acumulable hasta 30%. Se consume con el próximo daño directo de fuego"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños de fuego",
+    "translation": "unofficial"
+  },
+  "31726": {
+    "name": "Quemadura secundaria II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["+2% de daños de fuego al lanzar un hechizo de agua, aire o tierra. Acumulable hasta 30%. Se consume con el próximo daño directo de fuego"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños de fuego",
+    "translation": "unofficial"
+  },
+  "31727": {
+    "name": "Quemadura secundaria III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["+2% de daños de fuego al lanzar un hechizo de agua, aire o tierra. Acumulable hasta 30%. Se consume con el próximo daño directo de fuego"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños de fuego",
+    "translation": "unofficial"
+  },
+  "31728": {
+    "name": "Congelación secundaria I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["+2% de daños de agua al lanzar un hechizo de fuego, aire o tierra. Acumulable hasta 30%. Se consume con el próximo daño directo de agua"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños de agua",
+    "translation": "unofficial"
+  },
+  "31729": {
+    "name": "Congelación secundaria II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["+2% de daños de agua al lanzar un hechizo de fuego, aire o tierra. Acumulable hasta 30%. Se consume con el próximo daño directo de agua"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños de agua",
+    "translation": "unofficial"
+  },
+  "31730": {
+    "name": "Congelación secundaria III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["+2% de daños de agua al lanzar un hechizo de fuego, aire o tierra. Acumulable hasta 30%. Se consume con el próximo daño directo de agua"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños de agua",
+    "translation": "unofficial"
+  },
+  "31731": {
+    "name": "Telurismo secundario I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["+2% de daños de tierra al lanzar un hechizo de fuego, aire o agua. Acumulable hasta 30%. Se consume con el próximo daño directo de tierra"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños de tierra",
+    "translation": "unofficial"
+  },
+  "31732": {
+    "name": "Telurismo secundario II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["+2% de daños de tierra al lanzar un hechizo de fuego, aire o agua. Acumulable hasta 30%. Se consume con el próximo daño directo de tierra"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños de tierra",
+    "translation": "unofficial"
+  },
+  "31733": {
+    "name": "Telurismo secundario III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["+2% de daños de tierra al lanzar un hechizo de fuego, aire o agua. Acumulable hasta 30%. Se consume con el próximo daño directo de tierra"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños de tierra",
+    "translation": "unofficial"
+  },
+  "31734": {
+    "name": "Ventilación secundaria I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["+2% de daños de aire al lanzar un hechizo de fuego, agua o tierra. Acumulable hasta 30%. Se consume con el próximo daño directo de aire"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños de aire",
+    "translation": "unofficial"
+  },
+  "31735": {
+    "name": "Ventilación secundaria II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["+2% de daños de aire al lanzar un hechizo de fuego, agua o tierra. Acumulable hasta 30%. Se consume con el próximo daño directo de aire"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños de aire",
+    "translation": "unofficial"
+  },
+  "31736": {
+    "name": "Ventilación secundaria III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 4.",
+    "effects": ["+2% de daños de aire al lanzar un hechizo de fuego, agua o tierra. Acumulable hasta 30%. Se consume con el próximo daño directo de aire"],
+    "effectsAtLevel": 1,
+    "perLevel": "Por nivel adicional: +2% de daños de aire",
+    "translation": "unofficial"
+  },
+  "31737": {
+    "name": "Cota singular II",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "31738": {
+    "name": "Control del tiempo",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "31739": {
+    "name": "Medida III",
+    "description": "Esta runa se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "32627": {
+    "name": "Adrezo secundario I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "32628": {
+    "name": "Adrezo secundario II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "32629": {
+    "name": "Adrezo secundario III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "32630": {
+    "name": "Bote I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "32631": {
+    "name": "Bote II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "32632": {
+    "name": "Bote III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "32633": {
+    "name": "Juicio I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "32634": {
+    "name": "Juicio II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "32635": {
+    "name": "Juicio III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "32636": {
+    "name": "Diagnóstico I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "32637": {
+    "name": "Diagnóstico II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "32638": {
+    "name": "Diagnóstico III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "32639": {
+    "name": "Guardado crítico II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "32640": {
+    "name": "Sello de Wakfu",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "32641": {
+    "name": "Anticipación única",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "32642": {
+    "name": "Absolución",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador.",
+    "effects": ["Al inicio del turno, si al menos 2 aliados están en melé:", "1 PA (1 turno)", "1 PM (1 turno)"]
+  },
+  "32643": {
+    "name": "Castigo",
+    "description": "Esta sublimación se engarza en un objeto reliquia para aumentar las características de su portador."
+  },
+  "32644": {
+    "name": "Secreto crítico",
+    "description": "Esta runa se engarza en un objeto épico para aumentar las características de su portador."
+  },
+  "33399": {
+    "name": "Fuerza Púrpura III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "33400": {
+    "name": "Fuerza Púrpura II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "33401": {
+    "name": "Fuerza Púrpura I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "33402": {
+    "name": "Influencia Púrpura I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "33403": {
+    "name": "Influencia Púrpura II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "33404": {
+    "name": "Influencia Púrpura III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "33405": {
+    "name": "Furor Púrpura I",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "33406": {
+    "name": "Furor Púrpura II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "33407": {
+    "name": "Furor Púrpura III",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  },
+  "33409": {
+    "name": "Puro Fuego II",
+    "description": "Este pergamino puede aplicarse a una combinación específica de engarces para añadir un efecto único al objeto. Este efecto se puede acumular hasta un nivel de 6."
+  }
+}

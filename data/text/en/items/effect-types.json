@@ -1,0 +1,224 @@
+{
+  "1": {
+    "template": "[el0] Damage: [#1]{[+3]?% of HP:}{[+3]?{[1=3]? max:{[2=3]? current:{[3=3]? lost:{[4=3]? max:{[5=3]? current:{[6=3]? lost:}}}}}}:}{[+3]?{[4<3]? of caster:{[7<3]? of target:}}:}{[-2]?{[0=2]? [ecnbi] [ecnbr]:}:}{[+2]?{[2=2]? [ecnbi]:}:}{[+2]?{[1=2]? [ecnbr]:}:}"
+  },
+  "20": {
+    "template": "[#charac HP] [#1] HP"
+  },
+  "21": {
+    "template": "[#charac HP] -[#1] Health Point{[>1]?s:}"
+  },
+  "24": {
+    "template": "[el0]  Heal (Health Steal): [#1]{[-2]?{[0=2]? [ecnbi]:}:}"
+  },
+  "26": {
+    "template": "[#charac HEAL_IN_PERCENT] [#1] Healing Mastery"
+  },
+  "31": {
+    "template": "[#charac AP] [#1] AP"
+  },
+  "39": {
+    "template": "[#1]{[~2]?%:} [#3]"
+  },
+  "40": {
+    "template": "-[#1]{[~2]?%:} [#3]"
+  },
+  "41": {
+    "template": "[#charac MP] [#1] MP"
+  },
+  "56": {
+    "template": "[#charac AP] -[#1] max AP"
+  },
+  "57": {
+    "template": "[#charac MP] -[#1] max MP"
+  },
+  "71": {
+    "template": "[#charac RES_BACKSTAB] [#1] Rear Resistance"
+  },
+  "80": {
+    "template": "[#charac RES_IN_PERCENT] [#1] Elemental Resistance"
+  },
+  "82": {
+    "template": "[#charac RES_FIRE_PERCENT] [#1] Fire Resistance"
+  },
+  "83": {
+    "template": "[#charac RES_WATER_PERCENT] [#1] Water Resistance"
+  },
+  "84": {
+    "template": "[#charac RES_EARTH_PERCENT] [#1] Earth Resistance"
+  },
+  "85": {
+    "template": "[#charac RES_AIR_PERCENT] [#1] Air Resistance"
+  },
+  "90": {
+    "template": "[#charac RES_IN_PERCENT] -[#1] Elemental Resistance"
+  },
+  "96": {
+    "template": "[#charac RES_EARTH_PERCENT] -[#1] Earth Resistance"
+  },
+  "97": {
+    "template": "[#charac RES_FIRE_PERCENT] -[#1] Fire Resistance"
+  },
+  "98": {
+    "template": "[#charac RES_WATER_PERCENT] -[#1] Water Resistance"
+  },
+  "100": {
+    "template": "[#charac RES_IN_PERCENT] -[#1] Elemental Resistance"
+  },
+  "120": {
+    "template": "[#charac DMG_IN_PERCENT] [#1] Elemental Mastery"
+  },
+  "122": {
+    "template": "[#charac DMG_FIRE_PERCENT] [#1] Fire Mastery"
+  },
+  "123": {
+    "template": "[#charac DMG_EARTH_PERCENT] [#1] Earth Mastery"
+  },
+  "124": {
+    "template": "[#charac DMG_WATER_PERCENT] [#1] Water Mastery"
+  },
+  "125": {
+    "template": "[#charac DMG_AIR_PERCENT] [#1] Air Mastery"
+  },
+  "130": {
+    "template": "[#charac DMG_IN_PERCENT] -[#1] Elemental Mastery"
+  },
+  "132": {
+    "template": "[#charac DMG_FIRE_PERCENT] -[#1] Fire Mastery"
+  },
+  "149": {
+    "template": "[#charac CRITICAL_BONUS] [#1] Critical Mastery"
+  },
+  "150": {
+    "template": "[#charac FEROCITY] [#1]% Critical Hit"
+  },
+  "160": {
+    "template": "[#charac RANGE] [#1] Range"
+  },
+  "161": {
+    "template": "[#charac RANGE] -[#1] Range"
+  },
+  "162": {
+    "template": "[#charac PROSPECTION] [#1] Prospecting"
+  },
+  "166": {
+    "template": "[#charac WISDOM] [#1] Wisdom"
+  },
+  "168": {
+    "template": "[#charac FEROCITY] -[#1]% Critical Hit"
+  },
+  "171": {
+    "template": "[#charac INIT] [#1] Initiative"
+  },
+  "172": {
+    "template": "[#charac INIT] -[#1] Initiative"
+  },
+  "173": {
+    "template": "[#charac TACKLE] [#1] Lock"
+  },
+  "174": {
+    "template": "[#charac TACKLE] -[#1] Lock"
+  },
+  "175": {
+    "template": "[#charac DODGE] [#1] Dodge"
+  },
+  "176": {
+    "template": "[#charac DODGE] -[#1] Dodge"
+  },
+  "177": {
+    "template": "[#charac WILLPOWER] [#1] Force of Will"
+  },
+  "180": {
+    "template": "[#charac BACKSTAB_BONUS] [#1] Rear Mastery"
+  },
+  "181": {
+    "template": "[#charac BACKSTAB_BONUS] -[#1] Rear Mastery"
+  },
+  "183": {
+    "template": "[#charac ARMOR_GIVEN] [#1]% Armor given"
+  },
+  "185": {
+    "template": "[#charac ARMOR_RECEIVED] [#1]% Armor received"
+  },
+  "191": {
+    "template": "[#charac WP] [#1] WP"
+  },
+  "192": {
+    "template": "[#charac WP] -[#1] max WP"
+  },
+  "193": {
+    "template": "[#charac WP] [#1] WP"
+  },
+  "304": {
+    "template": "[#1] {[99>3]?:{[0<3]?:{[~3]?([#3]%):}}}"
+  },
+  "330": {
+    "template": ""
+  },
+  "400": {
+    "template": ""
+  },
+  "843": {
+    "template": ""
+  },
+  "865": {
+    "template": ""
+  },
+  "875": {
+    "template": "[#charac BLOCK] [#1]% Block"
+  },
+  "876": {
+    "template": "[#charac BLOCK] -[#1]% Block"
+  },
+  "988": {
+    "template": "[#charac CRITICAL_RES] [#1] Critical Resistance"
+  },
+  "999": {
+    "template": ""
+  },
+  "1020": {
+    "template": ""
+  },
+  "1052": {
+    "template": "[#charac MELEE_DMG] [#1] Melee Mastery"
+  },
+  "1053": {
+    "template": "[#charac RANGED_DMG] [#1] Distance Mastery"
+  },
+  "1055": {
+    "template": "[#charac BERSERK_DMG] [#1] Berserk Mastery"
+  },
+  "1056": {
+    "template": "[#charac CRITICAL_BONUS] -[#1] Critical Mastery"
+  },
+  "1059": {
+    "template": "[#charac MELEE_DMG] -[#1] Melee Mastery"
+  },
+  "1060": {
+    "template": "[#charac RANGED_DMG] -[#1] Distance Mastery"
+  },
+  "1061": {
+    "template": "[#charac BERSERK_DMG] -[#1] Berserk Mastery"
+  },
+  "1062": {
+    "template": "[#charac CRITICAL_RES] -[#1] Critical Resistance"
+  },
+  "1063": {
+    "template": "[#charac RES_BACKSTAB] -[#1] Rear Resistance"
+  },
+  "1068": {
+    "template": "[#charac DMG_IN_PERCENT] {[~3]?[#1] Mastery [#3]:[#1] Mastery with [#2] element{[>2]?s:}}"
+  },
+  "1069": {
+    "template": "[#charac RES_IN_PERCENT] {[~3]?[#1] Resistance [#3]:[#1] Resistance to [#2] element{[>2]?s:}}"
+  },
+  "1083": {
+    "template": "[el6] Damage: [#1]{[+3]?% of HP:}{[+3]?{[1=3]? max:{[2=3]? current:{[3=3]? lost:{[4=3]? max:{[5=3]? current:{[6=3]? lost:}}}}}}:}{[+3]?{[4<3]? of caster:{[7<3]? of target:}}:}{[-2]?{[0=2]? [ecnbi] [ecnbr]:}:}{[+2]?{[2=2]? [ecnbi]:}:}{[+2]?{[1=2]? [ecnbr]:}:}"
+  },
+  "1084": {
+    "template": "[el6] Healing: [#1]{[+3]?% of HP:}{[+3]?{[1=3]? max:{[2=3]? current:{[3=3]? lost:{[4=3]? max:{[5=3]? current:{[6=3]? lost:}}}}}}:}{[+3]?{[4<3]? of the caster:{[7<3]? of the target:}}:}{[-2]?{[0=2]? [ecnbi] [ecnbr]:}:}{[+2]?{[2=2]? [ecnbi]:}:}{[+2]?{[1=2]? [ecnbr]:}:}"
+  },
+  "2001": {
+    "template": "[#1]% Harvesting Quantity{[~2]? as [#2]:}"
+  }
+}

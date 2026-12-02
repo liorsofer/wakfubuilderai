@@ -1,0 +1,889 @@
+{
+  "7870": {
+    "name": "Sparkle"
+  },
+  "2514": {
+    "name": "Vivacity 90%"
+  },
+  "7714": {
+    "name": "Recklessness"
+  },
+  "5252": {
+    "name": "Heartbreaking Blood"
+  },
+  "5253": {
+    "name": "Yeah"
+  },
+  "6005": {
+    "name": "Swiftness"
+  },
+  "8784": {
+    "name": "Ebony Dofus"
+  },
+  "5216": {
+    "name": "Directives"
+  },
+  "9070": {
+    "name": "Wakfu Seal"
+  },
+  "5987": {
+    "name": "Determination"
+  },
+  "7255": {
+    "name": "Controlling Space II"
+  },
+  "6007": {
+    "name": "Good Deed"
+  },
+  "8499": {
+    "name": "Secondary Burn"
+  },
+  "6926": {
+    "name": "Reinvigoration"
+  },
+  "6815": {
+    "name": "Berserk Wakfu"
+  },
+  "5985": {
+    "name": "Ambush"
+  },
+  "1616": {
+    "name": "Rogue Emblem"
+  },
+  "7722": {
+    "name": "Conservation"
+  },
+  "9373": {
+    "name": "Crimson Force"
+  },
+  "8375": {
+    "name": "Single Shared Armor"
+  },
+  "6930": {
+    "name": "Tactical Critical"
+  },
+  "8493": {
+    "name": "Critical Scale"
+  },
+  "6026": {
+    "name": "Influence"
+  },
+  "6731": {
+    "name": "Turquoise Dofus"
+  },
+  "1609": {
+    "name": "Cra Emblem"
+  },
+  "6033": {
+    "name": "Clamor"
+  },
+  "8381": {
+    "name": "Ebullience"
+  },
+  "5073": {
+    "name": "Inflexible"
+  },
+  "8387": {
+    "name": "Indirect Force of Will"
+  },
+  "2848": {
+    "name": "Water Festival Costume"
+  },
+  "6022": {
+    "name": "Obstinacy"
+  },
+  "2513": {
+    "name": "Perk Up 33%"
+  },
+  "7865": {
+    "name": "Interception"
+  },
+  "5984": {
+    "name": "Healing"
+  },
+  "6813": {
+    "name": "Flaming Return"
+  },
+  "6014": {
+    "name": "Slow Escape"
+  },
+  "8392": {
+    "name": "Wakfu Conservation"
+  },
+  "5444": {
+    "name": "Positioning Knowledge"
+  },
+  "1348": {
+    "name": "Legwhat?"
+  },
+  "8395": {
+    "name": "Added Value"
+  },
+  "6331": {
+    "name": "Tolerance"
+  },
+  "8494": {
+    "name": "Critical Consolation"
+  },
+  "9073": {
+    "name": "Punishment"
+  },
+  "7867": {
+    "name": "Flee"
+  },
+  "6032": {
+    "name": "Prosperity"
+  },
+  "6329": {
+    "name": "Lone Wolf"
+  },
+  "5174": {
+    "name": "Alternation II"
+  },
+  "5989": {
+    "name": "Solidity"
+  },
+  "5077": {
+    "name": "Unraveling"
+  },
+  "5999": {
+    "name": "Dimensionality"
+  },
+  "6811": {
+    "name": "Solid Weapon"
+  },
+  "6037": {
+    "name": "Blocking Expert"
+  },
+  "6821": {
+    "name": "Light Weapons Expert"
+  },
+  "6822": {
+    "name": "Arcana"
+  },
+  "5249": {
+    "name": "Wield type: Dagger"
+  },
+  "6008": {
+    "name": "Vivacity"
+  },
+  "6020": {
+    "name": "Melee Barrier"
+  },
+  "6706": {
+    "name": "Outrage II"
+  },
+  "7861": {
+    "name": "Vital Strength"
+  },
+  "8521": {
+    "name": "Ventilation"
+  },
+  "7088": {
+    "name": "Featherweight"
+  },
+  "6712": {
+    "name": "Rebirth"
+  },
+  "5082": {
+    "name": "Robust"
+  },
+  "8508": {
+    "name": "Secondary Ventilation"
+  },
+  "8385": {
+    "name": "Measure II"
+  },
+  "8400": {
+    "name": "Shell"
+  },
+  "7875": {
+    "name": "Distribution"
+  },
+  "8376": {
+    "name": "Calibration II"
+  },
+  "8386": {
+    "name": "Direct Force of Will"
+  },
+  "6824": {
+    "name": "Vital Return"
+  },
+  "6929": {
+    "name": "Offensive Block"
+  },
+  "6001": {
+    "name": "AP Return"
+  },
+  "7879": {
+    "name": "Abnegation"
+  },
+  "7876": {
+    "name": "Constant II"
+  },
+  "7873": {
+    "name": "Face-to-Face"
+  },
+  "6827": {
+    "name": "Armor Length"
+  },
+  "6011": {
+    "name": "Cyclical Ruin"
+  },
+  "7717": {
+    "name": "Vampiric Madness"
+  },
+  "5175": {
+    "name": "Breeze"
+  },
+  "8393": {
+    "name": "Rear Shield"
+  },
+  "8367": {
+    "name": "Arrogance"
+  },
+  "8391": {
+    "name": "Critical Shield"
+  },
+  "8490": {
+    "name": "Time Control"
+  },
+  "5443": {
+    "name": "Robust Health"
+  },
+  "6036": {
+    "name": "Length"
+  },
+  "6031": {
+    "name": "MP Return"
+  },
+  "5158": {
+    "name": "Wield type: two-handed"
+  },
+  "8368": {
+    "name": "Modularity"
+  },
+  "9067": {
+    "name": "Critical Save"
+  },
+  "7079": {
+    "name": "Critical Preparation"
+  },
+  "7106": {
+    "name": "Dofushu"
+  },
+  "1354": {
+    "name": "Love Aura"
+  },
+  "6017": {
+    "name": "Spines"
+  },
+  "9071": {
+    "name": "Single Block"
+  },
+  "9370": {
+    "name": "Crimson Fury"
+  },
+  "6826": {
+    "name": "Sensitivity"
+  },
+  "7256": {
+    "name": "Inflexibility II"
+  },
+  "8251": {
+    "name": "Ivory Dofus"
+  },
+  "6002": {
+    "name": "Endurance"
+  },
+  "6842": {
+    "name": "Courage"
+  },
+  "7856": {
+    "name": "Profit"
+  },
+  "7075": {
+    "name": "Brawling"
+  },
+  "7069": {
+    "name": "Anathar's Pact I"
+  },
+  "9364": {
+    "name": "Crimson Dofus"
+  },
+  "1610": {
+    "name": "Sacrier Emblem"
+  },
+  "6708": {
+    "name": "Controlling Space"
+  },
+  "6817": {
+    "name": "Lock Steal"
+  },
+  "8399": {
+    "name": "Reprisal"
+  },
+  "6828": {
+    "name": "Altruism"
+  },
+  "6330": {
+    "name": "Secret of Life"
+  },
+  "6004": {
+    "name": "Moon Scales"
+  },
+  "8132": {
+    "name": "Embellishment"
+  },
+  "1619": {
+    "name": "Osamodas Emblem"
+  },
+  "5993": {
+    "name": "Condemnation"
+  },
+  "8374": {
+    "name": "Beyond the Barrier"
+  },
+  "4570": {
+    "name": "Prismatic Dofus",
+    "description": "Gives +2 AP every other turn"
+  },
+  "8388": {
+    "name": "Scrupulosity"
+  },
+  "7077": {
+    "name": "Heavy Armor"
+  },
+  "2570": {
+    "name": "Walls 75%"
+  },
+  "8498": {
+    "name": "Last Resistance"
+  },
+  "2505": {
+    "name": "Fortification"
+  },
+  "5886": {
+    "name": "Eternity"
+  },
+  "9060": {
+    "name": "Secondary Embellishment"
+  },
+  "9072": {
+    "name": "Absolution"
+  },
+  "6711": {
+    "name": "Ancestral Energy"
+  },
+  "6018": {
+    "name": "Berserk Dodge"
+  },
+  "9064": {
+    "name": "Judgment"
+  },
+  "7719": {
+    "name": "Accumulation"
+  },
+  "6009": {
+    "name": "Berserk Critical"
+  },
+  "8131": {
+    "name": "Allocentrism"
+  },
+  "2572": {
+    "name": "Perk Up 66%"
+  },
+  "2512": {
+    "name": "Fury"
+  },
+  "2064": {
+    "name": "Meridia Insignia"
+  },
+  "1621": {
+    "name": "Sram Emblem"
+  },
+  "7881": {
+    "name": "Iron Will"
+  },
+  "8372": {
+    "name": "Vehemence"
+  },
+  "6933": {
+    "name": "Pretension"
+  },
+  "6034": {
+    "name": "Focalization"
+  },
+  "7071": {
+    "name": "Anathar's Pact III"
+  },
+  "1612": {
+    "name": "Eniripsa Emblem"
+  },
+  "6834": {
+    "name": "About-Turn"
+  },
+  "6927": {
+    "name": "Precaution"
+  },
+  "1608": {
+    "name": "Iop Emblem"
+  },
+  "8402": {
+    "name": "Violent Rupture"
+  },
+  "5990": {
+    "name": "Resolute"
+  },
+  "6931": {
+    "name": "Neutrality"
+  },
+  "7864": {
+    "name": "Evasion"
+  },
+  "8403": {
+    "name": "AP Rupture"
+  },
+  "6021": {
+    "name": "Persistence"
+  },
+  "6825": {
+    "name": "Destruction"
+  },
+  "6707": {
+    "name": "Pillar"
+  },
+  "6637": {
+    "name": "WP Removal"
+  },
+  "1614": {
+    "name": "Xelor Emblem"
+  },
+  "5079": {
+    "name": "Alternation"
+  },
+  "8497": {
+    "name": "Last Heal"
+  },
+  "8502": {
+    "name": "Secondary Freezing"
+  },
+  "8383": {
+    "name": "Involuntary Heaviness"
+  },
+  "1482": {
+    "name": "Ghoul Costume"
+  },
+  "1620": {
+    "name": "Foggernaut Emblem"
+  },
+  "8520": {
+    "name": "Earthbound"
+  },
+  "5992": {
+    "name": "Topology"
+  },
+  "5885": {
+    "name": "Inversion"
+  },
+  "8496": {
+    "name": "Last Armor"
+  },
+  "5076": {
+    "name": "Precise"
+  },
+  "8505": {
+    "name": "Secondary Earthbound"
+  },
+  "5983": {
+    "name": "Carnage"
+  },
+  "6039": {
+    "name": "Slow Influence"
+  },
+  "6027": {
+    "name": "Fury"
+  },
+  "8390": {
+    "name": "Constant Evasion"
+  },
+  "8492": {
+    "name": "Measure III"
+  },
+  "5081": {
+    "name": "Brazier"
+  },
+  "6024": {
+    "name": "Berserk Block"
+  },
+  "6090": {
+    "name": "Healing"
+  },
+  "7073": {
+    "name": "Anathar's Pact V"
+  },
+  "5450": {
+    "name": "Stasification"
+  },
+  "6013": {
+    "name": "Secondary Devastation"
+  },
+  "6041": {
+    "name": "Critical Hit Expert"
+  },
+  "2571": {
+    "name": "Berserk 75%"
+  },
+  "5445": {
+    "name": "Anatomy"
+  },
+  "6814": {
+    "name": "Wakfu Influence"
+  },
+  "6818": {
+    "name": "Dodge Steal"
+  },
+  "1618": {
+    "name": "Feca Emblem"
+  },
+  "8384": {
+    "name": "Pillar II"
+  },
+  "8382": {
+    "name": "Gusto"
+  },
+  "5074": {
+    "name": "Constant"
+  },
+  "6025": {
+    "name": "Vitality Well"
+  },
+  "6709": {
+    "name": "Longevity"
+  },
+  "751": {
+    "name": "Flaming",
+    "description": "When you start your turn, enemies adjacent to you will take damage."
+  },
+  "9077": {
+    "name": "Clockmaker V Emblem"
+  },
+  "7868": {
+    "name": "Interposition"
+  },
+  "5250": {
+    "name": "Excess"
+  },
+  "5449": {
+    "name": "Elemental Concentration"
+  },
+  "7863": {
+    "name": "Paradoxical Influence"
+  },
+  "8489": {
+    "name": "Single Shared Armor II"
+  },
+  "6812": {
+    "name": "Raw Power"
+  },
+  "6012": {
+    "name": "Berserk Lock"
+  },
+  "1615": {
+    "name": "Enutrof Emblem"
+  },
+  "7258": {
+    "name": "Assimilation"
+  },
+  "9078": {
+    "name": "Clockmaker VI Emblem"
+  },
+  "5980": {
+    "name": "Ruin"
+  },
+  "1284": {
+    "name": "Makabraktion Ring"
+  },
+  "8394": {
+    "name": "Propagation"
+  },
+  "8398": {
+    "name": "Blood Stains"
+  },
+  "6832": {
+    "name": "Strong Hand"
+  },
+  "8379": {
+    "name": "Lunatic II"
+  },
+  "5981": {
+    "name": "Devastation"
+  },
+  "9062": {
+    "name": "Surge"
+  },
+  "1583": {
+    "name": "Glass Half Empee"
+  },
+  "8518": {
+    "name": "Burn"
+  },
+  "2932": {
+    "name": "Adal Costume"
+  },
+  "7257": {
+    "name": "Sentinel"
+  },
+  "7078": {
+    "name": "Delay"
+  },
+  "7081": {
+    "name": "Locking"
+  },
+  "5248": {
+    "name": "Wield type: Shield"
+  },
+  "9369": {
+    "name": "Fire and Flame"
+  },
+  "6932": {
+    "name": "Abandon"
+  },
+  "5448": {
+    "name": "Herculean Strength"
+  },
+  "7712": {
+    "name": "Madness"
+  },
+  "8366": {
+    "name": "Last Moment"
+  },
+  "7878": {
+    "name": "Chaos"
+  },
+  "6042": {
+    "name": "Stupefaction"
+  },
+  "6016": {
+    "name": "Distant Ambush"
+  },
+  "5078": {
+    "name": "Smashmouth"
+  },
+  "5080": {
+    "name": "Trust"
+  },
+  "7076": {
+    "name": "Carapace"
+  },
+  "6000": {
+    "name": "Theory of Matter"
+  },
+  "1613": {
+    "name": "Sadida Emblem"
+  },
+  "5982": {
+    "name": "Devastate"
+  },
+  "8389": {
+    "name": "Intermediate Vision"
+  },
+  "2515": {
+    "name": "Berserk 50%"
+  },
+  "7880": {
+    "name": "Engagement"
+  },
+  "7252": {
+    "name": "Excess II"
+  },
+  "6831": {
+    "name": "Last Breath"
+  },
+  "6328": {
+    "name": "Integrity"
+  },
+  "3416": {
+    "name": "AP Boost"
+  },
+  "1478": {
+    "name": "Wizard Insignia"
+  },
+  "6705": {
+    "name": "Outrage"
+  },
+  "5986": {
+    "name": "Escape"
+  },
+  "7855": {
+    "name": "Armor Return"
+  },
+  "5994": {
+    "name": "Frenzy"
+  },
+  "6714": {
+    "name": "Peaceful"
+  },
+  "6029": {
+    "name": "Wall"
+  },
+  "5452": {
+    "name": "Flame Aura"
+  },
+  "6010": {
+    "name": "Visibility"
+  },
+  "7872": {
+    "name": "Contact"
+  },
+  "2574": {
+    "name": "Perk Up 25%"
+  },
+  "3233": {
+    "name": "Masqueraider Emblem"
+  },
+  "6023": {
+    "name": "Poise"
+  },
+  "7711": {
+    "name": "Art of Concealment"
+  },
+  "5988": {
+    "name": "Tenacity"
+  },
+  "7860": {
+    "name": "Vital Agility"
+  },
+  "1480": {
+    "name": "Jacko Insignia"
+  },
+  "6823": {
+    "name": "Social Relations"
+  },
+  "1617": {
+    "name": "Pandawa Emblem"
+  },
+  "7070": {
+    "name": "Anathar's Pact II"
+  },
+  "5453": {
+    "name": "Guard Up"
+  },
+  "9372": {
+    "name": "Crimson Influence"
+  },
+  "9074": {
+    "name": "Critical Secret"
+  },
+  "6038": {
+    "name": "Rocky Envelope"
+  },
+  "7713": {
+    "name": "Bashell"
+  },
+  "6019": {
+    "name": "Distance Barrier"
+  },
+  "8380": {
+    "name": "Natural Poise"
+  },
+  "4960": {
+    "name": "MP Boost"
+  },
+  "7853": {
+    "name": "Blood Carapace"
+  },
+  "6833": {
+    "name": "Firm Foot"
+  },
+  "7882": {
+    "name": "Colossal"
+  },
+  "6829": {
+    "name": "Mania"
+  },
+  "7877": {
+    "name": "Elementalism"
+  },
+  "2413": {
+    "name": "Walls 50%"
+  },
+  "6819": {
+    "name": "Counterattack"
+  },
+  "2411": {
+    "name": "Perk Up 50%"
+  },
+  "5991": {
+    "name": "Lightness"
+  },
+  "5075": {
+    "name": "Measure"
+  },
+  "9066": {
+    "name": "Diagnosis"
+  },
+  "5370": {
+    "name": "Wakfu Pact"
+  },
+  "6928": {
+    "name": "Technical Critical"
+  },
+  "6006": {
+    "name": "Save"
+  },
+  "6830": {
+    "name": "Natural"
+  },
+  "2931": {
+    "name": "Passenthru Costume"
+  },
+  "2573": {
+    "name": "Perk Up 75%"
+  },
+  "7862": {
+    "name": "Vital Influence"
+  },
+  "7072": {
+    "name": "Anathar's Pact IV"
+  },
+  "7859": {
+    "name": "Light Strength"
+  },
+  "6816": {
+    "name": "Incurable Weapon"
+  },
+  "6030": {
+    "name": "Cyclothymia"
+  },
+  "5446": {
+    "name": "Brutality"
+  },
+  "8519": {
+    "name": "Freezing"
+  },
+  "5976": {
+    "name": "Light Weapon"
+  },
+  "1611": {
+    "name": "Ecaflip Emblem"
+  },
+  "2636": {
+    "name": "Terrestrial Transfer"
+  },
+  "7254": {
+    "name": "Lunatic"
+  },
+  "1973": {
+    "name": "Wabbit Costume"
+  },
+  "7874": {
+    "name": "Farsighted"
+  },
+  "7115": {
+    "name": "Ambition"
+  },
+  "8370": {
+    "name": "Calibration"
+  }
+}

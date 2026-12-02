@@ -1,0 +1,280 @@
+{
+  "class": "Sadida",
+  "wiki": "https://wakfu.wiki.gg/wiki/Sadida",
+  "pageLastEdited": "3 October 2026",
+  "latestVersionOnPage": "1.93",
+  "source": "wakfu.wiki.gg, read 29 Nov 2026. Damage values are min-max (level 1 - max spell level). Not checked in game.",
+  "checkedInGame": false,
+  "spells": [
+    {
+      "name": "Sadida's Tear",
+      "element": "water",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Enemy Damage: 3-98 / ally Healing 6-53; Voodoll +100 Elemental Resistance (1 turn); on Seed: The Inflatable"
+    },
+    {
+      "name": "Vaporize",
+      "element": "water",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Damage: 2-65; Voodoll/Tree Transparent; Voodoll +1 Nettled; on Seed: The Greedy"
+    },
+    {
+      "name": "Mudoll",
+      "element": "water",
+      "level": 9,
+      "cost": "3 AP, -1 MP",
+      "effect": "Enemy Damage: 3-83 / ally Healing 6-50; on Seed: The Block"
+    },
+    {
+      "name": "Rust",
+      "element": "water",
+      "level": 15,
+      "cost": "4 AP",
+      "effect": "Area: Damage 4-102 / ally Healing 8-57"
+    },
+    {
+      "name": "Drain",
+      "element": "water",
+      "level": 21,
+      "cost": "5 AP, 1 WP",
+      "effect": "Damage: 6-182; area Healing 12-100 to nearby allies"
+    },
+    {
+      "name": "Bramble",
+      "element": "earth",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Enemy Damage: 3-91; ally Armor 3-1,438; on Seed: The Sacrificial Doll"
+    },
+    {
+      "name": "Compost",
+      "element": "earth",
+      "level": null,
+      "cost": "4 AP",
+      "effect": "Enemy Damage: 4-131, steals 1 MP; ally Armor 3-2,398 and 1 MP (3 on Voodoll); on Seed: The Inflatable"
+    },
+    {
+      "name": "Wild Grass",
+      "element": "earth",
+      "level": 11,
+      "cost": "2 AP",
+      "effect": "Damage: 2-60 and MP removal; cross on a Voodoll; on Seed: The Sacrificial Doll"
+    },
+    {
+      "name": "Earthquake",
+      "element": "earth",
+      "level": 17,
+      "cost": "3 AP",
+      "effect": "Circle (3): Damage 2-60, +1-30 per Nettled level. Must target a Voodoll or Tree"
+    },
+    {
+      "name": "Manifold Bramble",
+      "element": "earth",
+      "level": 23,
+      "cost": "5 AP, 1 WP",
+      "effect": "Area: Damage 6-167; -2 MP"
+    },
+    {
+      "name": "Gust",
+      "element": "air",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Enemy Damage: 2-51; ally +20% damage; push 1; on Seed: The Madoll"
+    },
+    {
+      "name": "Poisoned Wind",
+      "element": "air",
+      "level": 7,
+      "cost": "2 AP, 2 WP",
+      "effect": "Area: Intoxicated (Lvl 1-30, 2 turns), -20% damage; 1-30 per AP or MP lost"
+    },
+    {
+      "name": "Sudden Chill",
+      "element": "air",
+      "level": 13,
+      "cost": "4 AP",
+      "effect": "-50 Elemental Resistance; Damage: 4-111; on Seed: The Greedy"
+    },
+    {
+      "name": "K'mir",
+      "element": "air",
+      "level": 19,
+      "cost": "3 AP",
+      "effect": "Attracts 2; K'mir Damage 3-91; on Seed: The Block"
+    },
+    {
+      "name": "Woodland Stench",
+      "element": "air",
+      "level": 25,
+      "cost": "3 AP",
+      "effect": "Damage: 3-91; Cursed (+2-76 Lvl, 2 turns); on Seed: The Madoll"
+    },
+    {
+      "name": "Seed",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Places a Seed (Seeds + Voodolls + Trees max 6); Seed → Tree (2 max); Voodoll → Seed; kills a Tree"
+    },
+    {
+      "name": "The Ultra-Powerful",
+      "element": "neutral",
+      "level": null,
+      "cost": "4 AP",
+      "effect": "Sacrifices other Voodolls and takes their abilities; max 1"
+    },
+    {
+      "name": "The Voodoll",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP, 2 WP",
+      "effect": "Summons a Voodoll linked to the target (Blessing on ally, Curse on enemy); max 1"
+    },
+    {
+      "name": "Tree",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Becomes a Tree for 1 turn: heals 20% max HP, can't move, skips a turn"
+    },
+    {
+      "name": "Dolly Sacrifice",
+      "element": "neutral",
+      "level": 15,
+      "cost": "2 AP",
+      "effect": "Sacrifices all Voodolls: 1 AP (1 turn) per Nettled level; heals 5% max HP"
+    },
+    {
+      "name": "Sylvan Awakening",
+      "element": "neutral",
+      "level": 30,
+      "cost": "2 AP, 1 WP",
+      "effect": "15% max HP Armor (1 turn); revives a KO'd target at 25% max HP"
+    },
+    {
+      "name": "Fertilizer",
+      "element": "neutral",
+      "level": 45,
+      "cost": "1 AP, 1 WP",
+      "effect": "Voodoll skips a turn, +3 Nettled, Stabilized; ally +30% heals from Voodolls, enemy +30% damage"
+    },
+    {
+      "name": "Force of Nature",
+      "element": "neutral",
+      "level": 60,
+      "cost": "2 AP, 1 WP",
+      "effect": "Requires Armor: 2 MP, 2 Range, 30% damage and heals (to Voodolls); cancels Armor gains"
+    },
+    {
+      "name": "Toxines",
+      "element": "neutral",
+      "level": 90,
+      "cost": "3 AP, 1 WP",
+      "effect": "Enemy: Toxines (+4-121, 2 turns) and -50 Elemental Resistance. Ally: Harmless Toxin (8-66)"
+    }
+  ],
+  "passives": [
+    {
+      "name": "Sadida Prayer",
+      "level": 10,
+      "effect": "Trees heal fighters ending their turn next to them (5)"
+    },
+    {
+      "name": "Accelerated Growth",
+      "level": 10,
+      "effect": "Voodolls +1 Nettled at end of turn; Nettling consumes all levels"
+    },
+    {
+      "name": "Explodoll",
+      "level": 15,
+      "effect": "Voodoll death: per Nettled level 1-27 damage and 2-15 heal (circle 2); Voodolls 30% less HP"
+    },
+    {
+      "name": "Sylvan Gift",
+      "level": 20,
+      "effect": "Removing a Tree sends its HP to nearby fighters; Trees 50% less HP"
+    },
+    {
+      "name": "Bad Seed",
+      "level": 25,
+      "effect": "Enemy walking on a Seed: -1 MP per Nettled level"
+    },
+    {
+      "name": "Dollish Devotion",
+      "level": 30,
+      "effect": "Seed on a Voodoll kills it: 1 WP per Nettled level"
+    },
+    {
+      "name": "Lone Sadida",
+      "level": 35,
+      "effect": "Nettling costs no AP but restores no WP"
+    },
+    {
+      "name": "Fertile Soil",
+      "level": 40,
+      "effect": "Voodolls and Seeds near a Tree +1 Nettled; otherwise none"
+    },
+    {
+      "name": "Doll Link",
+      "level": 45,
+      "effect": "Voodolls +100 Elemental Resistance; 30% of their damage replicated on the Sadida"
+    },
+    {
+      "name": "Knowledge of Dolls",
+      "level": 50,
+      "effect": "Seed Range 1; Voodoll spells +2 Range"
+    },
+    {
+      "name": "Sylvan Cycle",
+      "level": 55,
+      "effect": "Trees gain Nettled Tree (+3) and die next turn"
+    },
+    {
+      "name": "Venomous",
+      "level": 60,
+      "effect": "MP removals become Toxines (+2 Lvl)"
+    },
+    {
+      "name": "Common Ground",
+      "level": 65,
+      "effect": "Around Trees: 50 Elemental Resistance; area becomes a 1-cell cross"
+    },
+    {
+      "name": "Great Chain of Being",
+      "level": 70,
+      "effect": "20 Force of Will; each MP removal costs the caster 1 MP"
+    },
+    {
+      "name": "Sylvan Shoot",
+      "level": 75,
+      "effect": "Seed instantly makes Trees; Trees don't regenerate WP"
+    },
+    {
+      "name": "Plant Communication",
+      "level": 80,
+      "effect": "End of turn: remaining MP sent to Voodolls"
+    },
+    {
+      "name": "Green Guard",
+      "level": 85,
+      "effect": "Tree: Plant Blessing becomes Green Guard, Armor and heals received bonus 20% → 40%"
+    },
+    {
+      "name": "Voodoll Blessing",
+      "level": 90,
+      "effect": "Voodoll can't link enemies; +3 max MP; Totemic Ritual +2 Range"
+    },
+    {
+      "name": "Infected Soil",
+      "level": 95,
+      "effect": "Trees apply Toxines to enemies; Trees only next to a fighter"
+    },
+    {
+      "name": "Wild Whispers",
+      "level": 100,
+      "effect": "2 Voodolls; Voodolls Stabilized"
+    }
+  ]
+}

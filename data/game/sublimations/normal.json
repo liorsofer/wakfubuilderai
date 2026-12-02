@@ -1,0 +1,6322 @@
+[
+  {
+    "id": 29005,
+    "name": "Abandon II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6932,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 1, 3],
+    "slotColors": ["green", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Amakna Dimensional Rift",
+    "effectSource": "manual"
+  },
+  {
+    "id": 28933,
+    "name": "About-Turn II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6834,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [3, 3, 2],
+    "slotColors": ["blue", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Frigost Dimensional Rift",
+    "effectSource": "manual"
+  },
+  {
+    "id": 30752,
+    "name": "Accumulation I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 7719,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 3],
+    "slotColors": ["green", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Culinary Grand Master Zomkin - Great Zomkin's Compost Dungeon",
+    "effectSource": "manual"
+  },
+  {
+    "id": 30753,
+    "name": "Accumulation II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7719,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 3],
+    "slotColors": ["green", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Culinary Grand Master Zomkin - Great Zomkin's Compost Dungeon",
+    "effectSource": "manual"
+  },
+  {
+    "id": 30754,
+    "name": "Accumulation III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 7719,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 3],
+    "slotColors": ["green", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Culinary Grand Master Zomkin - Great Zomkin's Compost Dungeon",
+    "effectSource": "manual"
+  },
+  {
+    "id": 31639,
+    "name": "Added Value I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8395,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 2, 2],
+    "slotColors": ["blue", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Culinary Grand Master Zomkin - Great Zomkin's Compost Dungeon",
+    "effectSource": "manual"
+  },
+  {
+    "id": 31640,
+    "name": "Added Value II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8395,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 2, 2],
+    "slotColors": ["blue", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Culinary Grand Master Zomkin - Great Zomkin's Compost Dungeon",
+    "effectSource": "manual"
+  },
+  {
+    "id": 31641,
+    "name": "Added Value III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8395,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 2, 2],
+    "slotColors": ["blue", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Culinary Grand Master Zomkin - Great Zomkin's Compost Dungeon",
+    "effectSource": "manual"
+  },
+  {
+    "id": 31369,
+    "name": "Allocentrism I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8131,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 2],
+    "slotColors": ["green", "green", "green"],
+    "stats": ["ARMOR_GIVEN"],
+    "obtainedFrom": "Bufflamboyant - Tundrazor Dungeon",
+    "effectSource": "manual"
+  },
+  {
+    "id": 31370,
+    "name": "Allocentrism II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8131,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 2],
+    "slotColors": ["green", "green", "green"],
+    "stats": ["ARMOR_GIVEN"],
+    "obtainedFrom": "Bufflamboyant - Tundrazor Dungeon",
+    "effectSource": "manual"
+  },
+  {
+    "id": 31706,
+    "name": "Allocentrism III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8131,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 2],
+    "slotColors": ["green", "green", "green"],
+    "stats": ["ARMOR_GIVEN"],
+    "obtainedFrom": "Bufflamboyant - Tundrazor Dungeon",
+    "effectSource": "manual"
+  },
+  {
+    "id": 28921,
+    "name": "Altruism I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6828,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 2, 1],
+    "slotColors": ["blue", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Moon Dimensional Rift",
+    "effectSource": "manual"
+  },
+  {
+    "id": 28814,
+    "name": "Altruism II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6828,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 2, 1],
+    "slotColors": ["blue", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Moon Dimensional Rift",
+    "effectSource": "manual"
+  },
+  {
+    "id": 28922,
+    "name": "Altruism III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6828,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 2, 1],
+    "slotColors": ["blue", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Moon Dimensional Rift",
+    "effectSource": "manual"
+  },
+  {
+    "id": 29591,
+    "name": "Ambition I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 7115,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 3, 1],
+    "slotColors": ["green", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Shustuft Crust Dimensional Rift",
+    "effectSource": "manual"
+  },
+  {
+    "id": 29592,
+    "name": "Ambition II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7115,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 3, 1],
+    "slotColors": ["green", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Shustuft Crust Dimensional Rift",
+    "effectSource": "manual"
+  },
+  {
+    "id": 29593,
+    "name": "Ambition III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 7115,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 3, 1],
+    "slotColors": ["green", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Shustuft Crust Dimensional Rift",
+    "effectSource": "manual"
+  },
+  {
+    "id": 28832,
+    "name": "Ambush I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 5985,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 3, 1],
+    "slotColors": ["blue", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Vertox the Timeless - Mecha Factory Dungeon",
+    "effectSource": "manual"
+  },
+  {
+    "id": 27116,
+    "name": "Ambush II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5985,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 3, 1],
+    "slotColors": ["blue", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Vertox the Timeless - Mecha Factory Dungeon",
+    "effectSource": "manual"
+  },
+  {
+    "id": 28833,
+    "name": "Ambush III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 5985,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 3, 1],
+    "slotColors": ["blue", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Vertox the Timeless - Mecha Factory Dungeon",
+    "effectSource": "manual"
+  },
+  {
+    "id": 27129,
+    "name": "AP Return II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6001,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 1, 2],
+    "slotColors": ["blue", "red", "green"],
+    "stats": ["AP"],
+    "obtainedFrom": "Ashdragon - Iced-Over Crest Dungeon",
+    "effectSource": "manual"
+  },
+  {
+    "id": 31665,
+    "name": "AP Rupture II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8403,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 3, 3],
+    "slotColors": ["blue", "blue", "blue"],
+    "stats": ["AP"],
+    "obtainedFrom": "Soft Oak - Treechnid Dungeon",
+    "effectSource": "manual"
+  },
+  {
+    "id": 28910,
+    "name": "Arcana I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6822,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 1, 3],
+    "slotColors": ["blue", "red", "blue"],
+    "stats": ["ARMOR"],
+    "obtainedFrom": "Tainela Dimensional Rift",
+    "effectSource": "manual"
+  },
+  {
+    "id": 28808,
+    "name": "Arcana II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6822,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 1, 3],
+    "slotColors": ["blue", "red", "blue"],
+    "stats": ["ARMOR"],
+    "obtainedFrom": "Tainela Dimensional Rift",
+    "effectSource": "manual"
+  },
+  {
+    "id": 28911,
+    "name": "Arcana III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6822,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 1, 3],
+    "slotColors": ["blue", "red", "blue"],
+    "stats": ["ARMOR"],
+    "obtainedFrom": "Tainela Dimensional Rift",
+    "effectSource": "manual"
+  },
+  {
+    "id": 28919,
+    "name": "Armor Length I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6827,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 3, 2],
+    "slotColors": ["red", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Bonta Dimensional Rift",
+    "effectSource": "manual"
+  },
+  {
+    "id": 28813,
+    "name": "Armor Length II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6827,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 3, 2],
+    "slotColors": ["red", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Bonta Dimensional Rift",
+    "effectSource": "manual"
+  },
+  {
+    "id": 28920,
+    "name": "Armor Length III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6827,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 3, 2],
+    "slotColors": ["red", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Bonta Dimensional Rift",
+    "effectSource": "manual"
+  },
+  {
+    "id": 30952,
+    "name": "Armor Return II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7855,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 1, 1],
+    "slotColors": ["blue", "red", "red"],
+    "stats": ["ARMOR"],
+    "obtainedFrom": "Solkrupt the Shadow-Eater - Srambad Dungeon",
+    "effectSource": "manual"
+  },
+  {
+    "id": 30737,
+    "name": "Art of Concealment I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 7711,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 3, 3],
+    "slotColors": ["blue", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": "Cerebratacean - Crabstacean Dungeon",
+    "effectSource": "manual"
+  },
+  {
+    "id": 30738,
+    "name": "Art of Concealment II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7711,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 3, 3],
+    "slotColors": ["blue", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": "Cerebratacean - Crabstacean Dungeon",
+    "effectSource": "manual"
+  },
+  {
+    "id": 30739,
+    "name": "Art of Concealment III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 7711,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 3, 3],
+    "slotColors": ["blue", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": "Cerebratacean - Crabstacean Dungeon",
+    "effectSource": "manual"
+  },
+  {
+    "id": 30743,
+    "name": "Bashell I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 7713,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 3],
+    "slotColors": ["red", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Stompion - Sunsloth Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30744,
+    "name": "Bashell II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7713,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 3],
+    "slotColors": ["red", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Stompion - Sunsloth Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30745,
+    "name": "Bashell III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 7713,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 3],
+    "slotColors": ["red", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Stompion - Sunsloth Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28867,
+    "name": "Berserk Block I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6024,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 2, 3],
+    "slotColors": ["blue", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Badgwitch the Furiox - Badgerox's Lair Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27150,
+    "name": "Berserk Block II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6024,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 2, 3],
+    "slotColors": ["blue", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Badgwitch the Furiox - Badgerox's Lair Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28868,
+    "name": "Berserk Block III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6024,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 2, 3],
+    "slotColors": ["blue", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Badgwitch the Furiox - Badgerox's Lair Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28849,
+    "name": "Berserk Critical I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6009,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 2, 2],
+    "slotColors": ["red", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Ghost Tanukouï San - Pandala Tomb Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27136,
+    "name": "Berserk Critical II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6009,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 2, 2],
+    "slotColors": ["red", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Ghost Tanukouï San - Pandala Tomb Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28850,
+    "name": "Berserk Critical III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6009,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 2, 2],
+    "slotColors": ["red", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Ghost Tanukouï San - Pandala Tomb Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28858,
+    "name": "Berserk Dodge I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6018,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 3, 2],
+    "slotColors": ["blue", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Grozepin - Kannivore Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27144,
+    "name": "Berserk Dodge II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6018,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 3, 2],
+    "slotColors": ["blue", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Grozepin - Kannivore Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28859,
+    "name": "Berserk Dodge III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6018,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 3, 2],
+    "slotColors": ["blue", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Grozepin - Kannivore Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28852,
+    "name": "Berserk Lock I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6012,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 3, 3],
+    "slotColors": ["blue", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": "Nyl King - Crocodyl Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27139,
+    "name": "Berserk Lock II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6012,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 3, 3],
+    "slotColors": ["blue", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": "Nyl King - Crocodyl Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28853,
+    "name": "Berserk Lock III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6012,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 3, 3],
+    "slotColors": ["blue", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": "Nyl King - Crocodyl Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28898,
+    "name": "Berserk Wakfu I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6815,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 3, 1],
+    "slotColors": ["blue", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Frigost Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28802,
+    "name": "Berserk Wakfu II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6815,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 3, 1],
+    "slotColors": ["blue", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Frigost Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28899,
+    "name": "Berserk Wakfu III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6815,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 3, 1],
+    "slotColors": ["blue", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Frigost Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27161,
+    "name": "Blocking Expert II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6037,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [2, 3, 3],
+    "slotColors": ["green", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": "Kannilooni - Kanniball Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30946,
+    "name": "Blood Carapace I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 7853,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 1, 3],
+    "slotColors": ["blue", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Rascal - Dirty Trouffe Estate Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30947,
+    "name": "Blood Carapace II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7853,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 1, 3],
+    "slotColors": ["blue", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Rascal - Dirty Trouffe Estate Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30948,
+    "name": "Blood Carapace III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 7853,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 1, 3],
+    "slotColors": ["blue", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Rascal - Dirty Trouffe Estate Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31642,
+    "name": "Blood Stains I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8398,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 1],
+    "slotColors": ["red", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Stompion - Sunsloth Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31643,
+    "name": "Blood Stains II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8398,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 1],
+    "slotColors": ["red", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Stompion - Sunsloth Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31644,
+    "name": "Blood Stains III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8398,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 1],
+    "slotColors": ["red", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Stompion - Sunsloth Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 29499,
+    "name": "Brawling I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 7075,
+      "level": 1,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 2, 3],
+    "slotColors": ["red", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Shustuft Crust Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 29500,
+    "name": "Brawling II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7075,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 2, 3],
+    "slotColors": ["red", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Shustuft Crust Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31645,
+    "name": "Burn I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8518,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 1, 3],
+    "slotColors": ["red", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Blopgang Amadeus Blopzart - Blopera Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31646,
+    "name": "Burn II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8518,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 1, 3],
+    "slotColors": ["red", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Blopgang Amadeus Blopzart - Blopera Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31647,
+    "name": "Burn III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8518,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 1, 3],
+    "slotColors": ["red", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Blopgang Amadeus Blopzart - Blopera Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 29497,
+    "name": "Carapace I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 7076,
+      "level": 1,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 3, 3],
+    "slotColors": ["red", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": "Shustuft Crust Dimensional Rift (Ultimate)",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 29498,
+    "name": "Carapace II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7076,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 3, 3],
+    "slotColors": ["red", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": "Shustuft Crust Dimensional Rift (Ultimate)",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28828,
+    "name": "Carnage I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 5983,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 1, 2],
+    "slotColors": ["red", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Ashdragon - Iced-Over Crest Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27114,
+    "name": "Carnage II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5983,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 1, 2],
+    "slotColors": ["red", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Ashdragon - Iced-Over Crest Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28829,
+    "name": "Carnage III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 5983,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 1, 2],
+    "slotColors": ["red", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Ashdragon - Iced-Over Crest Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27158,
+    "name": "Clamor II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6033,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 3, 1],
+    "slotColors": ["green", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Nyl King - Crocodyl Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27124,
+    "name": "Condemnation II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5993,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 1, 2],
+    "slotColors": ["green", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Runic Mimic",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30763,
+    "name": "Conservation I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 7722,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 2, 3],
+    "slotColors": ["blue", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Hogincubus - Vandalophrenic Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30764,
+    "name": "Conservation II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7722,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 2, 3],
+    "slotColors": ["blue", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Hogincubus - Vandalophrenic Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30765,
+    "name": "Conservation III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 7722,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 2, 3],
+    "slotColors": ["blue", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Hogincubus - Vandalophrenic Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31627,
+    "name": "Constant Evasion I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8390,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 2, 1],
+    "slotColors": ["green", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Bufflamboyant - Tundrazor Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31628,
+    "name": "Constant Evasion II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8390,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 2, 1],
+    "slotColors": ["green", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Bufflamboyant - Tundrazor Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31629,
+    "name": "Constant Evasion III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8390,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 2, 1],
+    "slotColors": ["green", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Bufflamboyant - Tundrazor Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28906,
+    "name": "Counterattack I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6819,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 2, 1],
+    "slotColors": ["red", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Sufokia Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28806,
+    "name": "Counterattack II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6819,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 2, 1],
+    "slotColors": ["red", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Sufokia Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28907,
+    "name": "Counterattack III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6819,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 2, 1],
+    "slotColors": ["red", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Sufokia Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28942,
+    "name": "Courage I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6842,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 1, 3],
+    "slotColors": ["blue", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Frigost Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28943,
+    "name": "Courage II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6842,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 1, 3],
+    "slotColors": ["blue", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Frigost Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28944,
+    "name": "Courage III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6842,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 1, 3],
+    "slotColors": ["blue", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Frigost Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 33405,
+    "name": "Crimson Fury I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 9370,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [3, 1, 1],
+    "slotColors": ["blue", "red", "red"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 33406,
+    "name": "Crimson Fury II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 9370,
+      "level": 2,
+      "maxLevel": null
+    },
+    "slotColorPattern": [3, 1, 1],
+    "slotColors": ["blue", "red", "red"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 33407,
+    "name": "Crimson Fury III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 9370,
+      "level": 3,
+      "maxLevel": null
+    },
+    "slotColorPattern": [3, 1, 1],
+    "slotColors": ["blue", "red", "red"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 33402,
+    "name": "Crimson Influence I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 9372,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [2, 3, 3],
+    "slotColors": ["green", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 33403,
+    "name": "Crimson Influence II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 9372,
+      "level": 2,
+      "maxLevel": null
+    },
+    "slotColorPattern": [2, 3, 3],
+    "slotColors": ["green", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 33404,
+    "name": "Crimson Influence III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 9372,
+      "level": 3,
+      "maxLevel": null
+    },
+    "slotColorPattern": [2, 3, 3],
+    "slotColors": ["green", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 33401,
+    "name": "Crimson Strength I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 9373,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [2, 1, 2],
+    "slotColors": ["green", "red", "green"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 33400,
+    "name": "Crimson Strength II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 9373,
+      "level": 2,
+      "maxLevel": null
+    },
+    "slotColorPattern": [2, 1, 2],
+    "slotColors": ["green", "red", "green"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 33399,
+    "name": "Crimson Strength III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 9373,
+      "level": 3,
+      "maxLevel": null
+    },
+    "slotColorPattern": [2, 1, 2],
+    "slotColors": ["green", "red", "green"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 31713,
+    "name": "Critical Consolation I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8494,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 2, 3],
+    "slotColors": ["blue", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Tortumult - Scramshell Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31714,
+    "name": "Critical Consolation II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8494,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 2, 3],
+    "slotColors": ["blue", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Tortumult - Scramshell Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31715,
+    "name": "Critical Consolation III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8494,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 2, 3],
+    "slotColors": ["blue", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Tortumult - Scramshell Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28884,
+    "name": "Critical Hit Expert I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6041,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 2, 2],
+    "slotColors": ["blue", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Ashdragon - Iced-Over Crest Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27164,
+    "name": "Critical Hit Expert II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6041,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 2, 2],
+    "slotColors": ["blue", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Ashdragon - Iced-Over Crest Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28885,
+    "name": "Critical Hit Expert III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6041,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 2, 2],
+    "slotColors": ["blue", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Ashdragon - Iced-Over Crest Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 29504,
+    "name": "Critical Preparation I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 7079,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 2],
+    "slotColors": ["red", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Shustuft Crust Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 29505,
+    "name": "Critical Preparation II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7079,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 2],
+    "slotColors": ["red", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Shustuft Crust Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 29506,
+    "name": "Critical Preparation III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 7079,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 2],
+    "slotColors": ["red", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Shustuft Crust Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 32639,
+    "name": "Critical Save II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 9067,
+      "level": 2,
+      "maxLevel": null
+    },
+    "slotColorPattern": [3, 1, 3],
+    "slotColors": ["blue", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 31710,
+    "name": "Critical Scale I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8493,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 3, 2],
+    "slotColors": ["green", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Bearkneck - Plantiguard Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31711,
+    "name": "Critical Scale II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8493,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 3, 2],
+    "slotColors": ["green", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Bearkneck - Plantiguard Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31712,
+    "name": "Critical Scale III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8493,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 3, 2],
+    "slotColors": ["green", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Bearkneck - Plantiguard Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31630,
+    "name": "Critical Shield I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8391,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 2, 1],
+    "slotColors": ["blue", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Bufflamboyant - Tundrazor Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31631,
+    "name": "Critical Shield II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8391,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 2, 1],
+    "slotColors": ["blue", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Bufflamboyant - Tundrazor Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31632,
+    "name": "Critical Shield III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8391,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 2, 1],
+    "slotColors": ["blue", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Bufflamboyant - Tundrazor Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27138,
+    "name": "Cyclical Ruin II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6011,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 1, 1],
+    "slotColors": ["red", "red", "red"],
+    "stats": [],
+    "obtainedFrom": "3 Steles - Pandora - Forbidden City Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28875,
+    "name": "Cyclothymia I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6030,
+      "level": 1,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [3, 2, 1],
+    "slotColors": ["blue", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Gwand Wabbit GM - Womewo's Labowatowy Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27155,
+    "name": "Cyclothymia II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6030,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [3, 2, 1],
+    "slotColors": ["blue", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Gwand Wabbit GM - Womewo's Labowatowy Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 29507,
+    "name": "Delay I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 7078,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 1, 3],
+    "slotColors": ["green", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Shustuft Crust Dimensional Rift (Ultimate)",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 29508,
+    "name": "Delay II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7078,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 1, 3],
+    "slotColors": ["green", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Shustuft Crust Dimensional Rift (Ultimate)",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 29509,
+    "name": "Delay III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 7078,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 1, 3],
+    "slotColors": ["green", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Shustuft Crust Dimensional Rift (Ultimate)",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28915,
+    "name": "Destruction I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6825,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 3, 2],
+    "slotColors": ["green", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Bonta Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28811,
+    "name": "Destruction II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6825,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 3, 2],
+    "slotColors": ["green", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Bonta Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28916,
+    "name": "Destruction III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6825,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 3, 2],
+    "slotColors": ["green", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Bonta Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27118,
+    "name": "Determination II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5987,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 1],
+    "slotColors": ["green", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Robowl the Outcast - Ow El Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28826,
+    "name": "Devastate I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 5982,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 2],
+    "slotColors": ["green", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Sor'Hon, Lord of the Flame - Or'Hodruin  Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27113,
+    "name": "Devastate II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5982,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 2],
+    "slotColors": ["green", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Sor'Hon, Lord of the Flame - Or'Hodruin  Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28827,
+    "name": "Devastate III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 5982,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 2],
+    "slotColors": ["green", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Sor'Hon, Lord of the Flame - Or'Hodruin  Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28824,
+    "name": "Devastation I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 5981,
+      "level": 1,
+      "maxLevel": 3
+    },
+    "slotColorPattern": [3, 3, 3],
+    "slotColors": ["blue", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": "Grozepin - Kannivore Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27112,
+    "name": "Devastation II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5981,
+      "level": 2,
+      "maxLevel": 3
+    },
+    "slotColorPattern": [3, 3, 3],
+    "slotColors": ["blue", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": "Grozepin - Kannivore Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28825,
+    "name": "Devastation III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 5981,
+      "level": 3,
+      "maxLevel": 3
+    },
+    "slotColorPattern": [3, 3, 3],
+    "slotColors": ["blue", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": "Grozepin - Kannivore Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 32636,
+    "name": "Diagnosis I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 9066,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [2, 3, 2],
+    "slotColors": ["green", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 32637,
+    "name": "Diagnosis II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 9066,
+      "level": 2,
+      "maxLevel": null
+    },
+    "slotColorPattern": [2, 3, 2],
+    "slotColors": ["green", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 32638,
+    "name": "Diagnosis III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 9066,
+      "level": 3,
+      "maxLevel": null
+    },
+    "slotColorPattern": [2, 3, 2],
+    "slotColors": ["green", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 27127,
+    "name": "Dimensionality II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5999,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 3, 2],
+    "slotColors": ["red", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Vertox the Timeless - Mecha Factory Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31615,
+    "name": "Direct Force of Will I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8386,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 2, 3],
+    "slotColors": ["blue", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Hogincubus - Vandalophrenic Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31616,
+    "name": "Direct Force of Will II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8386,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 2, 3],
+    "slotColors": ["blue", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Hogincubus - Vandalophrenic Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31617,
+    "name": "Direct Force of Will III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8386,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 2, 3],
+    "slotColors": ["blue", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Hogincubus - Vandalophrenic Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28860,
+    "name": "Distance Barrier I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6019,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 1],
+    "slotColors": ["green", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Kannilooni - Kanniball Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27145,
+    "name": "Distance Barrier II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6019,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 1],
+    "slotColors": ["green", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Kannilooni - Kanniball Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28861,
+    "name": "Distance Barrier III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6019,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 1],
+    "slotColors": ["green", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Kannilooni - Kanniball Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28854,
+    "name": "Distant Ambush I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6016,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 1, 3],
+    "slotColors": ["red", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Ghost Tanukouï San - Pandala Tomb Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27142,
+    "name": "Distant Ambush II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6016,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 1, 3],
+    "slotColors": ["red", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Ghost Tanukouï San - Pandala Tomb Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28855,
+    "name": "Distant Ambush III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6016,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 1, 3],
+    "slotColors": ["red", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Ghost Tanukouï San - Pandala Tomb Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28904,
+    "name": "Dodge Steal I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6818,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 3],
+    "slotColors": ["green", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Bonta Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28805,
+    "name": "Dodge Steal II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6818,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 3],
+    "slotColors": ["green", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Bonta Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28905,
+    "name": "Dodge Steal III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6818,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 3],
+    "slotColors": ["green", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Bonta Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31651,
+    "name": "Earthbound I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8520,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 1],
+    "slotColors": ["green", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Cledus 'Onist the Key-Keeper - Enurado Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31652,
+    "name": "Earthbound II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8520,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 1],
+    "slotColors": ["green", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Cledus 'Onist the Key-Keeper - Enurado Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31653,
+    "name": "Earthbound III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8520,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 1],
+    "slotColors": ["green", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Cledus 'Onist the Key-Keeper - Enurado Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31371,
+    "name": "Embellishment I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8132,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 3, 1],
+    "slotColors": ["red", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Sumorse - Pingwin Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31372,
+    "name": "Embellishment II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8132,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 3, 1],
+    "slotColors": ["red", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Sumorse - Pingwin Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31373,
+    "name": "Embellishment III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8132,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 3, 1],
+    "slotColors": ["red", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Sumorse - Pingwin Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28843,
+    "name": "Endurance I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6002,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 1, 3],
+    "slotColors": ["green", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Grozepin - Kannivore Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27130,
+    "name": "Endurance II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6002,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 1, 3],
+    "slotColors": ["green", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Grozepin - Kannivore Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28844,
+    "name": "Endurance III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6002,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 1, 3],
+    "slotColors": ["green", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Grozepin - Kannivore Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28834,
+    "name": "Escape I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 5986,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 3, 2],
+    "slotColors": ["blue", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Gwand Viziew Wabbit - Kween's Gawden Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27117,
+    "name": "Escape II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5986,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 3, 2],
+    "slotColors": ["blue", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Gwand Viziew Wabbit - Kween's Gawden Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28835,
+    "name": "Escape III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 5986,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 3, 2],
+    "slotColors": ["blue", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Gwand Viziew Wabbit - Kween's Gawden Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30961,
+    "name": "Evasion I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 7864,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 3, 1],
+    "slotColors": ["red", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Sugnuf of Gillamush - Blackspore Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30962,
+    "name": "Evasion II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7864,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 3, 1],
+    "slotColors": ["red", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Sugnuf of Gillamush - Blackspore Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30963,
+    "name": "Evasion III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 7864,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 3, 1],
+    "slotColors": ["red", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Sugnuf of Gillamush - Blackspore Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 29513,
+    "name": "Featherweight I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 7088,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 1, 1],
+    "slotColors": ["red", "red", "red"],
+    "stats": [],
+    "obtainedFrom": "Shustuft Crust Dimensional Rift (Ultimate)",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 29514,
+    "name": "Featherweight II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7088,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 1, 1],
+    "slotColors": ["red", "red", "red"],
+    "stats": [],
+    "obtainedFrom": "Shustuft Crust Dimensional Rift (Ultimate)",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 29515,
+    "name": "Featherweight III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 7088,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 1, 1],
+    "slotColors": ["red", "red", "red"],
+    "stats": [],
+    "obtainedFrom": "Shustuft Crust Dimensional Rift (Ultimate)",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 33409,
+    "name": "Fire and Flame II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 9369,
+      "level": 2,
+      "maxLevel": null
+    },
+    "slotColorPattern": [3, 2, 1],
+    "slotColors": ["blue", "green", "red"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 28931,
+    "name": "Firm Foot I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6833,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 1, 1],
+    "slotColors": ["blue", "red", "red"],
+    "stats": [],
+    "obtainedFrom": "Mount Zinit Dimensional Rift (Ultimate)",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28819,
+    "name": "Firm Foot II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6833,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 1, 1],
+    "slotColors": ["blue", "red", "red"],
+    "stats": [],
+    "obtainedFrom": "Mount Zinit Dimensional Rift (Ultimate)",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28932,
+    "name": "Firm Foot III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6833,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 1, 1],
+    "slotColors": ["blue", "red", "red"],
+    "stats": [],
+    "obtainedFrom": "Mount Zinit Dimensional Rift (Ultimate)",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28896,
+    "name": "Flaming Return I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6813,
+      "level": 1,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 1, 2],
+    "slotColors": ["red", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Bonta Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28800,
+    "name": "Flaming Return II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6813,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 1, 2],
+    "slotColors": ["red", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Bonta Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30964,
+    "name": "Flee I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 7867,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [2, 3, 2],
+    "slotColors": ["green", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 30965,
+    "name": "Flee II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7867,
+      "level": 2,
+      "maxLevel": null
+    },
+    "slotColorPattern": [2, 3, 2],
+    "slotColors": ["green", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 30966,
+    "name": "Flee III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 7867,
+      "level": 3,
+      "maxLevel": null
+    },
+    "slotColorPattern": [2, 3, 2],
+    "slotColors": ["green", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 27159,
+    "name": "Focalization II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6034,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [2, 1, 1],
+    "slotColors": ["green", "red", "red"],
+    "stats": [],
+    "obtainedFrom": "Robowl the Outcast - Ow El Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31648,
+    "name": "Freezing I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8519,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 3, 2],
+    "slotColors": ["blue", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Blopgang Amadeus Blopzart - Blopera Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31649,
+    "name": "Freezing II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8519,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 3, 2],
+    "slotColors": ["blue", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Blopgang Amadeus Blopzart - Blopera Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31650,
+    "name": "Freezing III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8519,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 3, 2],
+    "slotColors": ["blue", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Blopgang Amadeus Blopzart - Blopera Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27126,
+    "name": "Frenzy II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5994,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 2, 3],
+    "slotColors": ["red", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "1 Stele Aguabrial - All 4 Dungeons with Aquabrial Stele",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27153,
+    "name": "Fury II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6027,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 2, 3],
+    "slotColors": ["red", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Badgwitch the Furiox - Badgerox's Lair Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27134,
+    "name": "Good Deed",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6007,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [2, 3, 3],
+    "slotColors": ["green", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 27282,
+    "name": "Healing",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6090,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 1, 3],
+    "slotColors": ["red", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Ghost Tanukouï San - Pandala Tomb Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28830,
+    "name": "Healing I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 5984,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 1, 3],
+    "slotColors": ["red", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Ghost Tanukouï San - Pandala Tomb Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27115,
+    "name": "Healing II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5984,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 1, 3],
+    "slotColors": ["red", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Ghost Tanukouï San - Pandala Tomb Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28831,
+    "name": "Healing III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 5984,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 1, 3],
+    "slotColors": ["red", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Ghost Tanukouï San - Pandala Tomb Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 29495,
+    "name": "Heavy Armor I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 7077,
+      "level": 1,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 2, 3],
+    "slotColors": ["red", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Shustuft Crust Dimensional Rift (Ultimate)",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 29496,
+    "name": "Heavy Armor II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7077,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 2, 3],
+    "slotColors": ["red", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Shustuft Crust Dimensional Rift (Ultimate)",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31618,
+    "name": "Indirect Force of Will I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8387,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 3, 2],
+    "slotColors": ["green", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Culinary Grand Master Zomkin - Great Zomkin's Compost Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31619,
+    "name": "Indirect Force of Will II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8387,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 3, 2],
+    "slotColors": ["green", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Culinary Grand Master Zomkin - Great Zomkin's Compost Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31620,
+    "name": "Indirect Force of Will III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8387,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 3, 2],
+    "slotColors": ["green", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Culinary Grand Master Zomkin - Great Zomkin's Compost Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28871,
+    "name": "Influence I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6026,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 3, 2],
+    "slotColors": ["green", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Runic Mimic",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27152,
+    "name": "Influence II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6026,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 3, 2],
+    "slotColors": ["green", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Runic Mimic",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28872,
+    "name": "Influence III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6026,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 3, 2],
+    "slotColors": ["green", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Runic Mimic",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28888,
+    "name": "Integrity I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6328,
+      "level": 1,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [3, 3, 1],
+    "slotColors": ["blue", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "2 Steles Aguabrial - Badgwitch the Furiox - Badgerox's Lair Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27957,
+    "name": "Integrity II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6328,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [3, 3, 1],
+    "slotColors": ["blue", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "2 Steles Aguabrial - Badgwitch the Furiox - Badgerox's Lair Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30967,
+    "name": "Interception I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 7865,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 2, 1],
+    "slotColors": ["red", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Rascal - Dirty Trouffe Estate Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30968,
+    "name": "Interception II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7865,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 2, 1],
+    "slotColors": ["red", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Rascal - Dirty Trouffe Estate Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30969,
+    "name": "Interception III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 7865,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 2, 1],
+    "slotColors": ["red", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Rascal - Dirty Trouffe Estate Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31624,
+    "name": "Intermediate Vision I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8389,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 1, 3],
+    "slotColors": ["blue", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Sugnuf of Gillamush - Blackspore Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31625,
+    "name": "Intermediate Vision II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8389,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 1, 3],
+    "slotColors": ["blue", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Sugnuf of Gillamush - Blackspore Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31626,
+    "name": "Intermediate Vision III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8389,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 1, 3],
+    "slotColors": ["blue", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Sugnuf of Gillamush - Blackspore Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30970,
+    "name": "Interposition I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 7868,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [3, 2, 2],
+    "slotColors": ["blue", "green", "green"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 30971,
+    "name": "Interposition II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7868,
+      "level": 2,
+      "maxLevel": null
+    },
+    "slotColorPattern": [3, 2, 2],
+    "slotColors": ["blue", "green", "green"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 30972,
+    "name": "Interposition III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 7868,
+      "level": 3,
+      "maxLevel": null
+    },
+    "slotColorPattern": [3, 2, 2],
+    "slotColors": ["blue", "green", "green"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 32633,
+    "name": "Judgment I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 9064,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [1, 1, 3],
+    "slotColors": ["red", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 32634,
+    "name": "Judgment II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 9064,
+      "level": 2,
+      "maxLevel": null
+    },
+    "slotColorPattern": [1, 1, 3],
+    "slotColors": ["red", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 32635,
+    "name": "Judgment III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 9064,
+      "level": 3,
+      "maxLevel": null
+    },
+    "slotColorPattern": [1, 1, 3],
+    "slotColors": ["red", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 31716,
+    "name": "Last Armor I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8496,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 3, 1],
+    "slotColors": ["red", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Solkrupt the Shadow-Eater - Srambad Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31717,
+    "name": "Last Armor II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8496,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 3, 1],
+    "slotColors": ["red", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Solkrupt the Shadow-Eater - Srambad Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31718,
+    "name": "Last Armor III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8496,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 3, 1],
+    "slotColors": ["red", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Solkrupt the Shadow-Eater - Srambad Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28927,
+    "name": "Last Breath I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6831,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 3, 1],
+    "slotColors": ["green", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Mount Zinit Dimensional Rift (Ultimate)",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28817,
+    "name": "Last Breath II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6831,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 3, 1],
+    "slotColors": ["green", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Mount Zinit Dimensional Rift (Ultimate)",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28928,
+    "name": "Last Breath III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6831,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 3, 1],
+    "slotColors": ["green", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Mount Zinit Dimensional Rift (Ultimate)",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31719,
+    "name": "Last Heal I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8497,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 1, 2],
+    "slotColors": ["green", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Sugnuf of Gillamush - Blackspore Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31720,
+    "name": "Last Heal II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8497,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 1, 2],
+    "slotColors": ["green", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Sugnuf of Gillamush - Blackspore Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31721,
+    "name": "Last Heal III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8497,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 1, 2],
+    "slotColors": ["green", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Sugnuf of Gillamush - Blackspore Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31722,
+    "name": "Last Resistance I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8498,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 2, 3],
+    "slotColors": ["blue", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Endopterygotic Bombyxolite - Sandyoptera Mother-Hive Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31723,
+    "name": "Last Resistance II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8498,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 2, 3],
+    "slotColors": ["blue", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Endopterygotic Bombyxolite - Sandyoptera Mother-Hive Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31724,
+    "name": "Last Resistance III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8498,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 2, 3],
+    "slotColors": ["blue", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Endopterygotic Bombyxolite - Sandyoptera Mother-Hive Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28878,
+    "name": "Length I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6036,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 1, 1],
+    "slotColors": ["blue", "red", "red"],
+    "stats": [],
+    "obtainedFrom": "Runic Mimic",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27160,
+    "name": "Length II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6036,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 1, 1],
+    "slotColors": ["blue", "red", "red"],
+    "stats": [],
+    "obtainedFrom": "Runic Mimic",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28879,
+    "name": "Length III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6036,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 1, 1],
+    "slotColors": ["blue", "red", "red"],
+    "stats": [],
+    "obtainedFrom": "Runic Mimic",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30953,
+    "name": "Light Strength I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 7859,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 2, 1],
+    "slotColors": ["green", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Bearkneck - Plantiguard Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30954,
+    "name": "Light Strength II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7859,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 2, 1],
+    "slotColors": ["green", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Bearkneck - Plantiguard Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30955,
+    "name": "Light Strength III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 7859,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 2, 1],
+    "slotColors": ["green", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Bearkneck - Plantiguard Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28908,
+    "name": "Light Weapons Expert I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6821,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 3, 1],
+    "slotColors": ["red", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Frigost Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28807,
+    "name": "Light Weapons Expert II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6821,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 3, 1],
+    "slotColors": ["red", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Frigost Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28909,
+    "name": "Light Weapons Expert III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6821,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 3, 1],
+    "slotColors": ["red", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Frigost Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28838,
+    "name": "Lightness I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 5991,
+      "level": 1,
+      "maxLevel": 3
+    },
+    "slotColorPattern": [3, 1, 3],
+    "slotColors": ["blue", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Ancient Egg - Dreggons' Sanctuary Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27122,
+    "name": "Lightness II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5991,
+      "level": 2,
+      "maxLevel": 3
+    },
+    "slotColorPattern": [3, 1, 3],
+    "slotColors": ["blue", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Ancient Egg - Dreggons' Sanctuary Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28839,
+    "name": "Lightness III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 5991,
+      "level": 3,
+      "maxLevel": 3
+    },
+    "slotColorPattern": [3, 1, 3],
+    "slotColors": ["blue", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Ancient Egg - Dreggons' Sanctuary Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28902,
+    "name": "Lock Steal I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6817,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 1],
+    "slotColors": ["green", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Tainela Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28804,
+    "name": "Lock Steal II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6817,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 1],
+    "slotColors": ["green", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Tainela Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28903,
+    "name": "Lock Steal III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6817,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 1],
+    "slotColors": ["green", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Tainela Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 29510,
+    "name": "Locking I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 7081,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 1, 2],
+    "slotColors": ["green", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Shustuft Crust Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 29511,
+    "name": "Locking II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7081,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 1, 2],
+    "slotColors": ["green", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Shustuft Crust Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 29512,
+    "name": "Locking III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 7081,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 1, 2],
+    "slotColors": ["green", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Shustuft Crust Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28889,
+    "name": "Lone Wolf I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6329,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 3, 2],
+    "slotColors": ["red", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "2 Steles Aguabrial - Sor'Hon, Lord of the Flame - Or'Hodruin  Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27958,
+    "name": "Lone Wolf II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6329,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 3, 2],
+    "slotColors": ["red", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "2 Steles Aguabrial - Sor'Hon, Lord of the Flame - Or'Hodruin  Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28890,
+    "name": "Lone Wolf III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6329,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 3, 2],
+    "slotColors": ["red", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "2 Steles Aguabrial - Sor'Hon, Lord of the Flame - Or'Hodruin  Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30740,
+    "name": "Madness I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 7712,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 1],
+    "slotColors": ["red", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Gwand Wabbit GM - Womewo's Labowatowy Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30741,
+    "name": "Madness II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7712,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 1],
+    "slotColors": ["red", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Gwand Wabbit GM - Womewo's Labowatowy Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30742,
+    "name": "Madness III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 7712,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 1],
+    "slotColors": ["red", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Gwand Wabbit GM - Womewo's Labowatowy Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28923,
+    "name": "Mania I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6829,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 1, 2],
+    "slotColors": ["blue", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Moon Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28815,
+    "name": "Mania II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6829,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 1, 2],
+    "slotColors": ["blue", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Moon Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28924,
+    "name": "Mania III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6829,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 1, 2],
+    "slotColors": ["blue", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Moon Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28862,
+    "name": "Melee Barrier I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6020,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 3],
+    "slotColors": ["green", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Koko the Nutt - Tropickle Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27146,
+    "name": "Melee Barrier II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6020,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 3],
+    "slotColors": ["green", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Koko the Nutt - Tropickle Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28863,
+    "name": "Melee Barrier III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6020,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 3],
+    "slotColors": ["green", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Koko the Nutt - Tropickle Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28845,
+    "name": "Moon Scales I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6004,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 3, 1],
+    "slotColors": ["green", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Ancient Egg - Dreggons' Sanctuary Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27131,
+    "name": "Moon Scales II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6004,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 3, 1],
+    "slotColors": ["green", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Ancient Egg - Dreggons' Sanctuary Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28846,
+    "name": "Moon Scales III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6004,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 3, 1],
+    "slotColors": ["green", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Ancient Egg - Dreggons' Sanctuary Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27156,
+    "name": "MP Return II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6031,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 1, 2],
+    "slotColors": ["blue", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Bulbrute - Wellspring of Evil Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28925,
+    "name": "Nature I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6830,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 1, 3],
+    "slotColors": ["green", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Sufokia Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28816,
+    "name": "Nature II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6830,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 1, 3],
+    "slotColors": ["green", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Sufokia Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28926,
+    "name": "Nature III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6830,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 1, 3],
+    "slotColors": ["green", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Sufokia Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 29001,
+    "name": "Neutrality I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6931,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 2, 1],
+    "slotColors": ["blue", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Osamosa Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 29002,
+    "name": "Neutrality II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6931,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 2, 1],
+    "slotColors": ["blue", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Osamosa Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 29003,
+    "name": "Neutrality III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6931,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 2, 1],
+    "slotColors": ["blue", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Osamosa Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28864,
+    "name": "Obstinacy I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6022,
+      "level": 1,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 3, 1],
+    "slotColors": ["red", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Blightogre - Blightopard Canyon Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27148,
+    "name": "Obstinacy II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6022,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 3, 1],
+    "slotColors": ["red", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Blightogre - Blightopard Canyon Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28996,
+    "name": "Offensive Block I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6929,
+      "level": 1,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 1, 2],
+    "slotColors": ["red", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Osamosa Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28997,
+    "name": "Offensive Block II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6929,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 1, 2],
+    "slotColors": ["red", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Osamosa Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30973,
+    "name": "Paradoxical Influence I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 7863,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 1, 3],
+    "slotColors": ["green", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Hogincubus - Vandalophrenic Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30974,
+    "name": "Paradoxical Influence II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7863,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 1, 3],
+    "slotColors": ["green", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Hogincubus - Vandalophrenic Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30975,
+    "name": "Paradoxical Influence III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 7863,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 1, 3],
+    "slotColors": ["green", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Hogincubus - Vandalophrenic Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27147,
+    "name": "Persistence II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6021,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 2, 1],
+    "slotColors": ["red", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Blightogre - Blightopard Canyon Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28866,
+    "name": "Poise I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6023,
+      "level": 1,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [3, 1, 3],
+    "slotColors": ["blue", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Bulbrute - Wellspring of Evil Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27149,
+    "name": "Poise II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6023,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [3, 1, 3],
+    "slotColors": ["blue", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Bulbrute - Wellspring of Evil Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28900,
+    "name": "Poisoned Weapon I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6816,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 3, 2],
+    "slotColors": ["blue", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Moon Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28803,
+    "name": "Poisoned Weapon II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6816,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 3, 2],
+    "slotColors": ["blue", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Moon Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28901,
+    "name": "Poisoned Weapon III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6816,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 3, 2],
+    "slotColors": ["blue", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Moon Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28991,
+    "name": "Precaution I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6927,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 1],
+    "slotColors": ["red", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Amakna Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28992,
+    "name": "Precaution II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6927,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 1],
+    "slotColors": ["red", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Amakna Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28993,
+    "name": "Precaution III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6927,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 1],
+    "slotColors": ["red", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Amakna Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 29007,
+    "name": "Pretension I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6933,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 3, 2],
+    "slotColors": ["green", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Osamosa Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 29008,
+    "name": "Pretension II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6933,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 3, 2],
+    "slotColors": ["green", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Osamosa Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 29009,
+    "name": "Pretension III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6933,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 3, 2],
+    "slotColors": ["green", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Osamosa Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30949,
+    "name": "Profit I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 7856,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 3, 2],
+    "slotColors": ["blue", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Stompion - Sunsloth Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30950,
+    "name": "Profit II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7856,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 3, 2],
+    "slotColors": ["blue", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Stompion - Sunsloth Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30951,
+    "name": "Profit III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 7856,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 3, 2],
+    "slotColors": ["blue", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Stompion - Sunsloth Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31637,
+    "name": "Propagation I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8394,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 2],
+    "slotColors": ["red", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Gwand Viziew Wabbit - Kween's Gawden Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31638,
+    "name": "Propagation II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8394,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 2],
+    "slotColors": ["red", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Gwand Viziew Wabbit - Kween's Gawden Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31709,
+    "name": "Propagation III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8394,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 2],
+    "slotColors": ["red", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Gwand Viziew Wabbit - Kween's Gawden Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28876,
+    "name": "Prosperity I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6032,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 1, 3],
+    "slotColors": ["green", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Bulbrute - Wellspring of Evil Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27157,
+    "name": "Prosperity II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6032,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 1, 3],
+    "slotColors": ["green", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Bulbrute - Wellspring of Evil Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28877,
+    "name": "Prosperity III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6032,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 1, 3],
+    "slotColors": ["green", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Bulbrute - Wellspring of Evil Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28894,
+    "name": "Raw Power I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6812,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 2],
+    "slotColors": ["green", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Mount Zinit Dimensional Rift (Ultimate)",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28799,
+    "name": "Raw Power II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6812,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 2],
+    "slotColors": ["green", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Mount Zinit Dimensional Rift (Ultimate)",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28895,
+    "name": "Raw Power III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6812,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 2],
+    "slotColors": ["green", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Mount Zinit Dimensional Rift (Ultimate)",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31633,
+    "name": "Rear Shield I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8393,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 2, 2],
+    "slotColors": ["red", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Tortumult - Scramshell Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31634,
+    "name": "Rear Shield II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8393,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 2, 2],
+    "slotColors": ["red", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Tortumult - Scramshell Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31635,
+    "name": "Rear Shield III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8393,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 2, 2],
+    "slotColors": ["red", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Tortumult - Scramshell Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30746,
+    "name": "Recklessness I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 7714,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 3, 2],
+    "slotColors": ["blue", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Soft Oak - Treechnid Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30747,
+    "name": "Recklessness II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7714,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 3, 2],
+    "slotColors": ["blue", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Soft Oak - Treechnid Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30748,
+    "name": "Recklessness III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 7714,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 3, 2],
+    "slotColors": ["blue", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Soft Oak - Treechnid Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28988,
+    "name": "Reinvigoration I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6926,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 3, 1],
+    "slotColors": ["green", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Amakna Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28989,
+    "name": "Reinvigoration II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6926,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 3, 1],
+    "slotColors": ["green", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Amakna Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28990,
+    "name": "Reinvigoration III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6926,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 3, 1],
+    "slotColors": ["green", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Amakna Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31657,
+    "name": "Reprisal I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8399,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 1, 2],
+    "slotColors": ["red", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Sumorse - Pingwin Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31658,
+    "name": "Reprisal II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8399,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 1, 2],
+    "slotColors": ["red", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Sumorse - Pingwin Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31659,
+    "name": "Reprisal III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8399,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 1, 2],
+    "slotColors": ["red", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Sumorse - Pingwin Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28836,
+    "name": "Resolute I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 5990,
+      "level": 1,
+      "maxLevel": 3
+    },
+    "slotColorPattern": [1, 3, 1],
+    "slotColors": ["red", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Sor'Hon, Lord of the Flame - Or'Hodruin  Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27121,
+    "name": "Resolute II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5990,
+      "level": 2,
+      "maxLevel": 3
+    },
+    "slotColorPattern": [1, 3, 1],
+    "slotColors": ["red", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Sor'Hon, Lord of the Flame - Or'Hodruin  Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28865,
+    "name": "Resolute II",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6022,
+      "level": 3,
+      "maxLevel": 3
+    },
+    "slotColorPattern": [1, 3, 1],
+    "slotColors": ["red", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Sor'Hon, Lord of the Flame - Or'Hodruin  Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28837,
+    "name": "Resolute III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 5990,
+      "level": 3,
+      "maxLevel": 3
+    },
+    "slotColorPattern": [1, 3, 1],
+    "slotColors": ["red", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Sor'Hon, Lord of the Flame - Or'Hodruin  Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28880,
+    "name": "Rocky Envelope I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6038,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 3, 3],
+    "slotColors": ["red", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": "Soft Oak - Treechnid Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27162,
+    "name": "Rocky Envelope II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6038,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 3, 3],
+    "slotColors": ["red", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": "Soft Oak - Treechnid Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28881,
+    "name": "Rocky Envelope III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6038,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 3, 3],
+    "slotColors": ["red", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": "Soft Oak - Treechnid Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28822,
+    "name": "Ruin I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 5980,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 1, 1],
+    "slotColors": ["red", "red", "red"],
+    "stats": [],
+    "obtainedFrom": "Endopterygotic Bombyxolite - Sandyoptera Mother-Hive Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27111,
+    "name": "Ruin II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5980,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 1, 1],
+    "slotColors": ["red", "red", "red"],
+    "stats": [],
+    "obtainedFrom": "Endopterygotic Bombyxolite - Sandyoptera Mother-Hive Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28823,
+    "name": "Ruin III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 5980,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 1, 1],
+    "slotColors": ["red", "red", "red"],
+    "stats": [],
+    "obtainedFrom": "Endopterygotic Bombyxolite - Sandyoptera Mother-Hive Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27133,
+    "name": "Save II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6006,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 1, 1],
+    "slotColors": ["blue", "red", "red"],
+    "stats": [],
+    "obtainedFrom": "Sor'Hon, Lord of the Flame - Or'Hodruin  Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31621,
+    "name": "Scrupulosity I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8388,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 2, 1],
+    "slotColors": ["red", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Cerebratacean - Crabstacean Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31622,
+    "name": "Scrupulosity II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8388,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 2, 1],
+    "slotColors": ["red", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Cerebratacean - Crabstacean Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31623,
+    "name": "Scrupulosity III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8388,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 2, 1],
+    "slotColors": ["red", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Cerebratacean - Crabstacean Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31725,
+    "name": "Secondary Burn I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8499,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 1, 2],
+    "slotColors": ["red", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Cledus 'Onist the Key-Keeper - Enurado Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31726,
+    "name": "Secondary Burn II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8499,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 1, 2],
+    "slotColors": ["red", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Cledus 'Onist the Key-Keeper - Enurado Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31727,
+    "name": "Secondary Burn III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8499,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 1, 2],
+    "slotColors": ["red", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Cledus 'Onist the Key-Keeper - Enurado Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27140,
+    "name": "Secondary Devastation II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6013,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 2, 2],
+    "slotColors": ["green", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Blightogre - Blightopard Canyon Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31731,
+    "name": "Secondary Earthbound I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8505,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 3, 1],
+    "slotColors": ["blue", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Blopgang Amadeus Blopzart - Blopera Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31732,
+    "name": "Secondary Earthbound II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8505,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 3, 1],
+    "slotColors": ["blue", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Blopgang Amadeus Blopzart - Blopera Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31733,
+    "name": "Secondary Earthbound III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8505,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [3, 3, 1],
+    "slotColors": ["blue", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Blopgang Amadeus Blopzart - Blopera Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 32627,
+    "name": "Secondary Embellishment I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 9060,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [3, 1, 3],
+    "slotColors": ["blue", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 32628,
+    "name": "Secondary Embellishment II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 9060,
+      "level": 2,
+      "maxLevel": null
+    },
+    "slotColorPattern": [3, 1, 3],
+    "slotColors": ["blue", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 32629,
+    "name": "Secondary Embellishment III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 9060,
+      "level": 3,
+      "maxLevel": null
+    },
+    "slotColorPattern": [3, 1, 3],
+    "slotColors": ["blue", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 31728,
+    "name": "Secondary Freezing I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8502,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 3],
+    "slotColors": ["green", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Cledus 'Onist the Key-Keeper - Enurado Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31729,
+    "name": "Secondary Freezing II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8502,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 3],
+    "slotColors": ["green", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Cledus 'Onist the Key-Keeper - Enurado Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31730,
+    "name": "Secondary Freezing III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8502,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 3],
+    "slotColors": ["green", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Cledus 'Onist the Key-Keeper - Enurado Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31734,
+    "name": "Secondary Ventilation I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8508,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 2],
+    "slotColors": ["red", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Blopgang Amadeus Blopzart - Blopera Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31735,
+    "name": "Secondary Ventilation II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8508,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 2],
+    "slotColors": ["red", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Blopgang Amadeus Blopzart - Blopera Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31736,
+    "name": "Secondary Ventilation III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8508,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 2],
+    "slotColors": ["red", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Blopgang Amadeus Blopzart - Blopera Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27959,
+    "name": "Secret of Life II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6330,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [2, 3, 3],
+    "slotColors": ["green", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": "2 Steles Aguabrial - Ancient Egg - Dreggons' Sanctuary Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28917,
+    "name": "Sensitivity I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6826,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 3],
+    "slotColors": ["red", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Mount Zinit Dimensional Rift (Ultimate)",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28812,
+    "name": "Sensitivity II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6826,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 3],
+    "slotColors": ["red", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Mount Zinit Dimensional Rift (Ultimate)",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28918,
+    "name": "Sensitivity III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6826,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 3],
+    "slotColors": ["red", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Mount Zinit Dimensional Rift (Ultimate)",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31660,
+    "name": "Shell I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8400,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [2, 2, 2],
+    "slotColors": ["green", "green", "green"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 31661,
+    "name": "Shell II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8400,
+      "level": 2,
+      "maxLevel": null
+    },
+    "slotColorPattern": [2, 2, 2],
+    "slotColors": ["green", "green", "green"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 31662,
+    "name": "Shell III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8400,
+      "level": 3,
+      "maxLevel": null
+    },
+    "slotColorPattern": [2, 2, 2],
+    "slotColors": ["green", "green", "green"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 27141,
+    "name": "Slow Escape II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6014,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 1, 2],
+    "slotColors": ["red", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "1 Steles - Pandora - Forbidden City Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28882,
+    "name": "Slow Influence I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6039,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 2],
+    "slotColors": ["red", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Robowl the Outcast - Ow El Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27163,
+    "name": "Slow Influence II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6039,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 2],
+    "slotColors": ["red", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Robowl the Outcast - Ow El Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28883,
+    "name": "Slow Influence III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6039,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 2],
+    "slotColors": ["red", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Robowl the Outcast - Ow El Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28912,
+    "name": "Social Relations I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6823,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 2, 3],
+    "slotColors": ["blue", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Moon Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28809,
+    "name": "Social Relations II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6823,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 2, 3],
+    "slotColors": ["blue", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Moon Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28913,
+    "name": "Social Relations III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6823,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 2, 3],
+    "slotColors": ["blue", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Moon Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28893,
+    "name": "Solid Weapon I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6811,
+      "level": 1,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [3, 3, 3],
+    "slotColors": ["blue", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": "Sufokia Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28798,
+    "name": "Solid Weapon II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6811,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [3, 3, 3],
+    "slotColors": ["blue", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": "Sufokia Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27120,
+    "name": "Solidity II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5989,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 2, 1],
+    "slotColors": ["red", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Lenald Empelol Lin Shi - Lenald Palace Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28856,
+    "name": "Spines I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6017,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 3, 1],
+    "slotColors": ["blue", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Ancient Egg - Dreggons' Sanctuary Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27143,
+    "name": "Spines II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6017,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 3, 1],
+    "slotColors": ["blue", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Ancient Egg - Dreggons' Sanctuary Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28857,
+    "name": "Spines III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6017,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [3, 3, 1],
+    "slotColors": ["blue", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Ancient Egg - Dreggons' Sanctuary Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28929,
+    "name": "Strong Hand I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6832,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 1, 1],
+    "slotColors": ["green", "red", "red"],
+    "stats": [],
+    "obtainedFrom": "Tainela Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28818,
+    "name": "Strong Hand II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6832,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 1, 1],
+    "slotColors": ["green", "red", "red"],
+    "stats": [],
+    "obtainedFrom": "Tainela Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28930,
+    "name": "Strong Hand III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6832,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 1, 1],
+    "slotColors": ["green", "red", "red"],
+    "stats": [],
+    "obtainedFrom": "Tainela Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28886,
+    "name": "Stupefaction I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6042,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 3, 2],
+    "slotColors": ["green", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Badgwitch the Furiox - Badgerox's Lair Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27125,
+    "name": "Stupefaction II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6042,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 3, 2],
+    "slotColors": ["green", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Badgwitch the Furiox - Badgerox's Lair Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28887,
+    "name": "Stupefaction III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6042,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 3, 2],
+    "slotColors": ["green", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Badgwitch the Furiox - Badgerox's Lair Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 32630,
+    "name": "Surge I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 9062,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [2, 1, 2],
+    "slotColors": ["green", "red", "green"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 32631,
+    "name": "Surge II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 9062,
+      "level": 2,
+      "maxLevel": null
+    },
+    "slotColorPattern": [2, 1, 2],
+    "slotColors": ["green", "red", "green"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 32632,
+    "name": "Surge III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 9062,
+      "level": 3,
+      "maxLevel": null
+    },
+    "slotColorPattern": [2, 1, 2],
+    "slotColors": ["green", "red", "green"],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 28847,
+    "name": "Swiftness I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6005,
+      "level": 1,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [2, 1, 1],
+    "slotColors": ["green", "red", "red"],
+    "stats": [],
+    "obtainedFrom": "Koko the Nutt - Tropickle Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27132,
+    "name": "Swiftness II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6005,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [2, 1, 1],
+    "slotColors": ["green", "red", "red"],
+    "stats": [],
+    "obtainedFrom": "Koko the Nutt - Tropickle Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28998,
+    "name": "Tactical Critical I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6930,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 2],
+    "slotColors": ["red", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Osamosa Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28999,
+    "name": "Tactical Critical II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6930,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 2],
+    "slotColors": ["red", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Osamosa Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 29000,
+    "name": "Tactical Critical III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6930,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 2],
+    "slotColors": ["red", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Osamosa Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28994,
+    "name": "Technical Critical I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6928,
+      "level": 1,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 2, 3],
+    "slotColors": ["red", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Amakna Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28995,
+    "name": "Technical Critical II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6928,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 2, 3],
+    "slotColors": ["red", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Amakna Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27119,
+    "name": "Tenacity II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5988,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 3],
+    "slotColors": ["green", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Lenald Empelol Lin Shi - Lenald Palace Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28842,
+    "name": "Theory of Matter I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6000,
+      "level": 1,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [3, 2, 1],
+    "slotColors": ["blue", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Vertox the Timeless - Mecha Factory Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27128,
+    "name": "Theory of Matter II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6000,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [3, 2, 1],
+    "slotColors": ["blue", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Vertox the Timeless - Mecha Factory Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28891,
+    "name": "Tolerance I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6331,
+      "level": 1,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 3, 3],
+    "slotColors": ["red", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": "2 Steles Aguabrial - Ashdragon - Iced-Over Crest Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27960,
+    "name": "Tolerance II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6331,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 3, 3],
+    "slotColors": ["red", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": "2 Steles Aguabrial - Ashdragon - Iced-Over Crest Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28840,
+    "name": "Topology I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 5992,
+      "level": 1,
+      "maxLevel": 3
+    },
+    "slotColorPattern": [3, 2, 3],
+    "slotColors": ["blue", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "2 Steles - Pandora - Forbidden City Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27123,
+    "name": "Topology II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5992,
+      "level": 2,
+      "maxLevel": 3
+    },
+    "slotColorPattern": [3, 2, 3],
+    "slotColors": ["blue", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "2 Steles - Pandora - Forbidden City Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28841,
+    "name": "Topology III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 5992,
+      "level": 3,
+      "maxLevel": 3
+    },
+    "slotColorPattern": [3, 2, 3],
+    "slotColors": ["blue", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "2 Steles - Pandora - Forbidden City Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30749,
+    "name": "Vampiric Madness I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 7717,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 1],
+    "slotColors": ["red", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Rascal - Dirty Trouffe Estate Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30750,
+    "name": "Vampiric Madness II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7717,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 1],
+    "slotColors": ["red", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Rascal - Dirty Trouffe Estate Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30751,
+    "name": "Vampiric Madness III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 7717,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 2, 1],
+    "slotColors": ["red", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Rascal - Dirty Trouffe Estate Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31654,
+    "name": "Ventilation I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8521,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 3, 2],
+    "slotColors": ["red", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Cledus 'Onist the Key-Keeper - Enurado Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31655,
+    "name": "Ventilation II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8521,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 3, 2],
+    "slotColors": ["red", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Cledus 'Onist the Key-Keeper - Enurado Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31656,
+    "name": "Ventilation III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 8521,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 3, 2],
+    "slotColors": ["red", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Cledus 'Onist the Key-Keeper - Enurado Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31663,
+    "name": "Violent Rupture I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 8402,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 1],
+    "slotColors": ["green", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Solkrupt the Shadow-Eater - Srambad Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31664,
+    "name": "Violent Rupture II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8402,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [2, 2, 1],
+    "slotColors": ["green", "green", "red"],
+    "stats": [],
+    "obtainedFrom": "Solkrupt the Shadow-Eater - Srambad Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28851,
+    "name": "Visibility I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6010,
+      "level": 1,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [3, 2, 2],
+    "slotColors": ["blue", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Kannilooni - Kanniball Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27137,
+    "name": "Visibility II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6010,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [3, 2, 2],
+    "slotColors": ["blue", "green", "green"],
+    "stats": [],
+    "obtainedFrom": "Kannilooni - Kanniball Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30956,
+    "name": "Vital Agility II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7860,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [2, 3, 1],
+    "slotColors": ["green", "blue", "red"],
+    "stats": [],
+    "obtainedFrom": "Sumorse - Pingwin Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30957,
+    "name": "Vital Influence I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 7862,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 1, 2],
+    "slotColors": ["green", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Cerebratacean - Crabstacean Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30958,
+    "name": "Vital Influence II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7862,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 1, 2],
+    "slotColors": ["green", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Cerebratacean - Crabstacean Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30959,
+    "name": "Vital Influence III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 7862,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 1, 2],
+    "slotColors": ["green", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Cerebratacean - Crabstacean Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28914,
+    "name": "Vital Return I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6824,
+      "level": 1,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [2, 1, 2],
+    "slotColors": ["green", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Tainela Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28810,
+    "name": "Vital Return II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6824,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [2, 1, 2],
+    "slotColors": ["green", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Tainela Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 30960,
+    "name": "Vital Strength II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7861,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 2, 3],
+    "slotColors": ["red", "green", "blue"],
+    "stats": [],
+    "obtainedFrom": "Tortumult - Scramshell Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28869,
+    "name": "Vitality Well I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6025,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 1, 2],
+    "slotColors": ["green", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Endopterygotic Bombyxolite - Sandyoptera Mother-Hive Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27151,
+    "name": "Vitality Well II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6025,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 1, 2],
+    "slotColors": ["green", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Endopterygotic Bombyxolite - Sandyoptera Mother-Hive Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28870,
+    "name": "Vitality Well III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6025,
+      "level": 3,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [2, 1, 2],
+    "slotColors": ["green", "red", "green"],
+    "stats": [],
+    "obtainedFrom": "Endopterygotic Bombyxolite - Sandyoptera Mother-Hive Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28848,
+    "name": "Vivacity I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6008,
+      "level": 1,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 3, 3],
+    "slotColors": ["red", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": "Nyl King - Crocodyl Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27135,
+    "name": "Vivacity II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6008,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 3, 3],
+    "slotColors": ["red", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": "Nyl King - Crocodyl Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 31636,
+    "name": "Wakfu Conservation II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8392,
+      "level": 2,
+      "maxLevel": 2
+    },
+    "slotColorPattern": [1, 3, 3],
+    "slotColors": ["red", "blue", "blue"],
+    "stats": [],
+    "obtainedFrom": "Gwand Wabbit GM - Womewo's Labowatowy Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28897,
+    "name": "Wakfu Influence I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6814,
+      "level": 1,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 1, 3],
+    "slotColors": ["red", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Sufokia Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28801,
+    "name": "Wakfu Influence II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6814,
+      "level": 2,
+      "maxLevel": 6
+    },
+    "slotColorPattern": [1, 1, 3],
+    "slotColors": ["red", "red", "blue"],
+    "stats": [],
+    "obtainedFrom": "Sufokia Dimensional Rift",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28873,
+    "name": "Wall I",
+    "type": "normal",
+    "rarity": "RARE",
+    "state": {
+      "id": 6029,
+      "level": 1,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 3, 2],
+    "slotColors": ["red", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Koko the Nutt - Tropickle Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 27154,
+    "name": "Wall II",
+    "type": "normal",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6029,
+      "level": 2,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 3, 2],
+    "slotColors": ["red", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Koko the Nutt - Tropickle Dungeon",
+    "effectSource": "sheet-1.88"
+  },
+  {
+    "id": 28874,
+    "name": "Wall III",
+    "type": "normal",
+    "rarity": "LEGENDARY",
+    "state": {
+      "id": 6029,
+      "level": 3,
+      "maxLevel": 4
+    },
+    "slotColorPattern": [1, 3, 2],
+    "slotColors": ["red", "blue", "green"],
+    "stats": [],
+    "obtainedFrom": "Koko the Nutt - Tropickle Dungeon",
+    "effectSource": "sheet-1.88"
+  }
+]

@@ -1,0 +1,315 @@
+{
+  "class": "Sacrier",
+  "wiki": "https://wakfu.wiki.gg/wiki/Sacrier",
+  "pageLastEdited": "3 October 2026",
+  "latestVersionOnPage": "Hotfix 1.91.2",
+  "source": "wakfu.wiki.gg, read 29 Nov 2026. Damage values are min-max (level 1 - max spell level). Not checked in game.",
+  "checkedInGame": false,
+  "spells": [
+    {
+      "name": "Blood Rush",
+      "element": "fire",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Damage: 3-113. Flame Return (+5 Lvl) on the caster"
+    },
+    {
+      "name": "Attraction",
+      "element": "fire",
+      "level": null,
+      "cost": "1 AP, 1 WP (+1 WP if Berserk)",
+      "effect": "Attracts 6 cells. Caster Armor 6-26. Berserk: Damage 3-83"
+    },
+    {
+      "name": "Burning Blood",
+      "element": "fire",
+      "level": 9,
+      "cost": "4 AP",
+      "effect": "Flame Return 10% max HP. Damage: 4-151 around (size 1)"
+    },
+    {
+      "name": "Cage of Blood",
+      "element": "fire",
+      "level": 15,
+      "cost": "4 AP, -3 MP",
+      "effect": "Damage: 4-121, -15% damage inflicted (1 turn). Ally: Armor 8-34, Barrier once"
+    },
+    {
+      "name": "Punition",
+      "element": "fire",
+      "level": 21,
+      "cost": "3 AP",
+      "effect": "Without 100 Fury: HP set to 20%. Damage: 6-197. Max Berserk"
+    },
+    {
+      "name": "Sacrier's Fist",
+      "element": "earth",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Moves 3 closer. Damage: 2-75. Flame Return 5% max HP"
+    },
+    {
+      "name": "Rocky Foot",
+      "element": "earth",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "No Armor: Damage 3-91, Armor 6-28. With Armor: 4-121 for 5% max HP Armor"
+    },
+    {
+      "name": "Insanity",
+      "element": "earth",
+      "level": 11,
+      "cost": "2 AP, 1 WP",
+      "effect": "Attracts around the cell. Damage: 3-83 (size 3). Caster Lock 0-122 (1 turn)"
+    },
+    {
+      "name": "Colonnades",
+      "element": "earth",
+      "level": 17,
+      "cost": "4 AP",
+      "effect": "Teleport. Square: enemies 4-131, allies Armor; caster Armor 1-20 per hit"
+    },
+    {
+      "name": "Smashes",
+      "element": "earth",
+      "level": 23,
+      "cost": "5 AP",
+      "effect": "Damage: 5-176, Incurable (Lvl 5). With 25%+ max HP Armor: 8-264 consuming it; otherwise Armor 10-52"
+    },
+    {
+      "name": "Aversion",
+      "element": "air",
+      "level": null,
+      "cost": "4 AP",
+      "effect": "Damage: 3-98; 4-131 if the target has higher %HP"
+    },
+    {
+      "name": "Motion Sickness",
+      "element": "air",
+      "level": 7,
+      "cost": "2 AP (+1 if Berserk)",
+      "effect": "Motion Sickness (Lvl 1-25): indirect damage and push 1 when moved by the Sacrier. Berserk: 2-60"
+    },
+    {
+      "name": "Assault",
+      "element": "air",
+      "level": 13,
+      "cost": "1 AP (+1 WP if Berserk)",
+      "effect": "Switch places. Armor 4-18. Target faces the Sacrier. Berserk: Damage 2-60"
+    },
+    {
+      "name": "Spiritual Tempest",
+      "element": "air",
+      "level": 20,
+      "cost": "4 AP (-1 per movement spell this turn)",
+      "effect": "Damage: 4-131, area. Flame Return 10% max HP. Pushes around"
+    },
+    {
+      "name": "Light Speed",
+      "element": "air",
+      "level": 25,
+      "cost": "2 AP (+1 WP if Berserk)",
+      "effect": "Teleport. Armor 6-28. Berserk: Damage 3-91 around the start cell"
+    },
+    {
+      "name": "Blood Bath",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "End of turn (1 turn): -150 Elemental Resistance; takes 30% more damage from the Sacrier"
+    },
+    {
+      "name": "Hot-Blooded Heart",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 AP, 1 WP",
+      "effect": "Regenerates HP lost via Flame Return; 0.25% max HP Armor per Fury; consumes all Fury"
+    },
+    {
+      "name": "Coagulation",
+      "element": "neutral",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "2 turns: doubles the Armor cap; end of turn 0.5 Armor per Armor point to self and nearby allies"
+    },
+    {
+      "name": "Vital Punishment",
+      "element": "neutral",
+      "level": null,
+      "cost": null,
+      "effect": "Switch places. Light Damage 2-60, 100% health steal. Consumes 1 Punishment"
+    },
+    {
+      "name": "Burning Armor",
+      "element": "neutral",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "1 turn: 100 Elemental Resistance; Flame Returns become Armor"
+    },
+    {
+      "name": "Final Punishment",
+      "element": "neutral",
+      "level": null,
+      "cost": null,
+      "effect": "Light Damage 2-60 (size 3), 20% Armor steal. Consumes 1 Punishment"
+    },
+    {
+      "name": "Lethal Punishment",
+      "element": "neutral",
+      "level": null,
+      "cost": null,
+      "effect": "Flame Return 20% max HP. Light Damage 3-91. Consumes 1 Punishment"
+    },
+    {
+      "name": "Transposition",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 AP, 1 WP",
+      "effect": "Switch places. Heals 10% of caster's lost HP"
+    },
+    {
+      "name": "Sanguine Armor",
+      "element": "neutral",
+      "level": 15,
+      "cost": "2 AP",
+      "effect": "Armor 20% of the target's max HP; Lock 2; Stabilized (1 turn)"
+    },
+    {
+      "name": "Sacrifice",
+      "element": "neutral",
+      "level": 30,
+      "cost": "3 AP",
+      "effect": "Sacrifice (2 turns): the Sacrier takes the ally's direct damage, +100 Elemental Resistance. Scar (5 turns)"
+    },
+    {
+      "name": "Gash",
+      "element": "neutral",
+      "level": 35,
+      "cost": "1 WP",
+      "effect": "Self: Flame Return 51% current HP, Multi-Arm (+20), 20% health steal (1 turn). Ally: damage bonus, switch places"
+    },
+    {
+      "name": "Martyr",
+      "element": "neutral",
+      "level": 50,
+      "cost": "3 AP",
+      "effect": "Armor becomes healing. Vital Armor (1 turn): 100 Elemental Resistance; Flame Returns become Armor 1:2"
+    },
+    {
+      "name": "Blood Transfer",
+      "element": "neutral",
+      "level": 90,
+      "cost": "2 WP",
+      "effect": "Vitality (2 turns, size 2): allies' max HP up; -15% Healing Resistance"
+    },
+    {
+      "name": "Revenge",
+      "element": "neutral",
+      "level": 100,
+      "cost": "2 AP, 1 WP",
+      "effect": "Consumes all Fury; replaces spells with the three Punishments. Punishment (Lvl 3)"
+    }
+  ],
+  "passives": [
+    {
+      "name": "Tattooed Blood",
+      "level": 10,
+      "effect": "HP bonus 800% of level; Hot-Blooded Heart 2-turn cooldown"
+    },
+    {
+      "name": "Mobility",
+      "level": 10,
+      "effect": "Per movement spell (max 3): +1 max MP and 100% of level Dodge (1 turn). Lock 0 at start"
+    },
+    {
+      "name": "Wakfu Veins",
+      "level": 15,
+      "effect": "Moving self with a spell: Flame Return 5% current HP"
+    },
+    {
+      "name": "Placidity",
+      "level": 20,
+      "effect": "Moving targets without having used MP heals missing HP. -2 max WP"
+    },
+    {
+      "name": "Blood Pact",
+      "level": 25,
+      "effect": "Below 20% / above 40% max HP: 15% max HP Armor (once each per turn). -30% max HP"
+    },
+    {
+      "name": "Libation",
+      "level": 30,
+      "effect": "Every 4 Flame Returns: 2 WP; no natural WP from Fury"
+    },
+    {
+      "name": "Transcendence",
+      "level": 35,
+      "effect": "Berserk: Melee Mastery added to Dodge, otherwise to Lock. -1 Range"
+    },
+    {
+      "name": "Blood Trail",
+      "level": 40,
+      "effect": "Self Flame Return: 100% of level Lock and Dodge (1 turn, stackable). Flame Returns +20%"
+    },
+    {
+      "name": "Smasher",
+      "level": 45,
+      "effect": "Higher-%HP target: 25% steal as Armor. Otherwise takes 15% of damage dealt"
+    },
+    {
+      "name": "Clinging to Life",
+      "level": 50,
+      "effect": "Below 20% max HP: 20% max HP Armor. Can't exceed 20% for a full turn"
+    },
+    {
+      "name": "Blood Flow",
+      "level": 55,
+      "effect": "Healing Resistance on self-heals halved. -50% Armor received"
+    },
+    {
+      "name": "Dangerous Game",
+      "level": 60,
+      "effect": "Below 35% HP: +100% heals received; at 35%+: -75 heals received"
+    },
+    {
+      "name": "Vision",
+      "level": 65,
+      "effect": "No adjacent fighters: no Armor gains. +2 Range. -10% ranged damage received"
+    },
+    {
+      "name": "Burning Armor",
+      "level": 70,
+      "effect": "Replaces Martyr with Burning Armor"
+    },
+    {
+      "name": "Wakfu Pact",
+      "level": 75,
+      "effect": "HP bonus 400% of level. Flame Return 5% current HP per WP spent"
+    },
+    {
+      "name": "Executor",
+      "level": 80,
+      "effect": "Adjacent fighter: healing -100%. +2 Range. -10% melee damage received"
+    },
+    {
+      "name": "Motion Sick",
+      "level": 85,
+      "effect": "Fighters moved by the Sacrier: -2 MP (1 turn)"
+    },
+    {
+      "name": "Pillar",
+      "level": 90,
+      "effect": "End of turn per adjacent enemy: heal 10% lost HP, +30 Elemental Resistance, -1 max MP (1 turn)"
+    },
+    {
+      "name": "Burning",
+      "level": 95,
+      "effect": "End of turn next to an enemy: 100% of level Flaming. No adjacent enemy at turn start: Flame Return 30% max HP"
+    },
+    {
+      "name": "Sacrier's Heart",
+      "level": 100,
+      "effect": "Berserk: Melee and Distance Mastery swap and add together. -2 Range"
+    }
+  ]
+}

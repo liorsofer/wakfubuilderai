@@ -1,0 +1,137 @@
+{
+  "about": "Wakfu equipment rules the builder must never break. One place for all of them: the solver reads its limits from here, and app/rules.py checks every build against this list before it is shown.",
+  "howTo": [
+    "To add a rule: add an entry below with a new id, the text in en/fr/es, and status 'planned'.",
+    "Then ask for it to be coded in app/rules.py (check_build) and, if the solver can break it, in app/solver.py. Switch status to 'enforced' once done.",
+    "status: 'enforced' = solver obeys it and every build is checked; 'planned' = known rule, not coded yet (the UI lists it as not checked yet).",
+    "params: numbers the code reads, so a game patch that changes a limit only needs an edit here."
+  ],
+  "rules": [
+    {
+      "id": "item-level",
+      "status": "enforced",
+      "params": {},
+      "text": {
+        "en": "Items can't be above the character's level.",
+        "fr": "Les objets ne peuvent pas dépasser le niveau du personnage.",
+        "es": "Los objetos no pueden superar el nivel del personaje."
+      }
+    },
+    {
+      "id": "one-item-per-slot",
+      "status": "enforced",
+      "params": {},
+      "text": {
+        "en": "One item per slot (two ring slots).",
+        "fr": "Un objet par emplacement (deux emplacements d'anneau).",
+        "es": "Un objeto por ranura (dos ranuras de anillo)."
+      }
+    },
+    {
+      "id": "rings-different",
+      "status": "enforced",
+      "params": {},
+      "text": {
+        "en": "The two rings must be different items.",
+        "fr": "Les deux anneaux doivent être différents.",
+        "es": "Los dos anillos deben ser distintos."
+      }
+    },
+    {
+      "id": "two-handed",
+      "status": "enforced",
+      "params": {},
+      "text": {
+        "en": "A two-handed weapon leaves no room for an off-hand item.",
+        "fr": "Une arme à deux mains empêche d'équiper une seconde main.",
+        "es": "Un arma a dos manos impide equipar la segunda mano."
+      }
+    },
+    {
+      "id": "max-epic-items",
+      "status": "enforced",
+      "params": {
+        "max": 1
+      },
+      "text": {
+        "en": "At most one epic item.",
+        "fr": "Un seul objet épique au maximum.",
+        "es": "Como máximo un objeto épico."
+      }
+    },
+    {
+      "id": "max-relic-items",
+      "status": "enforced",
+      "params": {
+        "max": 1
+      },
+      "text": {
+        "en": "At most one relic item.",
+        "fr": "Un seul objet relique au maximum.",
+        "es": "Como máximo un objeto reliquia."
+      }
+    },
+    {
+      "id": "epic-sublimation-on-epic-item",
+      "status": "enforced",
+      "params": {},
+      "text": {
+        "en": "An epic sublimation can only go on an epic item, so the build needs one.",
+        "fr": "Une sublimation épique ne se pose que sur un objet épique : le build doit en avoir un.",
+        "es": "Una sublimación épica solo va en un objeto épico: la build necesita uno."
+      }
+    },
+    {
+      "id": "relic-sublimation-on-relic-item",
+      "status": "enforced",
+      "params": {},
+      "text": {
+        "en": "A relic sublimation can only go on a relic item, so the build needs one.",
+        "fr": "Une sublimation relique ne se pose que sur un objet relique : le build doit en avoir un.",
+        "es": "Una sublimación reliquia solo va en un objeto reliquia: la build necesita uno."
+      }
+    },
+    {
+      "id": "sublimation-kind",
+      "status": "enforced",
+      "params": {},
+      "text": {
+        "en": "The epic sublimation pick must be an epic sublimation, and the relic pick a relic one.",
+        "fr": "Le choix de sublimation épique doit être une sublimation épique, et celui de relique une relique.",
+        "es": "La sublimación épica elegida debe ser épica, y la de reliquia debe ser de reliquia."
+      }
+    },
+    {
+      "id": "item-conditions",
+      "status": "enforced",
+      "params": {},
+      "text": {
+        "en": "Items with their own equip condition (e.g. Bonta Sword needs the Bonta Ring, Mocking Cap needs at most 25% crit before the fight, negative-crit items need at least -9% crit). The list is in data/manual/item-conditions.json.",
+        "fr": "Objets avec leur propre condition d'équipement (ex. l'Epée de Bonta demande l'Anneau de Bonta, la Coiffe Goguenarde au plus 25 % de coup critique avant le combat, les objets à coup critique négatif au moins -9 %). Liste dans data/manual/item-conditions.json.",
+        "es": "Objetos con su propia condición para equiparse (p. ej. la Espada de Bonta necesita el Anillo de Bonta, el Sombrero burlón como máximo 25 % de golpe crítico antes del combate, los objetos con crítico negativo al menos -9 %). Lista en data/manual/item-conditions.json."
+      }
+    },
+    {
+      "id": "sublimation-max-level",
+      "status": "planned",
+      "params": {},
+      "text": {
+        "en": "Each sublimation stacks only up to its own max level (e.g. Abandon II up to 6). The cap is per sublimation, in data/game/sublimations/*.json (state.maxLevel).",
+        "fr": "Chaque sublimation ne se cumule que jusqu'à son niveau max (ex. Abandon II jusqu'à 6). Le plafond est propre à chaque sublimation.",
+        "es": "Cada sublimación solo se acumula hasta su nivel máximo (p. ej. Abandon II hasta 6). El tope es propio de cada sublimación."
+      },
+      "note": "Applies once normal sublimations are added to builds. Sublimations have no level requirement (confirmed in game)."
+    },
+    {
+      "id": "sublimation-socket-colors",
+      "status": "planned",
+      "params": {},
+      "text": {
+        "en": "A normal sublimation needs its socket color pattern (e.g. green-red-blue) in a row on the item's runes.",
+        "fr": "Une sublimation normale demande son motif de couleurs (ex. vert-rouge-bleu) d'affilée dans les châsses de l'objet.",
+        "es": "Una sublimación normal necesita su patrón de colores (p. ej. verde-rojo-azul) seguido en los engarces del objeto."
+      },
+      "note": "Applies once runes and normal sublimations are added to builds."
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "about": "Normal sublimations the builder can place on items, with their effects as numbers. Scroll ids, color patterns and max levels come from data/game/sublimations/normal.json (matched by family name). Effects come from the sublimation texts (data/text/en/sublimations/sublimations.json).",
+  "howItWorks": [
+    "Levels of the same family add up across items (e.g. Influence II + Influence III = level 5), up to the family's max level.",
+    "stats: stat -> [base, perLevel]: value at total level L = base + perLevel x (L - 1). 'pctLevel' values are a percentage of the character level.",
+    "condition: when the effect counts. hp_above_90 and full_wp count only when the player's toggles say so (on by default); hp_below_50 only counts when berserk is a counted mastery; no_secondary forces every secondary mastery to 0 or below; light_weapons forces no off-hand and no two-handed weapon.",
+    "di: damage inflicted change; families with a negative di are only used when the player doesn't care about damage inflicted.",
+    "One normal sublimation per item; it needs its 3 colors among the item's 4 runes (the builder orders them).",
+    "Sublimations are optional: each scroll has a small cost, so it is only placed when it helps a goal or mastery.",
+    "onRequest: the family is only used when the player asks for it, and then always at its max level (Blood Carapace for berserk builds).",
+    "scrollMinWorth: a scroll is only placed when it adds at least this much damage mastery (or is needed for a goal). Otherwise the spot stays empty for a damage-inflicted sublimation the player adds by hand."
+  ],
+  "stats": "crit, block, ap, mp, wp, range, lock, dodge, fow, res_all, hp_percent, mastery_all, mastery_secondary_all (melee, distance, rear, berserk, critical, healing), di",
+  "families": [
+    {
+      "family": "Influence",
+      "group": "crit",
+      "stats": {
+        "crit": [
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "family": "Vital Influence",
+      "group": "crit",
+      "condition": "hp_above_90",
+      "stats": {
+        "crit": [
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "family": "Berserk Critical",
+      "group": "crit",
+      "condition": "hp_below_50",
+      "stats": {
+        "crit": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "family": "Wakfu Influence",
+      "group": "crit",
+      "condition": "full_wp",
+      "stats": {
+        "crit": [
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "family": "Ambition",
+      "group": "crit",
+      "condition": "no_secondary",
+      "stats": {
+        "crit": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "family": "Secondary Devastation",
+      "group": "crit",
+      "stats": {
+        "crit": [
+          3,
+          1.5
+        ],
+        "block": [
+          3,
+          1.5
+        ],
+        "fow": [
+          3,
+          1.5
+        ]
+      },
+      "note": "+3% crit, +3% block, +3 Force of Will per 2 levels (only level II exists)"
+    },
+    {
+      "family": "Theory of Matter",
+      "group": "crit",
+      "stats": {
+        "crit": [
+          50,
+          50
+        ],
+        "di": [
+          -50,
+          -50
+        ]
+      },
+      "auto": false,
+      "note": "+50% crit and -50% damage per level: never picked on its own (it halves damage)"
+    },
+    {
+      "family": "Light Weapons Expert",
+      "condition": "light_weapons",
+      "stats": {
+        "mastery_all": [
+          "pctLevel",
+          25,
+          25
+        ]
+      }
+    },
+    {
+      "family": "Healing",
+      "stats": {
+        "hp_percent": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "family": "Devastate",
+      "stats": {
+        "mastery_all": [
+          "pctLevel",
+          5,
+          5
+        ],
+        "mastery_secondary_all": [
+          "pctLevel",
+          5,
+          5
+        ],
+        "res_all": [
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "family": "Devastation",
+      "stats": {
+        "wp": [
+          1,
+          0
+        ],
+        "fow": [
+          -30,
+          10
+        ]
+      }
+    },
+    {
+      "family": "Vital Strength",
+      "condition": "hp_above_90",
+      "stats": {
+        "ap": [
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "family": "Vital Agility",
+      "condition": "hp_above_90",
+      "stats": {
+        "mp": [
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "family": "Vivacity",
+      "stats": {
+        "ap": [
+          1,
+          0
+        ],
+        "res_all": [
+          -150,
+          75
+        ]
+      }
+    },
+    {
+      "family": "Swiftness",
+      "stats": {
+        "mp": [
+          1,
+          0
+        ],
+        "di": [
+          -20,
+          10
+        ]
+      }
+    },
+    {
+      "family": "Visibility",
+      "stats": {
+        "range": [
+          1,
+          0
+        ],
+        "lock": [
+          -300,
+          150
+        ],
+        "dodge": [
+          -300,
+          150
+        ]
+      }
+    },
+    {
+      "family": "Abandon",
+      "condition": "no_secondary",
+      "stats": {
+        "wp": [
+          1,
+          0
+        ],
+        "range": [
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "family": "Pretension",
+      "group": "block",
+      "condition": "no_secondary",
+      "stats": {
+        "block": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "family": "Constant Evasion",
+      "group": "block",
+      "stats": {
+        "block": [
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "family": "Conservation",
+      "group": "block",
+      "condition": "hp_above_90",
+      "stats": {
+        "block": [
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "family": "Berserk Block",
+      "group": "block",
+      "condition": "hp_below_50",
+      "stats": {
+        "block": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "family": "Carapace",
+      "group": "res",
+      "note": "-2 max AP at level 1, -1 at level 2",
+      "stats": {
+        "ap": [
+          -2,
+          1
+        ],
+        "res_all": [
+          75,
+          0
+        ]
+      }
+    },
+    {
+      "family": "Blood Carapace",
+      "group": "berserk",
+      "onRequest": true,
+      "note": "At start of turn converts 10% of current HP into Armor per level, which drops HP below 50% for berserk. Only used when a berserk player says they need it; then forced to level 6 (usually 2 x Blood Carapace III).",
+      "stats": {}
+    }
+  ],
+  "leftOut": "Effects that only last one turn or build up over turns (Stupefaction, Slow Influence, Critical Scale, Paradoxical Influence, Escape, Slow Escape) are not counted.",
+  "scrollMinWorth": 80
+}

@@ -1,0 +1,514 @@
+[
+  {
+    "id": 30996,
+    "name": "Abnegation",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7879,
+      "level": 1,
+      "maxLevel": 1
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": ["FINAL_DMG_IN_PERCENT", "FINAL_HEAL_IN_PERCENT"],
+    "obtainedFrom": null,
+    "effectSource": "manual"
+  },
+  {
+    "id": 25795,
+    "name": "Anatomy",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5445,
+      "level": 1,
+      "maxLevel": 1
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": ["FINAL_DMG_IN_PERCENT"],
+    "obtainedFrom": null,
+    "effectSource": "manual"
+  },
+  {
+    "id": 25796,
+    "name": "Brutality",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5446,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 30995,
+    "name": "Chaos",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7878,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 30999,
+    "name": "Colossal",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7882,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 28386,
+    "name": "Controlling Space",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6708,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 29873,
+    "name": "Controlling Space II",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7255,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 32644,
+    "name": "Critical Secret",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 9074,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 27190,
+    "name": "Elemental Concentration",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5449,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 30994,
+    "name": "Elementalism",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7877,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 30997,
+    "name": "Engagement",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7880,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 25797,
+    "name": "Herculean Strength",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5448,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 24130,
+    "name": "Inflexibility",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5073,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 29874,
+    "name": "Inflexibility II",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7256,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 30998,
+    "name": "Iron Will",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7881,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 24134,
+    "name": "Measure",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5075,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 31614,
+    "name": "Measure II",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8385,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 31739,
+    "name": "Measure III",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8492,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 28383,
+    "name": "Outrage",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6705,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 28384,
+    "name": "Outrage II",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6706,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 28385,
+    "name": "Pillar",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 6707,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 31613,
+    "name": "Pillar II",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 8384,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 25794,
+    "name": "Positioning Knowledge",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5444,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 25793,
+    "name": "Robust Health",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5443,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 24131,
+    "name": "Steadfast",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5074,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 30993,
+    "name": "Steadfast II",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 7876,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 24133,
+    "name": "Surgical Precision",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5076,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 24132,
+    "name": "Unraveling",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5077,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 27189,
+    "name": "Wakfu Pact",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5370,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 27187,
+    "name": "Wield type: Dagger",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5249,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 27188,
+    "name": "Wield type: Shield",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5248,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  },
+  {
+    "id": 27186,
+    "name": "Wield type: Two-handed",
+    "type": "epic",
+    "rarity": "MYTHICAL",
+    "state": {
+      "id": 5158,
+      "level": 1,
+      "maxLevel": null
+    },
+    "slotColorPattern": [],
+    "slotColors": [],
+    "stats": [],
+    "obtainedFrom": null,
+    "effectSource": null
+  }
+]

@@ -1,0 +1,263 @@
+{
+  "class": "Feca",
+  "wiki": "https://wakfu.wiki.gg/wiki/Feca",
+  "pageLastEdited": "3 October 2026",
+  "latestVersionOnPage": "1.92",
+  "source": "wakfu.wiki.gg, read 29 Nov 2026. Damage values are min-max (level 1 - max spell level). Not checked in game.",
+  "checkedInGame": false,
+  "spells": [
+    {
+      "name": "Meteorite",
+      "element": "fire",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Damage: 3-91. Ally: Fire Shield, end of turn Stabilized, 20% Critical Hit and Block (1 turn). Empty cell: Burning Glyph (Lvl 3-91)"
+    },
+    {
+      "name": "Fecastopheles",
+      "element": "fire",
+      "level": null,
+      "cost": "5 AP",
+      "effect": "Damage: 5-176. Empty cell: Burning Glyph (Lvl 5-176)"
+    },
+    {
+      "name": "Natural Attack",
+      "element": "fire",
+      "level": 9,
+      "cost": "3 AP",
+      "effect": "Enemy: Damage: 3-83 and -1 Dodge stolen; ally receives the Dodge; regains 3 AP. Empty cell: Burning Glyph (Lvl 3-83)"
+    },
+    {
+      "name": "Magma",
+      "element": "fire",
+      "level": 15,
+      "cost": "2 AP",
+      "effect": "Enemy: Damage: 2-60. Ally: Fire Shield, end of turn pulls enemies into melee (size 3) for 2-60. Empty cell: Burning Glyph (Lvl 2-60)"
+    },
+    {
+      "name": "Volcano",
+      "element": "fire",
+      "level": 21,
+      "cost": "4 AP",
+      "effect": "Damage: 4-121. Ally: Fire Shield, end of turn if no WP spent: 1 WP and 4-1,998 Armor. Empty cell: Burning Glyph (Lvl 4-121)"
+    },
+    {
+      "name": "Drip",
+      "element": "water",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Enemy: Damage: 2-55. Ally: Water Shield reduces AP/MP removal by 3, Feca +2 AP (1 turn). Empty cell: River Glyph (Lvl 1-33)"
+    },
+    {
+      "name": "Wave",
+      "element": "water",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Ally: 2-935 Armor. Wavy Glyph (Lvl 2-935) costs only 1 WP"
+    },
+    {
+      "name": "Avalanche",
+      "element": "water",
+      "level": 11,
+      "cost": "3 AP",
+      "effect": "Enemy: Damage: 3-76, teleported to the nearest glyph center (5 cells). Empty cell: River Glyph (Lvl 1-45)"
+    },
+    {
+      "name": "Storm",
+      "element": "water",
+      "level": 17,
+      "cost": "3 AP",
+      "effect": "Ally: Damage: 3-105 around the target. Enemy: attracted 4 cells. Empty cell: River Glyph (Lvl 2-63)"
+    },
+    {
+      "name": "Crashing Wave",
+      "element": "water",
+      "level": 23,
+      "cost": "2 AP",
+      "effect": "Enemy: Damage: 2-60. Ally: Water Shield, if hit: 80 Resistance in that element (1 turn). Empty cell: River Glyph (Lvl 1-36)"
+    },
+    {
+      "name": "Telluric Whack",
+      "element": "earth",
+      "level": null,
+      "cost": "4 AP",
+      "effect": "Enemy: Damage: 4-121. Ally: Earth Shield, start of turn swaps with Feca, 1 MP and 1 Range (1 turn). Empty cell: Earth Glyph (Lvl 2-72)"
+    },
+    {
+      "name": "Defensive Orb",
+      "element": "earth",
+      "level": 7,
+      "cost": "3 AP",
+      "effect": "Enemy: Damage: 3-83. Ally: Earth Shield, if no damage by Feca's next turn: 1 WP and 4-2248 Armor. Empty cell: Earth Glyph (Lvl 1-50)"
+    },
+    {
+      "name": "Bastion",
+      "element": "earth",
+      "level": 13,
+      "cost": "2 AP",
+      "effect": "Enemy: Damage: 2-75. Ally: 25% of damage received redirected to Feca. Empty cell: Earth Glyph (Lvl 1-45)"
+    },
+    {
+      "name": "Rampart",
+      "element": "earth",
+      "level": 19,
+      "cost": "3 AP",
+      "effect": "Enemy: Damage: 3-91. Ally: Earth Shield, start of turn 1-749 Armor and Flaming (12% of level) per adjacent enemy. Empty cell: Earth Glyph (Lvl 2-54)"
+    },
+    {
+      "name": "Staff",
+      "element": "earth",
+      "level": 25,
+      "cost": "5 AP",
+      "effect": "Enemy: Damage: 5-152. Ally: Earth Shield, start of turn 40% melee damage inflicted (removed if no adjacent enemies). Empty cell: Earth Glyph (Lvl 3-91)"
+    },
+    {
+      "name": "Peace Armor",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP, 1 WP",
+      "effect": "3 turns: 150 Elemental Resistance, no shields on allies, Lock 0. Unlocks Teleportation"
+    },
+    {
+      "name": "Teleportation",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Teleports next to an enemy, or teleports the enemy in front of Feca"
+    },
+    {
+      "name": "Immunity",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Ally immune to damage for 1 turn. Painless (4 turns)"
+    },
+    {
+      "name": "Truce",
+      "element": "neutral",
+      "level": 15,
+      "cost": "1 WP",
+      "effect": "100 Elemental Resistance on all entities (1 turn)"
+    },
+    {
+      "name": "Pacification",
+      "element": "neutral",
+      "level": 30,
+      "cost": "1 WP",
+      "effect": "Pacified (1 turn): damage inflicted set to 30%. 4-turn recast. Not with Immunity"
+    },
+    {
+      "name": "Provocation",
+      "element": "neutral",
+      "level": 45,
+      "cost": "4 AP, 1 WP",
+      "effect": "Target -2 max MP (1 turn); caster -20 max MP (this turn). Both Stabilized (1 turn)"
+    },
+    {
+      "name": "Aegis",
+      "element": "neutral",
+      "level": 60,
+      "cost": "2 AP, 1 WP",
+      "effect": "100 Elemental Resistance (1 turn), 1 Lock and Dodge. +1 WP per cast. With Peace Armor: Feca only"
+    },
+    {
+      "name": "Magnetism",
+      "element": "neutral",
+      "level": 90,
+      "cost": "2 AP",
+      "effect": "On a shielded fighter: pushes adjacent entities 2 cells. On a glyph: attracts 2 cells (5 Range)"
+    }
+  ],
+  "passives": [
+    {
+      "name": "Increased Glyph",
+      "level": 10,
+      "effect": "Glyph size +1; glyphs cost 1 extra WP"
+    },
+    {
+      "name": "Line",
+      "level": 10,
+      "effect": "Fire spells: straight line only, 1 Range, no variable range"
+    },
+    {
+      "name": "One for All",
+      "level": 15,
+      "effect": "Shield on an ally: ally +50 Elemental Resistance, Feca -25 (1 turn, once per turn per ally)"
+    },
+    {
+      "name": "Master of Shields",
+      "level": 20,
+      "effect": "Shields trigger immediately; Drip restores last AP/MP removal; Crashing Wave uses last attack's element; recast +2 turns"
+    },
+    {
+      "name": "If You Want Peace, Prepare for War",
+      "level": 25,
+      "effect": "At start of fight: -100% Armor given, 25% damage inflicted"
+    },
+    {
+      "name": "Pacifist Pact",
+      "level": 30,
+      "effect": "Converts Block into % Armor given at 1:1 (Block ≤ 100); converted Block is lost"
+    },
+    {
+      "name": "Map Mastery",
+      "level": 35,
+      "effect": "Glyphs cost 2 WP less; -50% indirect damage inflicted"
+    },
+    {
+      "name": "The Best Defense Is an Attack",
+      "level": 40,
+      "effect": "Single-target direct damage applies Armodiction (+2 levels per AP). 10% damage inflicted"
+    },
+    {
+      "name": "Combat Armor",
+      "level": 45,
+      "effect": "-100% Armor received; half of damage inflicted on allies becomes Armor"
+    },
+    {
+      "name": "Rocky Skin",
+      "level": 50,
+      "effect": "30% Block. Inner Peace +2 levels on direct damage, no longer from shields"
+    },
+    {
+      "name": "Eye for Eye",
+      "level": 55,
+      "effect": "When Feca or an ally loses its last Armor: 10% damage inflicted and 20% Armor given (1 turn)"
+    },
+    {
+      "name": "Persistent Glyphs",
+      "level": 60,
+      "effect": "Glyphs last two turns; can no longer be merged"
+    },
+    {
+      "name": "Shepherd",
+      "level": 65,
+      "effect": "One Shield per turn; its AP cost is recovered (max 3)"
+    },
+    {
+      "name": "Field Experience",
+      "level": 70,
+      "effect": "On direct damage: 10% Armor received and -7% Armor given (1 turn, max 50)"
+    },
+    {
+      "name": "Elemental Shields",
+      "level": 75,
+      "effect": "Shields only on allies. Fire Shield +15% damage, Water Shield +1 Range, Earth Shield +1 MP (1 turn)"
+    },
+    {
+      "name": "Spiny Carapace",
+      "level": 80,
+      "effect": "Start-of-turn Armor converts to damage inflicted: 1% max HP = 1% (2 turns, max 20%)"
+    },
+    {
+      "name": "Wakfu Comprehension",
+      "level": 85,
+      "effect": "With 1+ WP: 100% more Armor generated; loses 1 WP when giving Armor"
+    },
+    {
+      "name": "Herd Protector",
+      "level": 90,
+      "effect": "+300 HP per level; -20% damage inflicted; heals 4% missing HP per ally who took no damage last turn"
+    }
+  ]
+}

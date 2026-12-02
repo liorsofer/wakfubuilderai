@@ -1,0 +1,265 @@
+{
+  "class": "Osamodas",
+  "wiki": "https://wakfu.wiki.gg/wiki/Osamodas",
+  "pageLastEdited": "3 October 2026",
+  "latestVersionOnPage": "1.92",
+  "source": "wakfu.wiki.gg, read 29 Nov 2026. Damage values are min-max (level 1 - max spell level). Not checked in game.",
+  "checkedInGame": false,
+  "spells": [
+    {
+      "name": "Incendiary Crow",
+      "element": "fire",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Damage: 3-83; 4-111 if the target is out of line of sight. Through obstacles"
+    },
+    {
+      "name": "Flaming Whip",
+      "element": "fire",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Damage: 2-65. Scalded (Lvl 3)"
+    },
+    {
+      "name": "Flame Tornado",
+      "element": "fire",
+      "level": 9,
+      "cost": "4 AP, 1 WP",
+      "effect": "Damage: 4-111. Enemy: summons deal 30% more to it. Ally: summons heal it 30% more"
+    },
+    {
+      "name": "Fanning",
+      "element": "fire",
+      "level": 15,
+      "cost": "3 AP, 1 WP",
+      "effect": "Damage: 4-97. Heals summons 200% of damage. Ally: Fanning heal over 2 turns"
+    },
+    {
+      "name": "Dragon's Breath",
+      "element": "fire",
+      "level": 21,
+      "cost": "5 AP",
+      "effect": "Damage: 5-164 (cross). Dragon Form: 8-244 (ring), target loses 10% current HP"
+    },
+    {
+      "name": "Sandstorm",
+      "element": "earth",
+      "level": null,
+      "cost": "4 AP, 1 WP",
+      "effect": "Damage: 5-152. Summons next to the target: +100 Elemental Resistance, 2 Lock, 30% Block"
+    },
+    {
+      "name": "Gravity",
+      "element": "earth",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Damage: 2-58. -1 Lock and Dodge"
+    },
+    {
+      "name": "Impalement",
+      "element": "earth",
+      "level": 11,
+      "cost": "5 AP",
+      "effect": "Damage: 5-194, close combat"
+    },
+    {
+      "name": "Gambol",
+      "element": "earth",
+      "level": 17,
+      "cost": "3 AP",
+      "effect": "Damage: 3-91. Caster +1 MP"
+    },
+    {
+      "name": "Crackler Punch",
+      "element": "earth",
+      "level": 23,
+      "cost": "4 AP",
+      "effect": "Damage: 4-121 (area). Dragon Form: attracts 2, ring"
+    },
+    {
+      "name": "Whip",
+      "element": "air",
+      "level": null,
+      "cost": "4 AP",
+      "effect": "Damage: 4-136; 9-272 on a summons"
+    },
+    {
+      "name": "Plucking",
+      "element": "air",
+      "level": 7,
+      "cost": "3 AP",
+      "effect": "Damage: 3-91. Turns the target away"
+    },
+    {
+      "name": "Transfer",
+      "element": "air",
+      "level": 13,
+      "cost": "3 AP, 1 WP",
+      "effect": "Damage: 4-121. Swaps the target with a summons (7 cells)"
+    },
+    {
+      "name": "Repulsive Breath",
+      "element": "air",
+      "level": 19,
+      "cost": "2 AP",
+      "effect": "Damage: 2-65. Push 1"
+    },
+    {
+      "name": "Feather Tornado",
+      "element": "air",
+      "level": 25,
+      "cost": "3 AP",
+      "effect": "Teleports summons up to 2 cells; Damage: 3-83 (square, not summons). Dragon Form: 3-91 ring"
+    },
+    {
+      "name": "Gobgob",
+      "element": "neutral",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Summons/recalls Gobgob; +1 WP at turn start while present"
+    },
+    {
+      "name": "Dragon Form",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Toggle: no WP regen; single-target elemental spells only on self/summons; area spells gain effects"
+    },
+    {
+      "name": "Summons",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 AP",
+      "effect": "Summons a creature; on own summons: kills it, +3 WP per turn on field; captures creatures"
+    },
+    {
+      "name": "Last Breath",
+      "element": "neutral",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Summons: +4 MP, +4 Range, dies at end of turn; +10% damage and heals per turn on field; caster +1 WP"
+    },
+    {
+      "name": "Motivating Shot",
+      "element": "neutral",
+      "level": 15,
+      "cost": "3 WP",
+      "effect": "Ally: AP and damage bonus. On summons: caster regains 2 AP"
+    },
+    {
+      "name": "Animal Link",
+      "element": "neutral",
+      "level": 15,
+      "cost": "4 AP",
+      "effect": "Transfers up to 30% of max HP as armor; caster +2 WP"
+    },
+    {
+      "name": "Velocity",
+      "element": "neutral",
+      "level": 30,
+      "cost": "2 AP, 1 WP",
+      "effect": "Ally 15% melee damage; transfers remaining MP"
+    },
+    {
+      "name": "Weakening Cry",
+      "element": "neutral",
+      "level": 45,
+      "cost": "3 AP",
+      "effect": "Enemy: halves damage it deals to summons; -50 Elemental Resistance when it damages summons"
+    },
+    {
+      "name": "Relay",
+      "element": "neutral",
+      "level": 60,
+      "cost": "3 AP",
+      "effect": "Ally swaps with a summons at turn start; on summons: instant swap"
+    }
+  ],
+  "passives": [
+    {
+      "name": "Boowolf Fury",
+      "level": 10,
+      "effect": "Summons -75 Elemental Resistance; +15% damage, +15% heals, +1 MP per turn (3 max)"
+    },
+    {
+      "name": "Animal Gift",
+      "level": 10,
+      "effect": "Summons alive at turn start: +1 WP; summon cooldown +2 turns"
+    },
+    {
+      "name": "Taur Strength",
+      "level": 10,
+      "effect": "+30% single-target damage (transferred to summons); Dodge 0"
+    },
+    {
+      "name": "Animal Synergy",
+      "level": 10,
+      "effect": "Caster -20% damage; summons +20%; +2 WP per summon kill (max 4)"
+    },
+    {
+      "name": "Symbiosa",
+      "level": 10,
+      "effect": "Summons dies: +30% melee damage and -100 Elemental Resistance (1 turn)"
+    },
+    {
+      "name": "Crobak Vision",
+      "level": 15,
+      "effect": "Summons don't block line of sight; +2 Range"
+    },
+    {
+      "name": "Summoning Warrior",
+      "level": 20,
+      "effect": "+20% damage; summons damage and heals -20%"
+    },
+    {
+      "name": "Solitary Summoner",
+      "level": 25,
+      "effect": "No summons alive at end of turn: +3 AP next turn"
+    },
+    {
+      "name": "Dragonic Power",
+      "level": 30,
+      "effect": "Dragon Form: +25% damage, -1 WP at end of turn"
+    },
+    {
+      "name": "Phoenix Spirit",
+      "level": 35,
+      "effect": "Summon cooldowns -2 turns; summons 30% less HP"
+    },
+    {
+      "name": "Dragonic Transcendence",
+      "level": 50,
+      "effect": "Dragon Form: first elemental spell on self/summons gets a 2-cell cross"
+    },
+    {
+      "name": "South Star",
+      "level": 60,
+      "effect": "Gobgob auras affect fighters: Lunar -20% damage to allies; Solar +2 Range, +15% damage"
+    },
+    {
+      "name": "Animal Sacrifice",
+      "level": 65,
+      "effect": "+3 max WP; Summons spell loses modifiable range"
+    },
+    {
+      "name": "Eastern Star",
+      "level": 70,
+      "effect": "Gobgob auras can apply to the Osamodas; last 1 turn"
+    },
+    {
+      "name": "Animal Devotion",
+      "level": 75,
+      "effect": "-25% damage and heals (to summons); ally spells give Flaming / armor / heals"
+    },
+    {
+      "name": "The Art of Taming",
+      "level": 80,
+      "effect": "Two creatures at once; summons damage transferred to the Osamodas"
+    },
+    {
+      "name": "Animal Sharing",
+      "level": 85,
+      "effect": "Caster -100 Elemental Resistance, summons +100; when hit, summons +10% damage and +1 MP"
+    }
+  ]
+}

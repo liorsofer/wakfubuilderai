@@ -1,0 +1,272 @@
+{
+  "class": "Enutrof",
+  "wiki": "https://wakfu.wiki.gg/wiki/Enutrof",
+  "pageLastEdited": "3 October 2026",
+  "latestVersionOnPage": "1.92",
+  "source": "wakfu.wiki.gg, read 29 Nov 2026. Damage values are min-max (level 1 - max spell level). Not checked in game.",
+  "checkedInGame": false,
+  "spells": [
+    {
+      "name": "Meteor",
+      "element": "fire",
+      "level": null,
+      "cost": "2 AP, 1 WP",
+      "effect": "Moves the nearest Mine to the cell. Damage: 3-83, area"
+    },
+    {
+      "name": "Ember",
+      "element": "fire",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Damage: 1-83, area"
+    },
+    {
+      "name": "Fusion",
+      "element": "fire",
+      "level": 9,
+      "cost": "3 AP, 1 WP",
+      "effect": "Damage: 4-111. If on a Mine, moves it under the target. With Treasures: new Mine under the Enutrof, consumes 1 Treasures"
+    },
+    {
+      "name": "Firedamp Explosion",
+      "element": "fire",
+      "level": 15,
+      "cost": "4 AP",
+      "effect": "Damage: 4-111, area. Must target a Mine"
+    },
+    {
+      "name": "Hot Magma",
+      "element": "fire",
+      "level": 21,
+      "cost": "5 AP, 1 WP",
+      "effect": "Damage: 6-167, area. Drhellzerker: teleports to the cell first"
+    },
+    {
+      "name": "Rascalry",
+      "element": "water",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Damage: 2-55. Steals 1 MP (2 if the target has more MP)"
+    },
+    {
+      "name": "Purge",
+      "element": "water",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Damage: 4-83. Steals 1 Range (1 turn). On a Mine: area"
+    },
+    {
+      "name": "Cutting",
+      "element": "water",
+      "level": 11,
+      "cost": "3 AP, 1 WP",
+      "effect": "Damage: 3-105, x4 on summons. On kill: Treasures"
+    },
+    {
+      "name": "Tax",
+      "element": "water",
+      "level": 17,
+      "cost": "4 AP",
+      "effect": "Damage: 4-121. With Treasures: -4 MP, consumes 1 Treasures"
+    },
+    {
+      "name": "Refinement",
+      "element": "water",
+      "level": 23,
+      "cost": "5 AP, 2 WP",
+      "effect": "Damage: 7-212; with Treasures 9-266 (consumes 1)"
+    },
+    {
+      "name": "Shovel of Judgment",
+      "element": "earth",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Damage: 2-65. Enutrof: Blinded (+1 Lvl). Drhellzerker: through Armor, ignores Block"
+    },
+    {
+      "name": "Killer Spade",
+      "element": "earth",
+      "level": 7,
+      "cost": "3 AP",
+      "effect": "Damage: 3-91. Enutrof: push 1. Drhellzerker: switch places"
+    },
+    {
+      "name": "Shovel Kiss",
+      "element": "earth",
+      "level": 13,
+      "cost": "3 AP, 1 WP",
+      "effect": "Damage: 4-121. Enutrof: -2 MP. Drhellzerker: moves closer first"
+    },
+    {
+      "name": "Shady Shovel",
+      "element": "earth",
+      "level": 19,
+      "cost": "4 AP",
+      "effect": "Damage: 4-121. Enutrof: -2 AP. Drhellzerker: 100% health steal. Treasures doubles effects"
+    },
+    {
+      "name": "Shovel Shaker",
+      "element": "earth",
+      "level": 25,
+      "cost": "5 AP, 1 WP",
+      "effect": "Damage: 6-167, line. Drheller at the edge: +2-55 in front of the Enutrof"
+    },
+    {
+      "name": "Phone a Frhend",
+      "element": "neutral",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Summons a Drheller"
+    },
+    {
+      "name": "Excavation",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 AP",
+      "effect": "Moves a Mine under the Enutrof, or the Mine under it to the cell"
+    },
+    {
+      "name": "Debt",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "End of turn: -100 Elemental Resistance on the target (1 turn), 2 Purses around it. Broke (Lvl 1, 2 turns)"
+    },
+    {
+      "name": "Drhellzerker",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP, 1 WP",
+      "effect": "Fuses with a Drheller / returns to normal form converting MP to AP"
+    },
+    {
+      "name": "Acceleration",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP, 1 WP",
+      "effect": "1 MP for 2 turns (2 with Treasures, consumes 1)"
+    },
+    {
+      "name": "Clumsiness",
+      "element": "neutral",
+      "level": 15,
+      "cost": "1 AP",
+      "effect": "-3 MP. Steals 1 Lock and 1 Dodge"
+    },
+    {
+      "name": "Miserliness",
+      "element": "neutral",
+      "level": 30,
+      "cost": "2 AP",
+      "effect": "Consumes a Mine at range for 50% of its bonus (100% with Treasures)"
+    },
+    {
+      "name": "Prime of Life",
+      "element": "neutral",
+      "level": 45,
+      "cost": "2 AP, 1 WP",
+      "effect": "3 MP and 6-375 Dodge (1 turn). With Treasures: +2 AP"
+    },
+    {
+      "name": "Seismic Wealth",
+      "element": "neutral",
+      "level": 60,
+      "cost": "3 AP",
+      "effect": "Consumes all Mines; each gives a damage bonus for 2 turns (+15 lvl)"
+    },
+    {
+      "name": "Corruption",
+      "element": "neutral",
+      "level": 90,
+      "cost": "3 AP, 1 WP",
+      "effect": "Transparent (2 turns). Ally: Healing 15-133. Enemy: less damage, healing and armor given"
+    }
+  ],
+  "passives": [
+    {
+      "name": "Advanced Geology",
+      "level": 10,
+      "effect": "Moving a Mine (max 3/turn): 1 AP (normal) or heal 5% max HP (Drhellzerker)"
+    },
+    {
+      "name": "Treasure Tracker",
+      "level": 10,
+      "effect": "Excavation costs 1 MP instead of 1 AP"
+    },
+    {
+      "name": "Comprehensive Insurance",
+      "level": 10,
+      "effect": "End of turn: 8% max HP Armor per Treasures (consumed)"
+    },
+    {
+      "name": "Trade Secrets",
+      "level": 20,
+      "effect": "Purses become Fat Pouches instantly; enemies can pick them up"
+    },
+    {
+      "name": "Enutrof's Blessing",
+      "level": 25,
+      "effect": "Start of turn: +1 Treasures; Treasures max level 2"
+    },
+    {
+      "name": "Market Investments",
+      "level": 30,
+      "effect": "Purse effects delayed 1 turn; Market Investments stacks (max 6)"
+    },
+    {
+      "name": "Drhellzertank",
+      "level": 35,
+      "effect": "Drhellzerker: Vital Preparation when moving; Beastliness gives 30 Elemental Resistance per level"
+    },
+    {
+      "name": "Credit Interest",
+      "level": 45,
+      "effect": "Broke targets give 1 Treasures at the start of their turn; lasts 4 turns"
+    },
+    {
+      "name": "Greed",
+      "level": 50,
+      "effect": "Excavation picks up Purses; walking on them no longer does"
+    },
+    {
+      "name": "Asynchronous Swap",
+      "level": 55,
+      "effect": "Drhellzerker: Melee Mastery based on Distance Mastery; -2 max Range on elemental spells"
+    },
+    {
+      "name": "Springboard",
+      "level": 60,
+      "effect": "Drhellzerker: first dodge each turn guaranteed. Dodge 0 at fight start"
+    },
+    {
+      "name": "Age Merchant",
+      "level": 65,
+      "effect": "Drhellzerker: neutral spells cost 1 MP less, max 3 Range"
+    },
+    {
+      "name": "Pince-Nez",
+      "level": 70,
+      "effect": "Drhellzerker: +2 max Range on elemental spells; Treasures no longer gives WP"
+    },
+    {
+      "name": "Mineral Protection",
+      "level": 80,
+      "effect": "End of turn on a Mine: 100 Elemental Resistance (1 turn); the Mine is destroyed"
+    },
+    {
+      "name": "Optimal Focus",
+      "level": 85,
+      "effect": "Excavation +2 min and max range"
+    },
+    {
+      "name": "Tunneler",
+      "level": 90,
+      "effect": "Drheller teleports to the Mine it digs up; -3 max MP"
+    },
+    {
+      "name": "Inheritance",
+      "level": 95,
+      "effect": "End of turn per Treasures level: Drheller +1 AP and +1 MP; dies if it ends its turn next to an enemy"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "1": {
+    "description": "Objet trésor (interface spéciale)"
+  },
+  "7": {
+    "description": "Objet de boutique (disponible uniquement en boutique)"
+  },
+  "8": {
+    "description": "Relique : un seul objet relique peut être équipé à la fois"
+  },
+  "12": {
+    "description": "Épique : un seul objet épique peut être équipé à la fois"
+  },
+  "13": {
+    "description": "Non recyclable (ne peut pas être broyé)"
+  },
+  "19": {
+    "description": "Possède un emplacement de sublimation épique"
+  },
+  "20": {
+    "description": "Possède un emplacement de sublimation relique"
+  },
+  "21": {
+    "description": "Objet de quête lié au compte"
+  },
+  "23": {
+    "description": "Exclu des listes d'objets (auto-complétion, offres d'achat)"
+  },
+  "24": {
+    "description": "Exclu de l'encyclopédie du jeu"
+  }
+}

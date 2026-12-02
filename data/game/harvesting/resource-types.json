@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "affectWakfu": true
+  },
+  {
+    "id": 2,
+    "affectWakfu": true
+  },
+  {
+    "id": 7,
+    "affectWakfu": false
+  },
+  {
+    "id": 10,
+    "affectWakfu": true
+  },
+  {
+    "id": 16,
+    "affectWakfu": false
+  },
+  {
+    "id": 20,
+    "affectWakfu": false
+  },
+  {
+    "id": 26,
+    "affectWakfu": false
+  }
+]

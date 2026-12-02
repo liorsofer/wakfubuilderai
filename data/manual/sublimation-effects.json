@@ -1,0 +1,2086 @@
+{
+  "about": "Sublimation effect text written by hand. scripts/build_sublimations.py reads this first and never overwrites it.",
+  "howTo": ["Key = the English sublimation name exactly as in data/game/sublimations/*.json (or its id as a string).", "effects: one list of lines per language. Fill at least 'en'; other languages fall back to English.", "perLevel: optional, what each extra level adds, e.g. {\"en\": \"+3% Critical Hit per level\"}.", "maxLevel / stats: optional; leave null / [] if unknown.", "Entries with empty effects are ignored, so you can leave placeholders.", "After editing, run: python scripts/build_sublimations.py"],
+  "sublimations": {
+    "Abnegation": {
+      "id": 30996,
+      "type": "epic",
+      "maxLevel": 1,
+      "stats": ["FINAL_DMG_IN_PERCENT", "FINAL_HEAL_IN_PERCENT"],
+      "effects": {
+        "en": ["At the start of combat, converts 50% of Elemental Mastery into Healing Mastery (at the rate of 1 to 1.3)", "At the start of combat, if the highest Elemental Mastery is greater than the Healing Mastery:", "-15% Damage inflicted", "30% Heals performed"],
+        "fr": ["Au lancement du combat, convertit 50 % de la Maîtrise Élémentaire en Maîtrise Soin (à taux de 1 vers 1.3)", "Au lancement du combat, si la Maîtrise élémentaire la plus haute est supérieure à la Maîtrise soin :", "-15 % Dommages infligés", "30 % Soins réalisés"],
+        "es": ["En el lanzamiento del combate, convierte un 50% del dominio elemental en dominio cura (con una tasa de 1 por 1.3)", "Al principio del combate, si el dominio elemental más alto es mayor que el dominio de cura:", "-15% de daños infligidos", "30% de curas realizadas"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Anatomy": {
+      "id": 25795,
+      "type": "epic",
+      "maxLevel": 1,
+      "stats": ["FINAL_DMG_IN_PERCENT"],
+      "effects": {
+        "en": ["Converts 50% of Elemental Mastery into Rear Mastery (at the rate of 1 to 1.3) at the start of combat.", "At the start of combat, if the highest Elemental Mastery is greater than the Rear Mastery:", "-20% Damage inflicted", "40% Damage inflicted from behind"],
+        "fr": ["Convertit 50 % de la Maîtrise Élémentaire en Maîtrise Dos (à taux de 1 vers 1.3) au lancement du combat.", "Au lancement du combat, si la Maîtrise élémentaire la plus haute est supérieure à la Maîtrise dos :", "-20 % Dommages infligés", "40 % Dommages infligés de dos"],
+        "es": ["Convierte el 50% del dominio elemental en dominio espalda (con una tasa de 1 por 1.3) en el lanzamiento del combate.", "Al principio del combate, si el dominio elemental más alto es mayor que el dominio de espaldas:", "-20% de daños infligidos", "40% de daños infligidos por la espalda"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Brutality": {
+      "id": 25796,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Chaos": {
+      "id": 30995,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Colossal": {
+      "id": 30999,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Controlling Space": {
+      "id": 28386,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Controlling Space II": {
+      "id": 29873,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Critical Secret": {
+      "id": 32644,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Elemental Concentration": {
+      "id": 27190,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Elementalism": {
+      "id": 30994,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Engagement": {
+      "id": 30997,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Herculean Strength": {
+      "id": 25797,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Inflexibility": {
+      "id": 24130,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Inflexibility II": {
+      "id": 29874,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Iron Will": {
+      "id": 30998,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Measure": {
+      "id": 24134,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Measure II": {
+      "id": 31614,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Measure III": {
+      "id": 31739,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Outrage": {
+      "id": 28383,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Outrage II": {
+      "id": 28384,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Pillar": {
+      "id": 28385,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Pillar II": {
+      "id": 31613,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Positioning Knowledge": {
+      "id": 25794,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Robust Health": {
+      "id": 25793,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Steadfast": {
+      "id": 24131,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Steadfast II": {
+      "id": 30993,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Surgical Precision": {
+      "id": 24133,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Unraveling": {
+      "id": 24132,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Wakfu Pact": {
+      "id": 27189,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Wield type: Dagger": {
+      "id": 27187,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Wield type: Shield": {
+      "id": 27188,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Wield type: Two-handed": {
+      "id": 27186,
+      "type": "epic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Abandon II": {
+      "id": 29005,
+      "type": "normal",
+      "maxLevel": 6,
+      "stats": [],
+      "effects": {
+        "en": ["At the start of the first turn, if secondary masteries are <= 0:", "1 max WP and 1 Range", "-10% Armor given and received"],
+        "fr": ["Au début du premier tour, si les maîtrises secondaires sont <= 0 :", "1 PW max et 1 Portée", "-10 % Armure donnée et reçue"],
+        "es": ["Al principio del primer turno, si los dominios secundarios son <= 0:", "1 PW máx. y 1 alcance", "-10% de armadura dada y recibida"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "About-Turn II": {
+      "id": 28933,
+      "type": "normal",
+      "maxLevel": 2,
+      "stats": [],
+      "effects": {
+        "en": ["When the state bearer suffers direct close-combat damage, once per turn of the attacker:", "The state bearer turns toward them"],
+        "fr": ["Lorsque le porteur de l'état subit des dommages directs au contact, une fois par tour de l'attaquant :", "Le porteur de l'état se tourne vers lui"],
+        "es": ["Cuando el portador del estado sufre daños directos en el cuerpo a cuerpo, una vez por turno del atacante:", "El portador del estado se gira hacia él"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Accumulation I": {
+      "id": 30752,
+      "type": "normal",
+      "maxLevel": 4,
+      "stats": [],
+      "effects": {
+        "en": ["-20% Heals performed", "For each turn without performing heals:", "5% heals performed", "Stackable up to 40%"],
+        "fr": ["-20 % Soins réalisés", "Chaque tour passé sans soigner :", "5 % Soins réalisés", "Cumulable jusqu'à 40 %"],
+        "es": ["-20% de curas realizadas", "Cada turno pasado sin curar:", "5% de curas realizadas", "Acumulable hasta 40%"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Accumulation II": {
+      "id": 30753,
+      "type": "normal",
+      "maxLevel": 4,
+      "stats": [],
+      "effects": {
+        "en": ["-20% Heals performed", "For each turn without performing heals:", "10% heals performed", "Stackable up to 40%"],
+        "fr": ["-20 % Soins réalisés", "Chaque tour passé sans soigner :", "10 % Soins réalisés", "Cumulable jusqu'à 40 %"],
+        "es": ["-20% de curas realizadas", "Cada turno pasado sin curar:", "10% de curas realizadas", "Acumulable hasta 40%"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Accumulation III": {
+      "id": 30754,
+      "type": "normal",
+      "maxLevel": 4,
+      "stats": [],
+      "effects": {
+        "en": ["-20% Heals performed", "For each turn without performing heals:", "15% heals performed", "Stackable up to 40%"],
+        "fr": ["-20 % Soins réalisés", "Chaque tour passé sans soigner :", "15 % Soins réalisés", "Cumulable jusqu'à 40 %"],
+        "es": ["-20% de curas realizadas", "Cada turno pasado sin curar:", "15% de curas realizadas", "Acumulable hasta 40%"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Added Value I": {
+      "id": 31639,
+      "type": "normal",
+      "maxLevel": 4,
+      "stats": [],
+      "effects": {
+        "en": ["Each time indirect damage is inflicted:", "-2% direct damage", "2% indirect damage", "Up to 40%, the bonus is lost at start of turn"],
+        "fr": ["À chaque dommage indirect effectué :", "-2 % Dommages direct", "2 % Dommages indirect", "40 % max, le bonus est perdu en début de tour"],
+        "es": ["Con cada daño indirecto efectuado:", "-2% de daños directos", "2% de daños indirectos", "40% máx., el bonus se pierde al principio de turno"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Added Value II": {
+      "id": 31640,
+      "type": "normal",
+      "maxLevel": 4,
+      "stats": [],
+      "effects": {
+        "en": ["Each time indirect damage is inflicted:", "-4% direct damage", "4% indirect damage", "Up to 40%, the bonus is lost at start of turn"],
+        "fr": ["À chaque dommage indirect effectué :", "-4 % Dommages direct", "4 % Dommages indirect", "40 % max, le bonus est perdu en début de tour"],
+        "es": ["Con cada daño indirecto efectuado:", "-4% de daños directos", "4% de daños indirectos", "40% máx., el bonus se pierde al principio de turno"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Added Value III": {
+      "id": 31641,
+      "type": "normal",
+      "maxLevel": 4,
+      "stats": [],
+      "effects": {
+        "en": ["Each time indirect damage is inflicted:", "-6% direct damage", "6% indirect damage", "Up to 40%, the bonus is lost at start of turn"],
+        "fr": ["À chaque dommage indirect effectué :", "-6 % Dommages direct", "6 % Dommages indirect", "40 % max, le bonus est perdu en début de tour"],
+        "es": ["Con cada daño indirecto efectuado:", "-6% de daños directos", "6% de daños indirectos", "40% máx., el bonus se pierde al principio de turno"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Allocentrism I": {
+      "id": 31369,
+      "type": "normal",
+      "maxLevel": 4,
+      "stats": ["ARMOR_GIVEN"],
+      "effects": {
+        "en": ["5% Armor given", "Withdraws effects from target"],
+        "fr": ["5 % Armure donnée", "Désenvoûte les effets de la cible"],
+        "es": ["5% de armadura dada", "Desembruja objetivo: le quita los efectos"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Allocentrism II": {
+      "id": 31370,
+      "type": "normal",
+      "maxLevel": 4,
+      "stats": ["ARMOR_GIVEN"],
+      "effects": {
+        "en": ["10% Armor given", "Withdraws effects from target"],
+        "fr": ["10 % Armure donnée", "Désenvoûte les effets de la cible"],
+        "es": ["10% de armadura dada", "Desembruja objetivo: le quita los efectos"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Allocentrism III": {
+      "id": 31706,
+      "type": "normal",
+      "maxLevel": 4,
+      "stats": ["ARMOR_GIVEN"],
+      "effects": {
+        "en": ["15% Armor given", "Withdraws effects from target"],
+        "fr": ["15 % Armure donnée", "Désenvoûte les effets de la cible"],
+        "es": ["15% de armadura dada", "Desembruja objetivo: le quita los efectos"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Altruism I": {
+      "id": 28921,
+      "type": "normal",
+      "maxLevel": 6,
+      "stats": [],
+      "effects": {
+        "en": ["2% Heals performed on an aligned ally at a distance"],
+        "fr": ["2 % Soins réalisés sur un allié en ligne et à distance"],
+        "es": ["2% curas realizadas a un aliado en línea y a distancia"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Altruism II": {
+      "id": 28814,
+      "type": "normal",
+      "maxLevel": 6,
+      "stats": [],
+      "effects": {
+        "en": ["4% Heals performed on an aligned ally at a distance"],
+        "fr": ["4 % Soins réalisés sur un allié en ligne et à distance"],
+        "es": ["4% curas realizadas a un aliado en línea y a distancia"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Altruism III": {
+      "id": 28922,
+      "type": "normal",
+      "maxLevel": 6,
+      "stats": [],
+      "effects": {
+        "en": ["6% Heals performed on an aligned ally at a distance"],
+        "fr": ["6 % Soins réalisés sur un allié en ligne et à distance"],
+        "es": ["6% curas realizadas a un aliado en línea y a distancia"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Ambition I": {
+      "id": 29591,
+      "type": "normal",
+      "maxLevel": 6,
+      "stats": [],
+      "effects": {
+        "en": ["At the start of the first turn, if secondary masteries are <= 0:", "5% Critical Hit"],
+        "fr": ["Au début du premier tour, si les maîtrises secondaires sont <= 0 :", "5 % Coup critique"],
+        "es": ["Al principio del primer turno, si los dominios secundarios son <= 0:", "5% de golpe crítico"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Ambition II": {
+      "id": 29592,
+      "type": "normal",
+      "maxLevel": 6,
+      "stats": [],
+      "effects": {
+        "en": ["At the start of the first turn, if secondary masteries are <= 0:", "10% Critical Hit"],
+        "fr": ["Au début du premier tour, si les maîtrises secondaires sont <= 0 :", "10 % Coup critique"],
+        "es": ["Al principio del primer turno, si los dominios secundarios son <= 0:", "10% de golpe crítico"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Ambition III": {
+      "id": 29593,
+      "type": "normal",
+      "maxLevel": 6,
+      "stats": [],
+      "effects": {
+        "en": ["At the start of the first turn, if secondary masteries are <= 0:", "15% Critical Hit"],
+        "fr": ["Au début du premier tour, si les maîtrises secondaires sont <= 0 :", "15 % Coup critique"],
+        "es": ["Al principio del primer turno, si los dominios secundarios son <= 0:", "15% de golpe crítico"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Ambush I": {
+      "id": 28832,
+      "type": "normal",
+      "maxLevel": 6,
+      "stats": [],
+      "effects": {
+        "en": ["2% Damage Inflicted on targets in close combat"],
+        "fr": ["2 % Dommages infligés aux cibles au contact"],
+        "es": ["2% de daños infligidos a los objetivos en contacto"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Ambush II": {
+      "id": 27116,
+      "type": "normal",
+      "maxLevel": 6,
+      "stats": [],
+      "effects": {
+        "en": ["4% Damage Inflicted on targets in close combat"],
+        "fr": ["4 % Dommages infligés aux cibles au contact"],
+        "es": ["4% de daños infligidos a los objetivos en contacto"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Ambush III": {
+      "id": 28833,
+      "type": "normal",
+      "maxLevel": 6,
+      "stats": [],
+      "effects": {
+        "en": ["6% Damage Inflicted on targets in close combat"],
+        "fr": ["6 % Dommages infligés aux cibles au contact"],
+        "es": ["6% de daños infligidos a los objetivos en contacto"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "AP Return II": {
+      "id": 27129,
+      "type": "normal",
+      "maxLevel": 6,
+      "stats": ["AP"],
+      "effects": {
+        "en": ["Regains 1 AP upon killing an enemy (1 activation per turn)"],
+        "fr": ["Regagne 1 PA en tuant un ennemi (1 activation par tour)"],
+        "es": ["Recupera 1 PA al matar a un enemigo (1 activación por turno)"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "AP Rupture II": {
+      "id": 31665,
+      "type": "normal",
+      "maxLevel": 6,
+      "stats": ["AP"],
+      "effects": {
+        "en": ["When the state bearer causes an enemy to lose Armor:", "The state bearer regains 1 AP", "1 activation per turn"],
+        "fr": ["Lorsque le porteur de l'état fait perdre son Armure à un ennemi :", "Le porteur de l'état regagne 1 PA", "1 activation par tour"],
+        "es": ["Cuando el portador del estado hace que un enemigo pierda su armadura:", "El portador del estado recupera 1 PA", "1 activación por turno"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Arcana I": {
+      "id": 28910,
+      "type": "normal",
+      "maxLevel": 6,
+      "stats": ["ARMOR"],
+      "effects": {
+        "en": ["If the state bearer does not have any armor at end of turn:", "50% of level as Armor", "115  Armor"],
+        "fr": ["Si le porteur de l'état ne possède pas d'armure en fin de tour :", "50 % du niveau en Armure", "115 Armure"],
+        "es": ["Si el portador del estado no posee armadura al final del turno:", "50% del nivel en armadura", "115 Armadura"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Arcana II": {
+      "id": 28808,
+      "type": "normal",
+      "maxLevel": 6,
+      "stats": ["ARMOR"],
+      "effects": {
+        "en": ["If the state bearer does not have any armor at end of turn:", "100% of level as Armor", "230  Armor"],
+        "fr": ["Si le porteur de l'état ne possède pas d'armure en fin de tour :", "100 % du niveau en Armure", "230 Armure"],
+        "es": ["Si el portador del estado no posee armadura al final del turno:", "100% del nivel en armadura", "230 Armadura"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Arcana III": {
+      "id": 28911,
+      "type": "normal",
+      "maxLevel": 6,
+      "stats": ["ARMOR"],
+      "effects": {
+        "en": ["If the state bearer does not have any armor at end of turn:", "150% of level as Armor", "345  Armor"],
+        "fr": ["Si le porteur de l'état ne possède pas d'armure en fin de tour :", "150 % du niveau en Armure", "345 Armure"],
+        "es": ["Si el portador del estado no posee armadura al final del turno:", "150% del nivel en armadura", "345 Armadura"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Armor Length I": {
+      "id": 28919,
+      "type": "normal",
+      "maxLevel": 6,
+      "stats": [],
+      "effects": {
+        "en": ["4% Armor given to an aligned ally at a distance"],
+        "fr": ["4 % Armure donnée sur un allié en ligne et à distance"],
+        "es": ["4% de armadura dada a un aliado en línea y a distancia"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Armor Length II": {
+      "id": 28813,
+      "type": "normal",
+      "maxLevel": 6,
+      "stats": [],
+      "effects": {
+        "en": ["8% Armor given to an aligned ally at a distance"],
+        "fr": ["8 % Armure donnée sur un allié en ligne et à distance"],
+        "es": ["8% de armadura dada a un aliado en línea y a distancia"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Armor Length III": {
+      "id": 28920,
+      "type": "normal",
+      "maxLevel": 6,
+      "stats": [],
+      "effects": {
+        "en": ["12% Armor given to an aligned ally at a distance"],
+        "fr": ["12 % Armure donnée sur un allié en ligne et à distance"],
+        "es": ["12% de armadura dada a un aliado en línea y a distancia"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Armor Return II": {
+      "id": 30952,
+      "type": "normal",
+      "maxLevel": 4,
+      "stats": ["ARMOR"],
+      "effects": {
+        "en": ["Regains 5% of max HP as Armor by killing an enemy (2 activations per turn)", "2  Armor"],
+        "fr": ["Regagne 5 % des PV max en Armure en tuant un ennemi (2 activations par tour)", "2 Armure"],
+        "es": ["Recupera 5% de los PdV máx. en armadura al matar a un enemigo (2 activaciones por turno)", "2 Armadura"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Art of Concealment I": {
+      "id": 30737,
+      "type": "normal",
+      "maxLevel": 4,
+      "stats": [],
+      "effects": {
+        "en": ["-6% damage received when the bearer is not in line of sight", "3% damage received when the bearer is in line of sight"],
+        "fr": ["-6 % Dommages reçus lorsque le porteur est hors ligne de vue", "3 % Dommages reçus lorsque le porteur est en ligne de vue"],
+        "es": ["-6% de daños recibidos cuando el portador no está en línea de visión", "3% de daños recibidos cuando el portador está en línea de visión"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Art of Concealment II": {
+      "id": 30738,
+      "type": "normal",
+      "maxLevel": 4,
+      "stats": [],
+      "effects": {
+        "en": ["-12% damage received when the bearer is not in line of sight", "6% damage received when the bearer is in line of sight"],
+        "fr": ["-12 % Dommages reçus lorsque le porteur est hors ligne de vue", "6 % Dommages reçus lorsque le porteur est en ligne de vue"],
+        "es": ["-12% de daños recibidos cuando el portador no está en línea de visión", "6% de daños recibidos cuando el portador está en línea de visión"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Art of Concealment III": {
+      "id": 30739,
+      "type": "normal",
+      "maxLevel": 4,
+      "stats": [],
+      "effects": {
+        "en": ["-18% damage received when the bearer is not in line of sight", "9% damage received when the bearer is in line of sight"],
+        "fr": ["-18 % Dommages reçus lorsque le porteur est hors ligne de vue", "9 % Dommages reçus lorsque le porteur est en ligne de vue"],
+        "es": ["-18% de daños recibidos cuando el portador no está en línea de visión", "9% de daños recibidos cuando el portador está en línea de visión"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Crimson Fury I": {
+      "id": 33405,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Crimson Fury II": {
+      "id": 33406,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Crimson Fury III": {
+      "id": 33407,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Crimson Influence I": {
+      "id": 33402,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Crimson Influence II": {
+      "id": 33403,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Crimson Influence III": {
+      "id": 33404,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Crimson Strength I": {
+      "id": 33401,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Crimson Strength II": {
+      "id": 33400,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Crimson Strength III": {
+      "id": 33399,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Critical Save II": {
+      "id": 32639,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Diagnosis I": {
+      "id": 32636,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Diagnosis II": {
+      "id": 32637,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Diagnosis III": {
+      "id": 32638,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Fire and Flame II": {
+      "id": 33409,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Flee I": {
+      "id": 30964,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Flee II": {
+      "id": 30965,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Flee III": {
+      "id": 30966,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Good Deed": {
+      "id": 27134,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Interposition I": {
+      "id": 30970,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Interposition II": {
+      "id": 30971,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Interposition III": {
+      "id": 30972,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Judgment I": {
+      "id": 32633,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Judgment II": {
+      "id": 32634,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Judgment III": {
+      "id": 32635,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Secondary Embellishment I": {
+      "id": 32627,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Secondary Embellishment II": {
+      "id": 32628,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Secondary Embellishment III": {
+      "id": 32629,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Shell I": {
+      "id": 31660,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Shell II": {
+      "id": 31661,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Shell III": {
+      "id": 31662,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Surge I": {
+      "id": 32630,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Surge II": {
+      "id": 32631,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Surge III": {
+      "id": 32632,
+      "type": "normal",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Absolution": {
+      "id": 32642,
+      "type": "relic",
+      "maxLevel": 1,
+      "stats": ["AP", "MP"],
+      "effects": {
+        "en": ["At start of turn, if there are at least 2 allies in melee:", "1 AP (1 turn)", "1 MP (1 turn)"],
+        "fr": ["En début de tour, si au moins 2 alliés sont en mêlée :", "1 PA (1 tour)", "1 PM (1 tour)"],
+        "es": ["Al inicio del turno, si al menos 2 aliados están en melé:", "1 PA (1 turno)", "1 PM (1 turno)"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Alternation": {
+      "id": 24136,
+      "type": "relic",
+      "maxLevel": 1,
+      "stats": [],
+      "effects": {
+        "en": ["If the bearer only used one element to inflict damage during their turn, they gain +20% Damage inflicted and Heals performed in the other elements.", "If the bearer has only used one element to cause damage during their turn, they gain +20% to their Elemental Mastery in their other elements."],
+        "fr": ["Si le porteur n'a utilisé qu'un élément pour occasionner des dégâts durant son tour, il gagne +20 % Dommages infligés et Soins réalisés dans les autres éléments.", "Si le porteur n'a utilisé qu'un élément pour occasionner des dégâts durant son tour, il gagne +20 % à sa Maîtrise Élémentaire dans ses autres éléments."],
+        "es": ["Si el portador solo ha utilizado un elemento para ocasionar daños en su turno, gana +20% a los daños infligidos y curas realizadas con los otros elementos.", "Si el portador solo ha utilizado un elemento para causar daños durante su turno, gana +20% de dominio elemental en sus otros elementos."]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Alternation II": {
+      "id": 25798,
+      "type": "relic",
+      "maxLevel": 1,
+      "stats": [],
+      "effects": {
+        "en": ["If the bearer inflicts damage in an element, they gain +15% Damage inflicted and Heals performed in the other elements for the next spell.", "Only the first line of damage caused by the spell is taken into account."],
+        "fr": ["Si le porteur inflige des dommages dans un élément, il gagne +15 % Dommages infligés et Soins réalisés dans les autres éléments pour le prochain sort.", "Uniquement la première ligne de dégâts occasionnée par le sort est prise en compte."],
+        "es": ["Si el portador inflige daños con un elemento, gana +15% a los daños infligidos y curas realizadas con los otros elementos en el próximo hechizo.", "Solo se tiene en cuenta la primera línea de daños ocasionados por el hechizo."]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (Nov 2026); the outdated Elemental Mastery wording removed, confirmed in game by the repo owner"
+    },
+    "Ancestral Energy": {
+      "id": 28388,
+      "type": "relic",
+      "maxLevel": 1,
+      "stats": [],
+      "effects": {
+        "en": ["At start of turn, with 6 WP or greater:", "(Max. level: 3)", "The state is lost if the character starts their turn with less than 6 WP"],
+        "fr": ["En début de tour, avec 6 PW ou plus :", "(Niveau max : 3)", "L'état est perdu si le personnage commence son tour avec moins de 6 PW"],
+        "es": ["Al principio del turno, con 6 PW o más:", "(Nivel máximo: 3)", "El estado se pierde si el personaje comienza su turno con menos de 6 PW"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Arrogance": {
+      "id": 31601,
+      "type": "relic",
+      "maxLevel": 1,
+      "stats": [],
+      "effects": {
+        "en": ["-100 Elemental Resistance", "When the bearer inflicts melee damage:", "Steals 25% of damage inflicted"],
+        "fr": ["-100 Résistance Élémentaire", "Lorsque le porteur inflige des dommages en mêlée :", "Vole 25 % des dommages infligés"],
+        "es": ["-100 resistencia elemental", "Cuando el portador inflige daños en melé:", "Roba el 25% de los daños infligidos"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Assimilation": {
+      "id": 29876,
+      "type": "relic",
+      "maxLevel": 1,
+      "stats": ["RES_IN_PERCENT"],
+      "effects": {
+        "en": ["-50 Elemental Resistance", "If the state bearer takes damage from an enemy:", "100 Resistance in the damage element (1 turn)"],
+        "fr": ["-50 Résistance élémentaire", "Si le porteur de l'état subit des dommages d'un ennemi :", "100 Résistance dans l'élément subi (1 tour)"],
+        "es": ["-50 resistencia elemental", "Si el portador del estado sufre daños de un enemigo:", "100 de resistencia en el elemento sufrido (1 turno)"]
+      },
+      "perLevel": {},
+      "source": "sublimation list pages (sublime1/2.json, Nov 2026)"
+    },
+    "Beyond the Barrier": {
+      "id": 31605,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Brazier": {
+      "id": 24138,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Breeze": {
+      "id": 27191,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Calibration": {
+      "id": 31603,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Calibration II": {
+      "id": 31607,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Contact": {
+      "id": 31001,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Directives": {
+      "id": 27192,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Distribution": {
+      "id": 31004,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Ebullience": {
+      "id": 31610,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Excess": {
+      "id": 25799,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Excess II": {
+      "id": 29871,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Face-to-Face": {
+      "id": 31002,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Farsighted": {
+      "id": 31003,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Flame Aura": {
+      "id": 25802,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Guard Up": {
+      "id": 25801,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Gusto": {
+      "id": 31611,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Heartbreaking Blood": {
+      "id": 25800,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Involuntary Heaviness": {
+      "id": 31612,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Last Moment": {
+      "id": 31600,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Light Weapon": {
+      "id": 27195,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Longevity": {
+      "id": 28387,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Lunatic": {
+      "id": 29872,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Lunatic II": {
+      "id": 31608,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Modularity": {
+      "id": 31602,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Natural Poise": {
+      "id": 31609,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Peaceful": {
+      "id": 28390,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Punishment": {
+      "id": 32643,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Rebirth": {
+      "id": 28389,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Robust": {
+      "id": 14186,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Sentinel": {
+      "id": 29875,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Single Block": {
+      "id": 32641,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Single Shared Armor": {
+      "id": 31606,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Single Shared Armor II": {
+      "id": 31737,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Smashell": {
+      "id": 24135,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Sparkle": {
+      "id": 31000,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Stasification": {
+      "id": 27194,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Time Control": {
+      "id": 31738,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Trust": {
+      "id": 24137,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Vehemence": {
+      "id": 31604,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Wakfu Seal": {
+      "id": 32640,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    },
+    "Yeah": {
+      "id": 27193,
+      "type": "relic",
+      "maxLevel": null,
+      "stats": [],
+      "effects": {
+        "en": [],
+        "fr": [],
+        "es": []
+      },
+      "perLevel": {
+        "en": ""
+      },
+      "source": ""
+    }
+  }
+}

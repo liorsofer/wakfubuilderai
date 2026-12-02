@@ -1,0 +1,52 @@
+{
+  "about": "Bonuses that don't come from gear: mount, guild, Haven World. Each one the player switches on adds its stats to every build. Stat names are the builder's (see ACTIONS in app/gamedata.py): mastery_all, res_all, hp, ap, mp, crit, wisdom, prospecting, initiative, lock, dodge, ...",
+  "bonuses": [
+    {
+      "id": "mount",
+      "default": true,
+      "stats": {
+        "mastery_all": 40
+      },
+      "text": {
+        "en": "Mount",
+        "fr": "Monture",
+        "es": "Montura"
+      },
+      "note": "Any mount at max level: +40 Elemental Mastery (0.8 per mount level x 50). Confirmed by the player."
+    },
+    {
+      "id": "guild",
+      "default": true,
+      "stats": {
+        "hp": 55,
+        "res_all": 20,
+        "lock": 20,
+        "dodge": 20,
+        "initiative": 10,
+        "wisdom": 10,
+        "prospecting": 10
+      },
+      "text": {
+        "en": "Guild bonus",
+        "fr": "Bonus de guilde",
+        "es": "Bonus de gremio"
+      },
+      "note": "Permanent bonuses of a level 10 guild with every improvement: HP +5,+5,+5,+10,+10,+10,+10; resistance +5 x4 in all elements; lock and dodge +5 x4; initiative +10; wisdom +5 (lvl 6) +5 (lvl 9); prospecting +5 (lvl 5) +5 (lvl 9). No elemental mastery. From the player."
+    },
+    {
+      "id": "haven_world",
+      "default": false,
+      "stats": {},
+      "text": {
+        "en": "Haven World bonus",
+        "fr": "Bonus de Havre-Monde",
+        "es": "Bonus de Mundo Refugio"
+      },
+      "note": "Permanent stats from Haven World buildings. Values still to fill in."
+    }
+  ],
+  "pets": {
+    "level": 50,
+    "note": "Pets are counted at level 50 (max). Lucky Charms go in the same slot and have fixed stats."
+  }
+}

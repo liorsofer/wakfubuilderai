@@ -1,0 +1,285 @@
+{
+  "class": "Xelor",
+  "wiki": "https://wakfu.wiki.gg/wiki/Xelor",
+  "pageLastEdited": "3 October 2026",
+  "latestVersionOnPage": "1.92",
+  "source": "wakfu.wiki.gg, read 29 Nov 2026. Damage values are min-max (level 1 - max spell level). Not checked in game.",
+  "checkedInGame": false,
+  "spells": [
+    {
+      "name": "Disruption",
+      "element": "fire",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Damage: 3-83, horizontal line; odd hour: vertical line over 5 cells"
+    },
+    {
+      "name": "Suspension",
+      "element": "fire",
+      "level": 7,
+      "cost": "4 AP",
+      "effect": "Damage: 4-131; Stabilized until end of turn. On Dial: stops the hour, Temporal Suspension, +2 AP"
+    },
+    {
+      "name": "Dark Bolt",
+      "element": "fire",
+      "level": 13,
+      "cost": "5 AP",
+      "effect": "Damage: 3-97; rebounds to another enemy 1-2 cells away for 7-181"
+    },
+    {
+      "name": "Hand",
+      "element": "fire",
+      "level": 19,
+      "cost": "4 AP",
+      "effect": "Damage: 4-111; consumes up to 4 AP; refunded on kill"
+    },
+    {
+      "name": "Dust",
+      "element": "fire",
+      "level": 25,
+      "cost": "3 AP",
+      "effect": "Damage: 3-105; +2 min/max range per cast; no line of sight"
+    },
+    {
+      "name": "Hammhour",
+      "element": "water",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Damage: 3-83; 1 AP cheaper each cast; repeats on previous targets"
+    },
+    {
+      "name": "Slow Down",
+      "element": "water",
+      "level": null,
+      "cost": "1 AP, 1 WP",
+      "effect": "Damage: 1-35; target -2 AP; 15 Force of Will (1 turn)"
+    },
+    {
+      "name": "Clock",
+      "element": "water",
+      "level": 9,
+      "cost": "5 AP",
+      "effect": "Damage: 6-182 at end of the target's turn; doubled every 12 WP regained"
+    },
+    {
+      "name": "Sandglass",
+      "element": "water",
+      "level": 15,
+      "cost": "3 AP",
+      "effect": "At start of the target's turn: Damage 4-121 (cross), chains Sandglasses"
+    },
+    {
+      "name": "Desynchronization",
+      "element": "water",
+      "level": 21,
+      "cost": "4 AP",
+      "effect": "Damage: 4-102 (cross), -3 AP. On Dial: hour +6, +2 AP"
+    },
+    {
+      "name": "Tempus Fugit",
+      "element": "air",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Damage: 3-76; teleports the target to the current hour (6 cells)"
+    },
+    {
+      "name": "Underhand",
+      "element": "air",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Damage: 2-60; teleports the target 2 farther; swap +1 AP"
+    },
+    {
+      "name": "Paradox",
+      "element": "air",
+      "level": 11,
+      "cost": "4 AP",
+      "effect": "Damage: 4-102 (cross); teleports targets symmetrically"
+    },
+    {
+      "name": "Symmetry",
+      "element": "air",
+      "level": 17,
+      "cost": "3 AP",
+      "effect": "Damage: 3-76; teleports symmetrically to the target (to the Xelor on odd hours)"
+    },
+    {
+      "name": "Spontaneous Return",
+      "element": "air",
+      "level": 25,
+      "cost": "3 AP",
+      "effect": "Damage: 3-98; cancels the last non-MP movement this turn"
+    },
+    {
+      "name": "Time Theft",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Converts WP cost into AP for 1 turn; conversion grows with use"
+    },
+    {
+      "name": "Dial",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Summons the Dial (40% of HP); current hour gives 50% damage inflicted"
+    },
+    {
+      "name": "Distortion",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "After each spell: 1 direct Light damage per AP or WP; full hour circle +100% (max 400%)"
+    },
+    {
+      "name": "Devotion",
+      "element": "neutral",
+      "level": null,
+      "cost": "4 WP",
+      "effect": "Ally gets max AP of 3 for one turn"
+    },
+    {
+      "name": "Against the Clock",
+      "element": "neutral",
+      "level": 15,
+      "cost": "2 AP",
+      "effect": "At end of the target's turn: back to its start-of-turn cell"
+    },
+    {
+      "name": "Sinistro",
+      "element": "neutral",
+      "level": 30,
+      "cost": "2 AP",
+      "effect": "Summons Sinistro: allies in a 2-cell cross heal 2% missing HP per charge, +1 AP per 5"
+    },
+    {
+      "name": "Cog",
+      "element": "neutral",
+      "level": 45,
+      "cost": "2 AP",
+      "effect": "Summons Cog: Light damage 1-20 per Cog Charge around it at end of turn"
+    },
+    {
+      "name": "Premonition",
+      "element": "neutral",
+      "level": 60,
+      "cost": "3 AP",
+      "effect": "Saves the target's HP and restores it next turn; on empty cell: teleport there next turn"
+    },
+    {
+      "name": "Regulator",
+      "element": "neutral",
+      "level": 90,
+      "cost": "3 WP",
+      "effect": "Summons Regulator: redirects direct damage on other Xelor summons to itself"
+    }
+  ],
+  "passives": [
+    {
+      "name": "Time Mage",
+      "level": null,
+      "effect": "Start of combat: unlocks Dial, Time Theft, Distortion. End of turn: 1 WP + 1 per unspent AP"
+    },
+    {
+      "name": "Timeliness",
+      "level": 10,
+      "effect": "Even hour: elemental spells ignore line of sight, straight line only"
+    },
+    {
+      "name": "Dial Master",
+      "level": 10,
+      "effect": "Completing a Dial circle applies delayed effects instantly"
+    },
+    {
+      "name": "Portent",
+      "level": 15,
+      "effect": "1 WP per AP reduction (once per target); no WP from remaining AP"
+    },
+    {
+      "name": "Tick, Tock",
+      "level": 20,
+      "effect": "Odd turns +20 Force of Will, even turns -20"
+    },
+    {
+      "name": "Tock, Tick",
+      "level": 25,
+      "effect": "Odd turns -20% damage inflicted, even turns +20%"
+    },
+    {
+      "name": "Clockmaking",
+      "level": 30,
+      "effect": "Start of turn: teleports to the current hour; Dial recast 2 turns"
+    },
+    {
+      "name": "Memory",
+      "level": 35,
+      "effect": "+6 WP; -2 max MP at start of fight"
+    },
+    {
+      "name": "Course of Time",
+      "level": 40,
+      "effect": "Each transposition: 1 AP (with Distortion) or 1 WP; Distortion recast 3 turns"
+    },
+    {
+      "name": "Counterclockwise",
+      "level": 45,
+      "effect": "Even turns reverse the hour's rotation"
+    },
+    {
+      "name": "Déjà Vu",
+      "level": 50,
+      "effect": "Odd hour: -25% damage inflicted and 25% health steal"
+    },
+    {
+      "name": "Knowledge of the Past",
+      "level": 55,
+      "effect": "Dial +50% HP, costs 2 extra WP"
+    },
+    {
+      "name": "Violent Omens",
+      "level": 60,
+      "effect": "30% indirect damage inflicted; current hour deals 7 Light damage at turn start"
+    },
+    {
+      "name": "Dark Dimension",
+      "level": 65,
+      "effect": "Current hour grants 30 Force of Will; AP removals only from the current hour"
+    },
+    {
+      "name": "Slowdown of Time",
+      "level": 70,
+      "effect": "Hours on a 6-cell ring; elemental spells only from hour cells with the Dial out"
+    },
+    {
+      "name": "Remanence",
+      "level": 75,
+      "effect": "Summons don't block line of sight; +1 Sinistro and +1 Cog"
+    },
+    {
+      "name": "Specialized Mechanisms",
+      "level": 80,
+      "effect": "Summoning Cog/Sinistro/Dial/Regulator swaps places with it (6 cells)"
+    },
+    {
+      "name": "Momentary Permutation",
+      "level": 85,
+      "effect": "End of turn: swap with the Dial; Dial +100 Elemental Resistance"
+    },
+    {
+      "name": "Combat Mage",
+      "level": 90,
+      "effect": "Melee AP removals become -3% damage inflicted per hit (1 turn, max 30%)"
+    },
+    {
+      "name": "Shriveling",
+      "level": 95,
+      "effect": "Ranged AP removals become 1 Light damage at start of turn"
+    },
+    {
+      "name": "Assimilation",
+      "level": 100,
+      "effect": "-6 max WP; +2 WP on any kill"
+    }
+  ]
+}

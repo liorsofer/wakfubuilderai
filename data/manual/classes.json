@@ -1,0 +1,797 @@
+{
+  "about": "Class rules that affect gear and stats. Written by hand from the wiki: edit freely, no script overwrites this file. Full spell and passive lists are in data/manual/spells/<class>.json.",
+  "source": "https://wakfu.wiki.gg/wiki/Class and each class's own page (pages last edited Oct-Nov 2026)",
+  "checkedInGame": false,
+  "_fields": {
+    "resource": "the class's special resource, as the wiki names it",
+    "startOfCombat": "what the class gets automatically when a fight starts",
+    "statBonuses": "permanent stat changes from the class itself",
+    "buildNotes": "class mechanics that change what gear is worth (crit over 100, mastery conversions...)",
+    "statPassives": "passives that change character stats. Only one passive slot set is active at a time, so these are options, not always-on bonuses",
+    "counts": "number of spells and passives on the wiki page"
+  },
+  "classes": {
+    "bellaphone": {
+      "name": "Bellaphone",
+      "wiki": "https://wakfu.wiki.gg/wiki/Bellaphone",
+      "addedIn": "1.94 (26 Nov 2026)",
+      "wikiStatus": "stub: the page has no spells, passives or stats yet",
+      "resource": null,
+      "elements": null,
+      "startOfCombat": null,
+      "statBonuses": null,
+      "buildNotes": null,
+      "statPassives": [],
+      "counts": null,
+      "spellsFile": "data/manual/spells/bellaphone.json"
+    },
+    "cra": {
+      "name": "Cra",
+      "wiki": "https://wakfu.wiki.gg/wiki/Cra",
+      "resource": "Precision and Sharpening (elemental spells generate them, Precision Shot consumes Precision)",
+      "elements": ["fire", "earth", "air", "light", "neutral"],
+      "startOfCombat": ["Evasive level 30"],
+      "statBonuses": ["+1 Range"],
+      "buildNotes": [],
+      "statPassives": [
+        {
+          "name": "Untouchable Scout",
+          "level": 55,
+          "effect": "20 Force of Will. At start of fight, Dodge is reduced to 0"
+        },
+        {
+          "name": "Lone Shooter",
+          "level": 60,
+          "effect": "When Evasive is level 40 or more: 1 MP, 2 Range"
+        },
+        {
+          "name": "Focal Distance",
+          "level": 75,
+          "effect": "+2 min and max Range for elemental spells"
+        },
+        {
+          "name": "Protective Point",
+          "level": 85,
+          "effect": "At end of turn, if the Cra has Sharpening: 1 Elemental Resistance per level. Consumes Sharpening"
+        }
+      ],
+      "counts": {
+        "spells": 27,
+        "passives": 19
+      },
+      "spellsFile": "data/manual/spells/cra.json"
+    },
+    "ecaflip": {
+      "name": "Ecaflip",
+      "wiki": "https://wakfu.wiki.gg/wiki/Ecaflip",
+      "resource": "WP; Lucky Day boosts critical hit, healing and other effects, gained mainly from tarot cards",
+      "elements": ["fire", "water", "earth", "neutral", "light"],
+      "startOfCombat": ["+20% Critical Hit"],
+      "statBonuses": [],
+      "buildNotes": ["Critical Hit above 100% increases damage inflicted (Lucky Star), so crit past 100 is not wasted for this class"],
+      "statPassives": [
+        {
+          "name": "Winning Streak",
+          "level": 15,
+          "effect": "Each % Critical Hit given increases Lucky Day by 1. Critical Hit gains last only 1 turn"
+        },
+        {
+          "name": "Heads, I win",
+          "level": 65,
+          "effect": "Card played with 100 Lucky Day: heals 20% max HP, 50 Resistance (1 turn), 100% of level as Lock (1 turn). Dodge set to 0 at start of fight"
+        },
+        {
+          "name": "Generous Dice",
+          "level": 70,
+          "effect": "Lucky Star grants heals performed instead of damage"
+        }
+      ],
+      "counts": {
+        "spells": 37,
+        "passives": 20
+      },
+      "spellsFile": "data/manual/spells/ecaflip.json"
+    },
+    "eliotrope": {
+      "name": "Eliotrope",
+      "wiki": "https://wakfu.wiki.gg/wiki/Eliotrope",
+      "resource": "WP; each Portal costs 1 max WP",
+      "elements": ["water", "earth", "air", "neutral"],
+      "startOfCombat": ["Converts 2 Range into 1 MP (max 1)", "Starts in Calm mode"],
+      "statBonuses": [],
+      "buildNotes": ["Range on gear is partly converted to MP at start of combat"],
+      "statPassives": [
+        {
+          "name": "White Dimension",
+          "level": 55,
+          "effect": "At start of turn, fighters adjacent to a Portal: +40% Critical Hit in Calm (1 turn), -40% in Exalted"
+        },
+        {
+          "name": "Meditation",
+          "level": 95,
+          "effect": "Starting a turn in Calm: 1 MP and 50 Elemental Resistance (2 turns); no damage inflicted bonus"
+        }
+      ],
+      "counts": {
+        "spells": 24,
+        "passives": 20
+      },
+      "spellsFile": "data/manual/spells/eliotrope.json"
+    },
+    "eniripsa": {
+      "name": "Eniripsa",
+      "wiki": "https://wakfu.wiki.gg/wiki/Eniripsa",
+      "resource": "WP; Propagator and Grace Bonus",
+      "elements": ["fire", "water", "air", "neutral"],
+      "startOfCombat": [],
+      "statBonuses": [],
+      "buildNotes": ["Against Nature (spell) converts % heals performed into % damage inflicted and Healing Mastery into Elemental Mastery, with -50% extra heals performed"],
+      "statPassives": [
+        {
+          "name": "Vital Climax",
+          "level": 10,
+          "effect": "30% Heals received"
+        },
+        {
+          "name": "Puncture",
+          "level": 15,
+          "effect": "At 80% or more HP: 30% Heals performed; takes 10% of heals performed as damage"
+        },
+        {
+          "name": "Transgression",
+          "level": 55,
+          "effect": "With Against Nature: +75 Elemental Resistance and -2 max Range with elemental spells"
+        },
+        {
+          "name": "Wind Elixir",
+          "level": 65,
+          "effect": "3 Dodge per Propagator level. Lock set to 0 at fight start"
+        },
+        {
+          "name": "All for Me",
+          "level": 85,
+          "effect": "HP bonus: 800% of level"
+        }
+      ],
+      "counts": {
+        "spells": 24,
+        "passives": 19
+      },
+      "spellsFile": "data/manual/spells/eniripsa.json"
+    },
+    "enutrof": {
+      "name": "Enutrof",
+      "wiki": "https://wakfu.wiki.gg/wiki/Enutrof",
+      "resource": "WP; Treasures (from Mines), up to 3 levels",
+      "elements": ["fire", "water", "earth", "neutral"],
+      "startOfCombat": ["A Drheller is summoned automatically"],
+      "statBonuses": [],
+      "buildNotes": ["Drhellzerker form: spells cost MP and elemental spell max range is 3"],
+      "statPassives": [
+        {
+          "name": "Comprehensive Insurance",
+          "level": 10,
+          "effect": "At end of turn: Armor of 8% max HP per Treasures (consumed)"
+        },
+        {
+          "name": "Drhellzertank",
+          "level": 35,
+          "effect": "Beastliness gives 30 Elemental Resistance per level instead of damage inflicted"
+        },
+        {
+          "name": "Asynchronous Swap",
+          "level": 55,
+          "effect": "In Drhellzerker: Melee Mastery is based on Distance Mastery; -2 max Range with elemental spells"
+        },
+        {
+          "name": "Springboard",
+          "level": 60,
+          "effect": "In Drhellzerker: first dodge each turn guaranteed. Dodge reduced to 0 at start of fight"
+        },
+        {
+          "name": "Pince-Nez",
+          "level": 70,
+          "effect": "In Drhellzerker: +2 max Range with elemental spells"
+        },
+        {
+          "name": "Mineral Protection",
+          "level": 80,
+          "effect": "At end of turn on a Mine: 100 Elemental Resistance (1 turn)"
+        }
+      ],
+      "counts": {
+        "spells": 25,
+        "passives": 17
+      },
+      "spellsFile": "data/manual/spells/enutrof.json"
+    },
+    "feca": {
+      "name": "Feca",
+      "wiki": "https://wakfu.wiki.gg/wiki/Feca",
+      "resource": "WP (regenerated through Inner Peace)",
+      "elements": ["fire", "water", "earth", "neutral"],
+      "startOfCombat": [],
+      "statBonuses": [],
+      "buildNotes": [],
+      "statPassives": [
+        {
+          "name": "One for All",
+          "level": 15,
+          "effect": "When a shield is applied: allies +50 Elemental Resistance, the Feca -25 (1 turn)"
+        },
+        {
+          "name": "If You Want Peace, Prepare for War",
+          "level": 25,
+          "effect": "-100% Armor given; 25% damage inflicted"
+        },
+        {
+          "name": "Pacifist Pact",
+          "level": 30,
+          "effect": "Converts Block into Armor given at 1:1"
+        },
+        {
+          "name": "Map Mastery",
+          "level": 35,
+          "effect": "-50% indirect damage inflicted"
+        },
+        {
+          "name": "The Best Defense Is an Attack",
+          "level": 40,
+          "effect": "10% damage inflicted"
+        },
+        {
+          "name": "Combat Armor",
+          "level": 45,
+          "effect": "-100% Armor received; half of damage inflicted on allies becomes Armor"
+        },
+        {
+          "name": "Rocky Skin",
+          "level": 50,
+          "effect": "30% Block"
+        },
+        {
+          "name": "Herd Protector",
+          "level": 90,
+          "effect": "+300 HP per level; -20% damage inflicted"
+        }
+      ],
+      "counts": {
+        "spells": 23,
+        "passives": 18
+      },
+      "spellsFile": "data/manual/spells/feca.json"
+    },
+    "foggernaut": {
+      "name": "Foggernaut",
+      "wiki": "https://wakfu.wiki.gg/wiki/Foggernaut",
+      "resource": "WP and Stasis Points (SP)",
+      "elements": ["fire", "water", "earth"],
+      "startOfCombat": ["Half of WP converted into SP"],
+      "statBonuses": [],
+      "buildNotes": [],
+      "statPassives": [
+        {
+          "name": "Energy Moderator",
+          "level": 10,
+          "effect": "At start of turn at full WP: +1 MP, +30% Armor given, +2 min/max Range (1 turn)"
+        },
+        {
+          "name": "Versatility",
+          "level": 15,
+          "effect": "End of turn, enemy within 3 cells: +50 Resistance, +18 Lock, -10% damage inflicted. Otherwise: +1 Range, +18 Dodge, -50 Elemental Resistance (1 turn)"
+        },
+        {
+          "name": "Patience",
+          "level": 45,
+          "effect": "-2 max WP at start of fight"
+        },
+        {
+          "name": "Light Alloy",
+          "level": 50,
+          "effect": "-1 max MP"
+        },
+        {
+          "name": "Heavy Duty Covering",
+          "level": 60,
+          "effect": "+600% of level as max HP"
+        },
+        {
+          "name": "Serene Conquest",
+          "level": 85,
+          "effect": "50% Block when not in Gunner state"
+        },
+        {
+          "name": "Advanced Mechanics",
+          "level": 95,
+          "effect": "-30% direct damage inflicted"
+        }
+      ],
+      "counts": {
+        "spells": 23,
+        "passives": 20
+      },
+      "spellsFile": "data/manual/spells/foggernaut.json"
+    },
+    "huppermage": {
+      "name": "Huppermage",
+      "wiki": "https://wakfu.wiki.gg/wiki/Huppermage",
+      "resource": "Quadramental Breeze (QB) instead of WP",
+      "elements": ["fire", "water", "earth", "air", "light"],
+      "startOfCombat": [],
+      "statBonuses": [],
+      "buildNotes": ["Uses QB: the WP Major point gives 150 QB instead of 2 WP"],
+      "statPassives": [
+        {
+          "name": "Universality",
+          "level": 30,
+          "effect": "Runes held at end of turn: 15% damage inflicted (Fire), 15% heals performed (Water), 75 Elemental Resistance (Earth), or 2 Range (Air), 1 turn"
+        },
+        {
+          "name": "Soul Development",
+          "level": 65,
+          "effect": "Under Heart of Light: -100 resistance in the Heart's element, +100 in all others; elemental mastery +10% instead of 20%"
+        },
+        {
+          "name": "Soul Initiative",
+          "level": 80,
+          "effect": "If Heart of Light is cast first in a turn: +2 AP; other elemental masteries set to 0"
+        }
+      ],
+      "counts": {
+        "spells": 29,
+        "passives": 18
+      },
+      "spellsFile": "data/manual/spells/huppermage.json"
+    },
+    "iop": {
+      "name": "Iop",
+      "wiki": "https://wakfu.wiki.gg/wiki/Iop",
+      "resource": "Concentration",
+      "elements": ["fire", "earth", "air"],
+      "startOfCombat": [],
+      "statBonuses": ["+1 MP"],
+      "buildNotes": [],
+      "statPassives": [
+        {
+          "name": "Virility",
+          "level": 10,
+          "effect": "HP boost of 300% of level"
+        },
+        {
+          "name": "Pecipitation",
+          "level": 45,
+          "effect": "1 MP per movement spell used, -25 Elemental Resistance per stack (1 turn)"
+        },
+        {
+          "name": "The Iop of Wazemmes",
+          "level": 90,
+          "effect": "-20% Armor received"
+        },
+        {
+          "name": "Fortification",
+          "level": 95,
+          "effect": "On standard at end of turn: converts 50% of critical hits to Block"
+        }
+      ],
+      "counts": {
+        "spells": 25,
+        "passives": 19
+      },
+      "spellsFile": "data/manual/spells/iop.json"
+    },
+    "masqueraider": {
+      "name": "Masqueraider",
+      "wiki": "https://wakfu.wiki.gg/wiki/Masqueraider",
+      "resource": "WP",
+      "elements": ["fire", "water", "air", "neutral"],
+      "startOfCombat": [],
+      "statBonuses": [],
+      "buildNotes": ["Artful Locker / Artful Dodger turn Lock / Dodge on gear into Melee / Distance Mastery"],
+      "statPassives": [
+        {
+          "name": "Fancy Footwork",
+          "level": 10,
+          "effect": "Dodge gain of 200% of level; 1 MP per dodge (max 3 per turn); -50 Elemental Resistance"
+        },
+        {
+          "name": "Artful Locker",
+          "level": 20,
+          "effect": "1 Melee Mastery per 2 Lock (max 200% of level)"
+        },
+        {
+          "name": "Anchor",
+          "level": 40,
+          "effect": "At start of fight: Lock doubled, -1 max MP"
+        },
+        {
+          "name": "Brute",
+          "level": 45,
+          "effect": "25% damage inflicted; -40% Armor received and given"
+        },
+        {
+          "name": "Erosion",
+          "level": 60,
+          "effect": "-25% damage inflicted; spells remove resistance from the direct target"
+        },
+        {
+          "name": "Pirouette",
+          "level": 65,
+          "effect": "25% damage inflicted from the side; -25% from the front"
+        },
+        {
+          "name": "Keep in Contact",
+          "level": 80,
+          "effect": "End of turn adjacent to a fighter: 15% damage inflicted and 75 Elemental Resistance; otherwise -10% damage inflicted"
+        },
+        {
+          "name": "Artful Dodger",
+          "level": 85,
+          "effect": "1 Distance Mastery per 2 Dodge (max 200% of level)"
+        },
+        {
+          "name": "Masked Gaze",
+          "level": 90,
+          "effect": "+1 MP; +1 minimum range for elemental spells"
+        },
+        {
+          "name": "Debuff Pushes",
+          "level": 95,
+          "effect": "-2 Range"
+        }
+      ],
+      "counts": {
+        "spells": 25,
+        "passives": 19
+      },
+      "spellsFile": "data/manual/spells/masqueraider.json"
+    },
+    "osamodas": {
+      "name": "Osamodas",
+      "wiki": "https://wakfu.wiki.gg/wiki/Osamodas",
+      "resource": "WP",
+      "elements": ["fire", "earth", "air"],
+      "startOfCombat": [],
+      "statBonuses": ["+1 WP at end of turn"],
+      "buildNotes": [],
+      "statPassives": [
+        {
+          "name": "Taur Strength",
+          "level": 10,
+          "effect": "+30% single-target damage (transferred to summons); Dodge reduced to 0"
+        },
+        {
+          "name": "Animal Synergy",
+          "level": 10,
+          "effect": "Osamodas -20% damage inflicted; summons +20% damage"
+        },
+        {
+          "name": "Crobak Vision",
+          "level": 15,
+          "effect": "+2 Range"
+        },
+        {
+          "name": "Summoning Warrior",
+          "level": 20,
+          "effect": "+20% damage inflicted; summons damage and heals -20%"
+        },
+        {
+          "name": "Dragonic Power",
+          "level": 30,
+          "effect": "Dragon Form: +25% damage inflicted; -1 WP at end of turn"
+        },
+        {
+          "name": "Animal Devotion",
+          "level": 75,
+          "effect": "-25% damage inflicted and heals performed (transferred to summons)"
+        },
+        {
+          "name": "Animal Sharing",
+          "level": 85,
+          "effect": "Osamodas -100 Elemental Resistance; summons +100"
+        }
+      ],
+      "counts": {
+        "spells": 24,
+        "passives": 17
+      },
+      "spellsFile": "data/manual/spells/osamodas.json"
+    },
+    "ouginak": {
+      "name": "Ouginak",
+      "wiki": "https://wakfu.wiki.gg/wiki/Ouginak",
+      "resource": "Fury",
+      "elements": ["water", "earth", "air"],
+      "startOfCombat": [],
+      "statBonuses": [],
+      "buildNotes": [],
+      "statPassives": [
+        {
+          "name": "Growlight",
+          "level": 15,
+          "effect": "300% of level as Lock; on entering Were-Ouginak, Lock is converted to Dodge"
+        },
+        {
+          "name": "Relentless",
+          "level": 20,
+          "effect": "20 Force of Will; -10% damage inflicted"
+        },
+        {
+          "name": "Canine Energy",
+          "level": 35,
+          "effect": "+3 max WP; -20% damage inflicted in Were-Ouginak"
+        },
+        {
+          "name": "Ardor",
+          "level": 40,
+          "effect": "-1 max MP; +30% melee damage inflicted if the turn ends next to Prey"
+        },
+        {
+          "name": "Raiding",
+          "level": 45,
+          "effect": "-10% damage inflicted; 30% Armor received; 400% of level as HP"
+        },
+        {
+          "name": "Fury",
+          "level": 50,
+          "effect": "-1 max WP"
+        },
+        {
+          "name": "Exhaustion",
+          "level": 55,
+          "effect": "50% indirect damage inflicted; -2 Range"
+        },
+        {
+          "name": "Tailing",
+          "level": 60,
+          "effect": "+20% damage inflicted from behind; +1 MP"
+        },
+        {
+          "name": "Cunning Fang",
+          "level": 80,
+          "effect": "20% Block; on entering Were-Ouginak, Block is converted to Critical Hit"
+        }
+      ],
+      "counts": {
+        "spells": 24,
+        "passives": 19
+      },
+      "spellsFile": "data/manual/spells/ouginak.json"
+    },
+    "pandawa": {
+      "name": "Pandawa",
+      "wiki": "https://wakfu.wiki.gg/wiki/Pandawa",
+      "resource": null,
+      "elements": ["fire", "water", "earth"],
+      "startOfCombat": [],
+      "statBonuses": [],
+      "buildNotes": [],
+      "statPassives": [
+        {
+          "name": "Bambottle",
+          "level": 10,
+          "effect": "While Merry: +200% of level as Dodge, -200% of level as Lock"
+        },
+        {
+          "name": "Cocktail",
+          "level": 25,
+          "effect": "While Merry: 25% heals performed instead of the damage inflicted bonus"
+        },
+        {
+          "name": "Lactic Fermentation",
+          "level": 80,
+          "effect": "End of turn carrying the barrel: 20% of max HP as Armor"
+        }
+      ],
+      "counts": {
+        "spells": 26,
+        "passives": 17
+      },
+      "spellsFile": "data/manual/spells/pandawa.json"
+    },
+    "rogue": {
+      "name": "Rogue",
+      "wiki": "https://wakfu.wiki.gg/wiki/Rogue",
+      "resource": "Powder (starts with 3)",
+      "elements": ["fire", "earth", "air"],
+      "startOfCombat": ["Starts in Escapist mode", "3 Powder"],
+      "statBonuses": [],
+      "buildNotes": [],
+      "statPassives": [
+        {
+          "name": "Fugitive",
+          "level": 25,
+          "effect": "At start of turn, heals 10% of max HP"
+        },
+        {
+          "name": "Reinforced Tunic",
+          "level": 40,
+          "effect": "End of turn: 30 Elemental Resistance per adjacent bomb"
+        },
+        {
+          "name": "Bomber Fan",
+          "level": 45,
+          "effect": "1 AP (1 turn) when a bomb explodes"
+        }
+      ],
+      "counts": {
+        "spells": 25,
+        "passives": 20
+      },
+      "spellsFile": "data/manual/spells/rogue.json"
+    },
+    "sacrier": {
+      "name": "Sacrier",
+      "wiki": "https://wakfu.wiki.gg/wiki/Sacrier",
+      "resource": null,
+      "elements": ["fire", "earth", "air"],
+      "startOfCombat": ["Lock reduced to 0"],
+      "statBonuses": ["400% of level as HP", "Healing resistance increases 2 times more slowly"],
+      "buildNotes": ["Sacrier's Heart swaps Melee and Distance Mastery in Berserk; Transcendence adds Melee Mastery to Dodge or Lock"],
+      "statPassives": [
+        {
+          "name": "Tattooed Blood",
+          "level": 10,
+          "effect": "HP bonus of 800% of level"
+        },
+        {
+          "name": "Mobility",
+          "level": 10,
+          "effect": "Per movement spell (up to 3): +1 max MP and 100% of level as Dodge (1 turn); Lock 0 at start of combat"
+        },
+        {
+          "name": "Placidity",
+          "level": 20,
+          "effect": "-2 max WP"
+        },
+        {
+          "name": "Blood Pact",
+          "level": 25,
+          "effect": "-30% max HP"
+        },
+        {
+          "name": "Transcendence",
+          "level": 35,
+          "effect": "Adds Melee Mastery to Dodge in Berserk, otherwise to Lock; -1 Range"
+        },
+        {
+          "name": "Blood Flow",
+          "level": 55,
+          "effect": "-50% Armor received"
+        },
+        {
+          "name": "Vision",
+          "level": 65,
+          "effect": "+2 Range; -10% ranged damage received"
+        },
+        {
+          "name": "Wakfu Pact",
+          "level": 75,
+          "effect": "HP bonus of 400% of level"
+        },
+        {
+          "name": "Executor",
+          "level": 80,
+          "effect": "+2 Range; -10% melee damage received"
+        },
+        {
+          "name": "Pillar",
+          "level": 90,
+          "effect": "Per adjacent enemy at end of turn: +30 Elemental Resistance and -1 max MP (1 turn)"
+        },
+        {
+          "name": "Sacrier's Heart",
+          "level": 100,
+          "effect": "In Berserk, swaps Melee and Distance Mastery; -2 Range"
+        }
+      ],
+      "counts": {
+        "spells": 29,
+        "passives": 20
+      },
+      "spellsFile": "data/manual/spells/sacrier.json"
+    },
+    "sadida": {
+      "name": "Sadida",
+      "wiki": "https://wakfu.wiki.gg/wiki/Sadida",
+      "resource": "WP",
+      "elements": ["water", "earth", "air"],
+      "startOfCombat": [],
+      "statBonuses": [],
+      "buildNotes": [],
+      "statPassives": [
+        {
+          "name": "Great Chain of Being",
+          "level": 70,
+          "effect": "20 Force of Will"
+        }
+      ],
+      "counts": {
+        "spells": 24,
+        "passives": 20
+      },
+      "spellsFile": "data/manual/spells/sadida.json"
+    },
+    "sram": {
+      "name": "Sram",
+      "wiki": "https://wakfu.wiki.gg/wiki/Sram",
+      "resource": "Weak Point (WP): elemental spells generate it, ultimate spells consume it in steps of 50",
+      "elements": ["fire", "water", "air", "neutral"],
+      "startOfCombat": ["+20% Critical Hit", "50 Weak Point"],
+      "statBonuses": [],
+      "buildNotes": ["With the +20% start-of-combat crit, the base 3% and up to 20% from Fortune points, gear needs about 57% crit to reach 100%", "Deals 50% more damage to isolated enemies or enemies next to the Double"],
+      "statPassives": [
+        {
+          "name": "Murderer",
+          "level": 10,
+          "effect": "On kill: regains 1 AP, 1 MP, 1 WP and 20% max HP (no WP gain)"
+        },
+        {
+          "name": "Quantum Location",
+          "level": 50,
+          "effect": "Rear Mastery becomes Melee Mastery; targets always count as facing the Sram"
+        },
+        {
+          "name": "Brutal Assault",
+          "level": 100,
+          "effect": "Spells costing 4+ AP lose WP generation and deal 5% extra damage per AP (not Execution or Trauma)"
+        }
+      ],
+      "counts": {
+        "spells": 27,
+        "passives": 15
+      },
+      "spellsFile": "data/manual/spells/sram.json"
+    },
+    "xelor": {
+      "name": "Xelor",
+      "wiki": "https://wakfu.wiki.gg/wiki/Xelor",
+      "resource": "WP",
+      "elements": ["fire", "water", "air", "neutral"],
+      "startOfCombat": [],
+      "statBonuses": [],
+      "buildNotes": [],
+      "statPassives": [
+        {
+          "name": "Tick, Tock",
+          "level": 20,
+          "effect": "+20 Force of Will on odd turns, -20 on even turns"
+        },
+        {
+          "name": "Tock, Tick",
+          "level": 25,
+          "effect": "+20% damage inflicted on even turns, -20% on odd turns"
+        },
+        {
+          "name": "Memory",
+          "level": 35,
+          "effect": "+6 WP at start of fight; -2 max MP"
+        },
+        {
+          "name": "Déjà Vu",
+          "level": 50,
+          "effect": "When the current hour is odd: -25% damage inflicted and 25% health steal"
+        },
+        {
+          "name": "Violent Omens",
+          "level": 60,
+          "effect": "30% indirect damage inflicted"
+        },
+        {
+          "name": "Dark Dimension",
+          "level": 65,
+          "effect": "+30 Force of Will"
+        },
+        {
+          "name": "Assimilation",
+          "level": 100,
+          "effect": "-6 max WP; regenerates 2 WP on kill"
+        }
+      ],
+      "counts": {
+        "spells": 24,
+        "passives": 21
+      },
+      "spellsFile": "data/manual/spells/xelor.json"
+    }
+  }
+}

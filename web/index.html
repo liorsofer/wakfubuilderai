@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Wakfu AI Builder</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%234ff0de'/%3E%3Ccircle cx='12' cy='12' r='4' fill='%23c9fff8'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css?v=44">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">Wakfu AI Builder</span>
+      <span class="brand-version" id="gameVersion"></span>
+    </div>
+    <div class="topbar-right">
+      <span class="ai-chip" id="aiChip"></span>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button data-lang="en" aria-pressed="true">EN</button>
+        <button data-lang="fr" aria-pressed="false">FR</button>
+        <button data-lang="es" aria-pressed="false">ES</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <!-- Character -->
+    <aside class="panel character" aria-labelledby="charTitle">
+      <h2 id="charTitle" data-i18n="character">Character</h2>
+
+      <div class="field">
+        <span class="field-label" data-i18n="class">Class</span>
+        <div class="class-picker" id="classGrid"></div>
+        <p class="class-note" id="classNote"></p>
+      </div>
+
+      <div class="field">
+        <label class="field-label" for="levelInput" data-i18n="level">Level</label>
+        <div class="level-row">
+          <input type="range" id="levelRange" min="1" max="245" value="200" aria-label="Level">
+          <input type="number" id="levelInput" min="1" max="245" value="200">
+        </div>
+        <div class="points" id="pointsRow"></div>
+      </div>
+
+      <div class="field">
+        <span class="field-label" data-i18n="elements">Elements</span>
+        <div class="element-row" id="elementRow"></div>
+        <div class="toggle-row count-row" id="elementCount" role="group"></div>
+      </div>
+
+      <div class="field">
+        <span class="field-label"><span data-i18n="secondary">Secondary masteries</span>
+          <span class="info-tip" tabindex="0" role="img" data-i18n-tip="secondaryHint" aria-label="">i</span></span>
+        <div class="toggle-row" id="secondaryRow" role="group"></div>
+      </div>
+
+      <div class="field">
+        <span class="field-label" data-i18n="goals">Goals</span>
+        <div class="goals" id="goals"></div>
+      </div>
+
+      <div class="field">
+        <label class="field-label" for="epicSelect" data-i18n="epicSub">Epic sublimation</label>
+        <select id="epicSelect"></select>
+        <label class="field-label" for="relicSelect" data-i18n="relicSub">Relic sublimation</label>
+        <select id="relicSelect"></select>
+      </div>
+
+      <div class="field extras" id="extras"></div>
+      <div class="field pins" id="pins" hidden></div>
+
+      <button class="primary" id="solveBtn" data-i18n="findGear">Find the best gear</button>
+    </aside>
+
+    <!-- Prompt + build -->
+    <section class="center">
+      <form class="portal" id="promptForm">
+        <label for="promptInput" class="portal-label" data-i18n="promptLabel">Describe the build you want</label>
+        <div class="portal-row">
+          <textarea id="promptInput" rows="2"></textarea>
+          <button type="submit" class="primary" id="promptBtn" data-i18n="buildIt">Build it</button>
+        </div>
+        <div class="understood" id="understood" aria-live="polite"></div>
+      </form>
+
+      <div class="question" id="question" role="region" aria-live="polite" hidden></div>
+
+      <div class="status" id="status" aria-live="polite"></div>
+
+      <div class="doll" id="doll"></div>
+
+      <div class="tradeoffs" id="tradeoffs" hidden></div>
+    </section>
+
+    <!-- Stats -->
+    <aside class="panel stats" aria-labelledby="statsTitle">
+      <h2 id="statsTitle" data-i18n="stats">Stats</h2>
+      <div id="statsBody" class="stats-body"></div>
+    </aside>
+  </main>
+
+  <section class="guide" id="guide" aria-live="polite" hidden></section>
+
+  <section class="library">
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-tab="items" data-i18n="items">Items</button>
+      <button role="tab" aria-selected="false" data-tab="subs" data-i18n="sublimations">Sublimations</button>
+      <button role="tab" aria-selected="false" data-tab="class" data-i18n="spells">Class spells</button>
+      <button role="tab" aria-selected="false" data-tab="rules" data-i18n="rules">Rules</button>
+    </div>
+    <div class="tab-panel" id="tab-items"></div>
+    <div class="tab-panel" id="tab-subs" hidden></div>
+    <div class="tab-panel" id="tab-class" hidden></div>
+    <div class="tab-panel" id="tab-rules" hidden></div>
+  </section>
+
+  <dialog id="itemDialog" class="item-dialog"></dialog>
+
+  <script src="/static/app.js?v=44"></script>
+</body>
+</html>

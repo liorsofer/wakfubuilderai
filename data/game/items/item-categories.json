@@ -1,0 +1,562 @@
+[
+  {
+    "id": 101,
+    "equipmentPositions": ["FIRST_WEAPON"],
+    "equipmentDisabledPositions": ["SECOND_WEAPON"],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 103,
+    "equipmentPositions": ["LEFT_HAND", "RIGHT_HAND"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 108,
+    "equipmentPositions": ["FIRST_WEAPON"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 110,
+    "equipmentPositions": ["FIRST_WEAPON"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 111,
+    "equipmentPositions": ["FIRST_WEAPON"],
+    "equipmentDisabledPositions": ["SECOND_WEAPON"],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 112,
+    "equipmentPositions": ["SECOND_WEAPON"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 113,
+    "equipmentPositions": ["FIRST_WEAPON"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 114,
+    "equipmentPositions": ["FIRST_WEAPON"],
+    "equipmentDisabledPositions": ["SECOND_WEAPON"],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 115,
+    "equipmentPositions": ["FIRST_WEAPON"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 117,
+    "equipmentPositions": ["FIRST_WEAPON"],
+    "equipmentDisabledPositions": ["SECOND_WEAPON"],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 119,
+    "equipmentPositions": ["LEGS"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 120,
+    "equipmentPositions": ["NECK"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 132,
+    "equipmentPositions": ["BACK"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 133,
+    "equipmentPositions": ["BELT"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 134,
+    "equipmentPositions": ["HEAD"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 136,
+    "equipmentPositions": ["CHEST"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 138,
+    "equipmentPositions": ["SHOULDERS"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 189,
+    "equipmentPositions": ["SECOND_WEAPON"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 218,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 223,
+    "equipmentPositions": ["FIRST_WEAPON"],
+    "equipmentDisabledPositions": ["SECOND_WEAPON"],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 253,
+    "equipmentPositions": ["FIRST_WEAPON"],
+    "equipmentDisabledPositions": ["SECOND_WEAPON"],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 254,
+    "equipmentPositions": ["FIRST_WEAPON"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 281,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 282,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 294,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 296,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 306,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 308,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 309,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 313,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 317,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 327,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 393,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 415,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 419,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 447,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 449,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 463,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 514,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 515,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 531,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 537,
+    "equipmentPositions": ["ACCESSORY"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 546,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 551,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 566,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 567,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 568,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 569,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 570,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 571,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 574,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 575,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 576,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 577,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 578,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 604,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 630,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 631,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 646,
+    "equipmentPositions": ["ACCESSORY"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 652,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 687,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 701,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 702,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 719,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 738,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 739,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 745,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 746,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 747,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 751,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 809,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 811,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 812,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 822,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 827,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 840,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 851,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 852,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 853,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 854,
+    "equipmentPositions": [],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  }
+]

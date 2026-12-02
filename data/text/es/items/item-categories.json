@@ -1,0 +1,294 @@
+{
+  "101": {
+    "name": "Hacha (Dos manos)",
+    "namePlural": "Hachas (Dos manos)"
+  },
+  "103": {
+    "name": "Anillo",
+    "namePlural": "Anillos"
+  },
+  "108": {
+    "name": "Varita (Una mano)",
+    "namePlural": "Varitas (Una mano)"
+  },
+  "110": {
+    "name": "Espada (Una mano)",
+    "namePlural": "Espadas (Una mano)"
+  },
+  "111": {
+    "name": "Pala (Dos manos)",
+    "namePlural": "Palas (Dos manos)"
+  },
+  "112": {
+    "name": "Daga (Segunda mano)",
+    "namePlural": "Dagas (Segunda mano)"
+  },
+  "113": {
+    "name": "Bastón (Una mano)",
+    "namePlural": "Bastones (Una mano)"
+  },
+  "114": {
+    "name": "Martillo (Dos manos)",
+    "namePlural": "Martillos (Dos manos)"
+  },
+  "115": {
+    "name": "Aguja (Una mano)",
+    "namePlural": "Agujas (Una mano)"
+  },
+  "117": {
+    "name": "Arco (Dos manos)",
+    "namePlural": "Arcos (Dos manos)"
+  },
+  "119": {
+    "name": "Botas"
+  },
+  "120": {
+    "name": "Amuleto",
+    "namePlural": "Amuletos"
+  },
+  "132": {
+    "name": "Capa",
+    "namePlural": "Capas"
+  },
+  "133": {
+    "name": "Cinturón",
+    "namePlural": "Cinturones"
+  },
+  "134": {
+    "name": "Casco",
+    "namePlural": "Cascos"
+  },
+  "136": {
+    "name": "Coraza",
+    "namePlural": "Corazas"
+  },
+  "138": {
+    "name": "Hombreras"
+  },
+  "189": {
+    "name": "Escudo (Segunda mano)",
+    "namePlural": "Escudos (Segunda mano)"
+  },
+  "218": {
+    "name": "Bolsa",
+    "namePlural": "Bolsas"
+  },
+  "223": {
+    "name": "Espada (Dos manos)",
+    "namePlural": "Espadas (Dos manos)"
+  },
+  "253": {
+    "name": "Bastón (Dos manos)",
+    "namePlural": "Bastones (Dos manos)"
+  },
+  "254": {
+    "name": "Carta (Una mano)",
+    "namePlural": "Cartas (Una mano)"
+  },
+  "281": {
+    "name": "Cosecha de minero",
+    "namePlural": "Cosechas de minero"
+  },
+  "282": {
+    "name": "Cosecha de peletero",
+    "namePlural": "Cosechas de peletero"
+  },
+  "294": {
+    "name": "Merkagema",
+    "namePlural": "Merkagemas"
+  },
+  "296": {
+    "name": "Vitrinas"
+  },
+  "306": {
+    "name": "Cosecha de leñador",
+    "namePlural": "Cosechas de leñador"
+  },
+  "308": {
+    "name": "Cosecha de pescador",
+    "namePlural": "Cosechas de pescador"
+  },
+  "309": {
+    "name": "Cosecha de campesino",
+    "namePlural": "Cosechas de campesino"
+  },
+  "313": {
+    "name": "Cosecha de herbolario",
+    "namePlural": "Cosechas de herbolario"
+  },
+  "317": {
+    "name": "Llave",
+    "namePlural": "Llaves"
+  },
+  "327": {
+    "name": "Elaboraciones del leñador"
+  },
+  "393": {
+    "name": "Elaboraciones del campesino"
+  },
+  "415": {
+    "name": "Mobiliario del merkasako"
+  },
+  "419": {
+    "name": "Simiente",
+    "namePlural": "Simientes"
+  },
+  "447": {
+    "name": "Talleres de artesanía"
+  },
+  "449": {
+    "name": "Decoración de sala mercante",
+    "namePlural": "Decoraciones de sala mercante"
+  },
+  "463": {
+    "name": "Elaboraciones del herbolario"
+  },
+  "514": {
+    "name": "Minerales refinados"
+  },
+  "515": {
+    "name": "Decoración de sala del jardín",
+    "namePlural": "Decoraciones de sala del jardín"
+  },
+  "531": {
+    "name": "Recurso de monstruos",
+    "namePlural": "Recursos de monstruos"
+  },
+  "537": {
+    "name": "Herramienta",
+    "namePlural": "Herramientas"
+  },
+  "546": {
+    "name": "Decoración de merkasako",
+    "namePlural": "Decoraciones de merkasako"
+  },
+  "551": {
+    "name": "Objeto de misión",
+    "namePlural": "Objetos de misión"
+  },
+  "566": {
+    "name": "Decoración de merkasako",
+    "namePlural": "Decoraciones de merkasako"
+  },
+  "567": {
+    "name": "Elaboraciones del pescador"
+  },
+  "568": {
+    "name": "Elaboraciones del peletero"
+  },
+  "569": {
+    "name": "Componente de cocinero",
+    "namePlural": "Componentes de cocinero"
+  },
+  "570": {
+    "name": "Componente de sastre",
+    "namePlural": "Componentes de sastre"
+  },
+  "571": {
+    "name": "Componente de maestro de armas",
+    "namePlural": "Componentes de maestro de armas"
+  },
+  "574": {
+    "name": "Componente de marroquinero",
+    "namePlural": "Componentes de marroquinero"
+  },
+  "575": {
+    "name": "Componente de armero",
+    "namePlural": "Componentes de armero"
+  },
+  "576": {
+    "name": "Componente de joyero",
+    "namePlural": "Componentes de joyero"
+  },
+  "577": {
+    "name": "Componente de panadero",
+    "namePlural": "Componentes de panadero"
+  },
+  "578": {
+    "name": "Componente de ebanista",
+    "namePlural": "Componentes de ebanista"
+  },
+  "604": {
+    "name": "Set",
+    "namePlural": "Sets"
+  },
+  "630": {
+    "name": "Teletransportación"
+  },
+  "631": {
+    "name": "Boost de oficio"
+  },
+  "646": {
+    "name": "Emblema",
+    "namePlural": "Emblemas"
+  },
+  "652": {
+    "name": "Merkamundo"
+  },
+  "687": {
+    "name": "Fragmento de reliquia",
+    "namePlural": "Fragmentos de reliquias"
+  },
+  "701": {
+    "name": "Decoración de merkasako",
+    "namePlural": "Decoraciones de merkasako"
+  },
+  "702": {
+    "name": "Decoración de merkasako",
+    "namePlural": "Decoraciones de merkasako"
+  },
+  "719": {
+    "name": "Receta",
+    "namePlural": "Recetas"
+  },
+  "738": {
+    "name": "Transformación",
+    "namePlural": "Transformaciones"
+  },
+  "739": {
+    "name": "Superglús",
+    "namePlural": "Supergluses"
+  },
+  "745": {
+    "name": "Comida"
+  },
+  "746": {
+    "name": "Consumible"
+  },
+  "747": {
+    "name": "Consumible"
+  },
+  "809": {
+    "name": "Cosecha variada",
+    "namePlural": "Cosechas variadas"
+  },
+  "811": {
+    "name": "Encantamiento"
+  },
+  "812": {
+    "name": "Pergamino de sublimación",
+    "namePlural": "Pergaminos de sublimación"
+  },
+  "822": {
+    "name": "Recurso vario",
+    "namePlural": "Recursos varios"
+  },
+  "827": {
+    "name": "Apariencia de mascota",
+    "namePlural": "Apariencias de mascota"
+  },
+  "851": {
+    "name": "Refinado de cría"
+  },
+  "852": {
+    "name": "Recurso de cría",
+    "namePlural": "Recursos de cría"
+  },
+  "853": {
+    "name": "Edificios de merkacercado"
+  },
+  "854": {
+    "name": "Archisfera",
+    "namePlural": "Archisferas"
+  }
+}

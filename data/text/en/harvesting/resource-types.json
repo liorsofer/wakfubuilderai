@@ -1,0 +1,23 @@
+{
+  "1": {
+    "name": "Trees"
+  },
+  "2": {
+    "name": "Crops"
+  },
+  "7": {
+    "name": "Ores"
+  },
+  "10": {
+    "name": "Wild Plants"
+  },
+  "16": {
+    "name": "Monster Sprouts"
+  },
+  "20": {
+    "name": "Fish"
+  },
+  "26": {
+    "name": "Haven Paddock Resources"
+  }
+}

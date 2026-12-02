@@ -1,0 +1,20 @@
+{
+  "about": "Items that exist in Ankama's data but not in the game. The build scripts skip them, and the builder must never suggest them. Add more as you find them.",
+  "items": [
+    {
+      "id": 29004,
+      "name": "Abandon I",
+      "reason": "Not in the game (only Abandon II exists). Confirmed by the repo owner."
+    },
+    {
+      "id": 29006,
+      "name": "Abandon III",
+      "reason": "Not in the game (only Abandon II exists). Confirmed by the repo owner."
+    },
+    {
+      "id": 28892,
+      "name": "Tolerance III",
+      "reason": "Not in the game (only Tolerance I and II exist). Confirmed by the repo owner."
+    }
+  ]
+}

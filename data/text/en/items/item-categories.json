@@ -1,0 +1,294 @@
+{
+  "101": {
+    "name": "Axe (Two-handed)",
+    "namePlural": "Axes (Two-handed)"
+  },
+  "103": {
+    "name": "Ring",
+    "namePlural": "Rings"
+  },
+  "108": {
+    "name": "Wand (One-handed)",
+    "namePlural": "Wands (One-handed)"
+  },
+  "110": {
+    "name": "Sword (One-handed)",
+    "namePlural": "Swords (One-handed)"
+  },
+  "111": {
+    "name": "Shovel (Two-handed)",
+    "namePlural": "Shovels (Two-handed)"
+  },
+  "112": {
+    "name": "Dagger (Second hand)",
+    "namePlural": "Daggers (Second hand)"
+  },
+  "113": {
+    "name": "Staff (One-handed)",
+    "namePlural": "Staffs (One-handed)"
+  },
+  "114": {
+    "name": "Hammer (Two-handed)",
+    "namePlural": "Hammers (Two-handed)"
+  },
+  "115": {
+    "name": "Needle (One-handed)",
+    "namePlural": "Needles (One-handed)"
+  },
+  "117": {
+    "name": "Bow (Two-handed)",
+    "namePlural": "Bows (Two-handed)"
+  },
+  "119": {
+    "name": "Boots"
+  },
+  "120": {
+    "name": "Amulet",
+    "namePlural": "Amulets"
+  },
+  "132": {
+    "name": "Cloak",
+    "namePlural": "Cloaks"
+  },
+  "133": {
+    "name": "Belt",
+    "namePlural": "Belts"
+  },
+  "134": {
+    "name": "Helmet",
+    "namePlural": "Helmets"
+  },
+  "136": {
+    "name": "Breastplate",
+    "namePlural": "Breastplates"
+  },
+  "138": {
+    "name": "Epaulettes"
+  },
+  "189": {
+    "name": "Shield (Second hand)",
+    "namePlural": "Shields (Second hand)"
+  },
+  "218": {
+    "name": "Bag",
+    "namePlural": "Bags"
+  },
+  "223": {
+    "name": "Sword (Two-handed)",
+    "namePlural": "Swords (Two-handed)"
+  },
+  "253": {
+    "name": "Staff (Two-handed)",
+    "namePlural": "Staffs (Two-handed)"
+  },
+  "254": {
+    "name": "Card (One-handed)",
+    "namePlural": "Cards (One-handed)"
+  },
+  "281": {
+    "name": "Miner's Harvest",
+    "namePlural": "Miner's Harvests"
+  },
+  "282": {
+    "name": "Trapper's Harvest",
+    "namePlural": "Trapper's Harvests"
+  },
+  "294": {
+    "name": "Haven Gem",
+    "namePlural": "Haven Gems"
+  },
+  "296": {
+    "name": "Display Windows"
+  },
+  "306": {
+    "name": "Lumberjack's Harvest",
+    "namePlural": "Lumberjack's Harvests"
+  },
+  "308": {
+    "name": "Fisherman's Harvest",
+    "namePlural": "Fisherman's Harvests"
+  },
+  "309": {
+    "name": "Farmer's Harvest",
+    "namePlural": "Farmer's Harvests"
+  },
+  "313": {
+    "name": "Herbalist's Harvest",
+    "namePlural": "Herbalist's Harvests"
+  },
+  "317": {
+    "name": "Key",
+    "namePlural": "Keys"
+  },
+  "327": {
+    "name": "Lumberjack's Refinements"
+  },
+  "393": {
+    "name": "Farmer's Refinements"
+  },
+  "415": {
+    "name": "Haven Bag Furniture"
+  },
+  "419": {
+    "name": "Seed",
+    "namePlural": "Seeds"
+  },
+  "447": {
+    "name": "Crafting Workshops"
+  },
+  "449": {
+    "name": "Trade Room Decoration",
+    "namePlural": "Trade Room Decorations"
+  },
+  "463": {
+    "name": "Herbalist's Refinements"
+  },
+  "514": {
+    "name": "Miner's Refinements"
+  },
+  "515": {
+    "name": "Garden Room Decoration",
+    "namePlural": "Garden Room Decorations"
+  },
+  "531": {
+    "name": "Monster Resource",
+    "namePlural": "Monster Resources"
+  },
+  "537": {
+    "name": "Tool",
+    "namePlural": "Tools"
+  },
+  "546": {
+    "name": "Haven Bag Decoration",
+    "namePlural": "Haven Bag Decorations"
+  },
+  "551": {
+    "name": "Quest Item",
+    "namePlural": "Quest Items"
+  },
+  "566": {
+    "name": "Haven Bag Decoration",
+    "namePlural": "Haven Bag Decorations"
+  },
+  "567": {
+    "name": "Fisherman's Refinements"
+  },
+  "568": {
+    "name": "Trapper's Refinements"
+  },
+  "569": {
+    "name": "Chef Component",
+    "namePlural": "Chef Components"
+  },
+  "570": {
+    "name": "Tailor Component",
+    "namePlural": "Tailor Components"
+  },
+  "571": {
+    "name": "Weapons Master Component",
+    "namePlural": "Weapons Master Components"
+  },
+  "574": {
+    "name": "Leather Dealer Component",
+    "namePlural": "Leather Dealer Components"
+  },
+  "575": {
+    "name": "Armorer Component",
+    "namePlural": "Armorer Components"
+  },
+  "576": {
+    "name": "Jeweler Component",
+    "namePlural": "Jeweler Components"
+  },
+  "577": {
+    "name": "Baker Component",
+    "namePlural": "Baker Components"
+  },
+  "578": {
+    "name": "Handyman Component",
+    "namePlural": "Handyman Components"
+  },
+  "604": {
+    "name": "Set",
+    "namePlural": "Sets"
+  },
+  "630": {
+    "name": "Teleportation"
+  },
+  "631": {
+    "name": "Profession boost"
+  },
+  "646": {
+    "name": "Emblem",
+    "namePlural": "Emblems"
+  },
+  "652": {
+    "name": "Haven World"
+  },
+  "687": {
+    "name": "Relic Fragment",
+    "namePlural": "Relic Fragments"
+  },
+  "701": {
+    "name": "Haven Bag Decoration",
+    "namePlural": "Haven Bag Decorations"
+  },
+  "702": {
+    "name": "Haven Bag Decoration",
+    "namePlural": "Haven Bag Decorations"
+  },
+  "719": {
+    "name": "Recipe",
+    "namePlural": "Recipes"
+  },
+  "738": {
+    "name": "Transformation",
+    "namePlural": "Transformations"
+  },
+  "739": {
+    "name": "Souper-Glou",
+    "namePlural": "Souper-Glous"
+  },
+  "745": {
+    "name": "Food"
+  },
+  "746": {
+    "name": "Consumable"
+  },
+  "747": {
+    "name": "Consumable"
+  },
+  "809": {
+    "name": "Miscellaneous Harvest",
+    "namePlural": "Miscellaneous Harvests"
+  },
+  "811": {
+    "name": "Enchantment"
+  },
+  "812": {
+    "name": "Sublimation Scroll",
+    "namePlural": "Sublimation Scrolls"
+  },
+  "822": {
+    "name": "Miscellaneous Resource",
+    "namePlural": "Miscellaneous Resources"
+  },
+  "827": {
+    "name": "Pet Skin",
+    "namePlural": "Pet Skins"
+  },
+  "851": {
+    "name": "Ranching Refinement"
+  },
+  "852": {
+    "name": "Ranching Resource",
+    "namePlural": "Ranching Resources"
+  },
+  "853": {
+    "name": "Haven Paddock Buildings"
+  },
+  "854": {
+    "name": "Archisphere",
+    "namePlural": "Archispheres"
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "class": "Cra",
+  "wiki": "https://wakfu.wiki.gg/wiki/Cra",
+  "pageLastEdited": "3 October 2026",
+  "latestVersionOnPage": "1.93",
+  "source": "wakfu.wiki.gg, read 29 Nov 2026. Damage values are min-max (level 1 - max spell level). Not checked in game.",
+  "checkedInGame": false,
+  "spells": [
+    {
+      "name": "Fulminating Arrow",
+      "element": "fire",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Damage: 3-98. Precision Shot: Damage: 4-131, consumes 45 Precision. Generates 30 Sharpening and Precision"
+    },
+    {
+      "name": "Burning Arrow",
+      "element": "fire",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Damage: 2-60 (size 1 cross); on summons 4-121. Precision Shot: 6-182 on summons, consumes 30 Precision. Generates 20 Sharpening and Precision"
+    },
+    {
+      "name": "Flaming Arrow",
+      "element": "fire",
+      "level": 9,
+      "cost": "4 AP",
+      "effect": "5-cell vertical line: Damage: 4-121; Scalded (Lvl 3). Precision Shot: Scalded (Lvl 5), consumes 60 Precision. Generates 40 Sharpening and Precision"
+    },
+    {
+      "name": "Blazing Arrow",
+      "element": "fire",
+      "level": 15,
+      "cost": "2 AP",
+      "effect": "Steals 1 MP. Damage: 2-60. Precision Shot: steals 2 MP, consumes 30 Precision. Generates 20 Sharpening and Precision"
+    },
+    {
+      "name": "Explosive Arrow",
+      "element": "fire",
+      "level": 21,
+      "cost": "5 AP, 1 WP",
+      "effect": "Damage: 5-139 (size 2 circle). Precision Shot: 7-195, consumes 80 Precision. Generates 60 Sharpening and Precision"
+    },
+    {
+      "name": "Lashing Arrow",
+      "element": "earth",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Damage: 3-76. -3 MP. Precision Shot: -5 MP, consumes 45 Precision. Generates 30 Sharpening and Precision"
+    },
+    {
+      "name": "Raining Arrows",
+      "element": "earth",
+      "level": null,
+      "cost": "4 AP",
+      "effect": "Damage: 4-141. Next turn: replicated on the same cell at 75% damage. Precision Shot: replicated 2 times, consumes 60 Precision. Generates 40 Sharpening and Precision"
+    },
+    {
+      "name": "Riddling Arrow",
+      "element": "earth",
+      "level": 11,
+      "cost": "3 AP, 1 WP",
+      "effect": "Damage: 3-105; Riddled (Lvl 1-13): 1-13 direct damage each time 15 Precision is consumed. Precision Shot: Riddled (Lvl 1-25), consumes 60 Precision. Generates 40 Sharpening and Precision"
+    },
+    {
+      "name": "Piercing Arrow",
+      "element": "earth",
+      "level": 17,
+      "cost": "5 AP",
+      "effect": "Damage: 5-139. 2 rebounds in 3-cell circle: 6-167, then 7-195. Precision Shot: +2 rebounds, 8-223, consumes 75 Precision. Generates 50 Sharpening and Precision"
+    },
+    {
+      "name": "Destructive Arrow",
+      "element": "earth",
+      "level": 23,
+      "cost": "6 AP, 1 WP",
+      "effect": "Damage: 10-295. Precision Shot: 11-353, consumes 105 Precision. Generates 70 Sharpening and Precision"
+    },
+    {
+      "name": "Homing Arrow",
+      "element": "air",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Damage: 2-55. Very long range. Precision Shot: no line of sight needed, consumes 30 Precision. Generates 20 Sharpening and Precision"
+    },
+    {
+      "name": "Retreat Arrow",
+      "element": "air",
+      "level": 7,
+      "cost": "3 AP, 1 WP",
+      "effect": "Damage: 4-121. Pushes back 3 cells. Precision Shot: pushes 6 cells, consumes 60 Precision. Generates 40 Sharpening and Precision"
+    },
+    {
+      "name": "Storm Arrow",
+      "element": "air",
+      "level": 13,
+      "cost": "3 AP",
+      "effect": "Damage: 3-91 (cone). Precision Shot: 4-121, consumes 45 Precision. Generates 30 Sharpening and Precision"
+    },
+    {
+      "name": "Plaguing Arrow",
+      "element": "air",
+      "level": 19,
+      "cost": "4 AP",
+      "effect": "Damage: 4-111. Plaguing Arrow (+50 Lvl): +50% damage on the next Plaguing Arrow, max 100%. No line of sight. Precision Shot: penetrates Armor, consumes 45 Precision. Generates 40 Sharpening and Precision"
+    },
+    {
+      "name": "Static Arrow",
+      "element": "air",
+      "level": 25,
+      "cost": "5 AP, 1 WP",
+      "effect": "Damage: 6-182. If the Cra hasn't moved with MP: +2-60 Air. Precision Shot: +4-121 Air, consumes 90 Precision. Generates 40 Sharpening and Precision"
+    },
+    {
+      "name": "Luminous Arrow",
+      "element": "light",
+      "level": 75,
+      "cost": "1 AP",
+      "effect": "Enemy: Light Damage 2-65. Applies Transparent for the Cra's turn. On kill: Precision (30 lvl) and Sharpening (30 lvl)"
+    },
+    {
+      "name": "Alignment Beacon",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Places an Alignment Beacon (max 2/turn), triggered by arrows: 1-10 extra direct damage per AP/MP/WP of the spell, size 4 cross"
+    },
+    {
+      "name": "Beagon",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 AP",
+      "effect": "Removes the Beacon. Caster: Sharpening (+40 Lvl) and Precision (+40 Lvl)"
+    },
+    {
+      "name": "Destruction Beacon",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Places a Destruction Beacon (max 2/turn): 1-10 extra direct damage per AP/MP/WP of the triggering spell, size 2 circle"
+    },
+    {
+      "name": "Contact Beacon",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Places a Contact Beacon (max 2/turn): 1-10 extra direct damage per AP/MP/WP, size 1 cross, bypasses armor"
+    },
+    {
+      "name": "Precision Shot",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Toggles Precision Shot: spells stop generating Precision and consume it for extra effects"
+    },
+    {
+      "name": "Roly-Poly",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 WP; 1 MP",
+      "effect": "Teleports / rolls to the targeted cell"
+    },
+    {
+      "name": "Beacon Sneakin'",
+      "element": "neutral",
+      "level": 15,
+      "cost": "2 AP",
+      "effect": "Teleports to the targeted cell if it is adjacent to one of the Cra's Beacons"
+    },
+    {
+      "name": "Scout",
+      "element": "neutral",
+      "level": 30,
+      "cost": "2 AP",
+      "effect": "20% damage inflicted (2 turns). Converts all Precision into Sharpening"
+    },
+    {
+      "name": "Bat's Eye",
+      "element": "neutral",
+      "level": 45,
+      "cost": "2 MP; 1 WP",
+      "effect": "On the Cra: allies +4 Range (2 turns), size 1 cross. Otherwise: enemies -4 Range (2 turns)"
+    },
+    {
+      "name": "Biting Blow",
+      "element": "neutral",
+      "level": 60,
+      "cost": "2 AP",
+      "effect": "Stabilized (1 turn). Incurable (Lvl 4) (1 turn)"
+    },
+    {
+      "name": "Flurry",
+      "element": "neutral",
+      "level": 90,
+      "cost": "1 AP; 1 WP",
+      "effect": "Unlocks 3 charges of Luminous Arrow (max 5). Light damage uses the caster's best mastery"
+    }
+  ],
+  "passives": [
+    {
+      "name": "Devious Archer",
+      "level": 10,
+      "effect": "Sharpened Arrowhead gives Luminous Arrow (+1 lvl). Its range becomes non-modifiable"
+    },
+    {
+      "name": "Scout Specialty",
+      "level": 10,
+      "effect": "Evasive heals 25% of missing HP. Evasive area +1 (−1 with Cra's Paradox)"
+    },
+    {
+      "name": "Discreet Beacons",
+      "level": 15,
+      "effect": "Beacons become transparent. Beagon pushes aligned fighters within 5 cells of the Beacon back 2 cells"
+    },
+    {
+      "name": "Voracious Precision",
+      "level": 20,
+      "effect": "Under Precision Shot: 25% health stolen by spells that consume Precision. Precision Shot limited to 1 use per turn"
+    },
+    {
+      "name": "Sharp Mind",
+      "level": 25,
+      "effect": "On entering Precision Shot: Sharpening (Lvl 50). Precision's max level becomes 200"
+    },
+    {
+      "name": "Hunter's Instinct",
+      "level": 30,
+      "effect": "Single-target spells trigger Beacons differently (per spell AP): -10% Critical Hit in a 2-3 cell ring, push 1 cell, -5% of the Cra's max HP Armor removal; Beacon distance +5 instead of 3"
+    },
+    {
+      "name": "The Way of the Bow",
+      "level": 35,
+      "effect": "Per MP removed: Sharpening and Precision (10 levels). Evasive no longer applies Sharpening or Precision"
+    },
+    {
+      "name": "Massive Beagon",
+      "level": 40,
+      "effect": "Beagon: 0 Range, 2-turn cooldown, destroys all Beacons; per Beacon: Sharpening and Precision (Lvl 30)"
+    },
+    {
+      "name": "Ballistic Analysis",
+      "level": 45,
+      "effect": "-100% damage redirected by Beacons onto allies. Beacons give 1 Range (1 turn) to affected allies. One beacon per element"
+    },
+    {
+      "name": "Cra's Paradox",
+      "level": 50,
+      "effect": "Evasive triggers if an enemy is within 3 cells of the Cra"
+    },
+    {
+      "name": "Untouchable Scout",
+      "level": 55,
+      "effect": "20 Force of Will. At start of fight, Dodge is reduced to 0"
+    },
+    {
+      "name": "Lone Shooter",
+      "level": 60,
+      "effect": "When Evasive is level 40+: 1 MP, 2 Range. No longer triggers Evasive with an ally nearby"
+    },
+    {
+      "name": "Short-Range Beaconing",
+      "level": 65,
+      "effect": "Beagon becomes free. Beacon-summoning spells lose modifiable range"
+    },
+    {
+      "name": "Firm Stance",
+      "level": 70,
+      "effect": "Once per turn when Sharpened Arrowhead is applied: Precision Shot 2 AP / -2 MP, otherwise -2 AP / 2 MP"
+    },
+    {
+      "name": "Focal Distance",
+      "level": 75,
+      "effect": "+2 min and max Range for elemental spells"
+    },
+    {
+      "name": "The Art of Beacons",
+      "level": 80,
+      "effect": "Beacons cost 2 AP 1 WP and become Sharpened Beacons; no line of sight needed to place them"
+    },
+    {
+      "name": "Protective Point",
+      "level": 85,
+      "effect": "End of turn with Sharpening: 1 Elemental Resistance per level. Consumes Sharpening"
+    },
+    {
+      "name": "Cra Perforation",
+      "level": 90,
+      "effect": "Consuming Sharpened Arrowhead on an elemental single-target straight-line hit: area becomes a 3-cell vertical line; no damage inflicted bonus"
+    },
+    {
+      "name": "Diverging Fire",
+      "level": 95,
+      "effect": "Consuming Sharpened Arrowhead, once per turn per target: caster -2 MP, target -2 MP"
+    }
+  ]
+}

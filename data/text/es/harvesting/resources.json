@@ -1,0 +1,506 @@
+{
+  "6": {
+    "name": "Ñiamzamo"
+  },
+  "8": {
+    "name": "Abedul"
+  },
+  "15": {
+    "name": "Avellano"
+  },
+  "18": {
+    "name": "Cebada"
+  },
+  "23": {
+    "name": "Trigo"
+  },
+  "37": {
+    "name": "Hierro primitivo"
+  },
+  "60": {
+    "name": "Cardo borriquero"
+  },
+  "76": {
+    "name": "Planta de enchalada"
+  },
+  "79": {
+    "name": "Topinambo"
+  },
+  "102": {
+    "name": "Gárgolo"
+  },
+  "139": {
+    "name": "Fresno"
+  },
+  "150": {
+    "name": "Lino de las llanuras"
+  },
+  "151": {
+    "name": "Tallo de caña"
+  },
+  "152": {
+    "name": "Trébol perfumado"
+  },
+  "162": {
+    "name": "Álamo"
+  },
+  "174": {
+    "name": "Carpe"
+  },
+  "179": {
+    "name": "Zanahowia"
+  },
+  "242": {
+    "name": "Flor de sal"
+  },
+  "243": {
+    "name": "Cobre brillante"
+  },
+  "252": {
+    "name": "Banco de esturiones"
+  },
+  "253": {
+    "name": "Banco de peces miaumiau"
+  },
+  "254": {
+    "name": "Banco de pescalunas"
+  },
+  "255": {
+    "name": "Banco de dragocarpas"
+  },
+  "258": {
+    "name": "Banco de boquerones gruñidores"
+  },
+  "259": {
+    "name": "Banco de riapes"
+  },
+  "260": {
+    "name": "Banco de salamones"
+  },
+  "263": {
+    "name": "Sauce llorón"
+  },
+  "296": {
+    "name": "Orquídea"
+  },
+  "298": {
+    "name": "Tuberbulbo"
+  },
+  "315": {
+    "name": "Banco de rayas velludas"
+  },
+  "316": {
+    "name": "Banco de percas"
+  },
+  "317": {
+    "name": "Secuoygan"
+  },
+  "330": {
+    "name": "Bananaranjo"
+  },
+  "334": {
+    "name": "Boabob"
+  },
+  "335": {
+    "name": "Rododendro"
+  },
+  "347": {
+    "name": "Castaño"
+  },
+  "349": {
+    "name": "Irys"
+  },
+  "350": {
+    "name": "Menta salvaje"
+  },
+  "351": {
+    "name": "Helecho lecho"
+  },
+  "352": {
+    "name": "Alga narina"
+  },
+  "353": {
+    "name": "Avena"
+  },
+  "354": {
+    "name": "Melón"
+  },
+  "356": {
+    "name": "Centeno"
+  },
+  "357": {
+    "name": "Champiñón veteado"
+  },
+  "359": {
+    "name": "Carbón antiguo"
+  },
+  "360": {
+    "name": "Cobalto oscuro"
+  },
+  "361": {
+    "name": "Pepita de bronce"
+  },
+  "362": {
+    "name": "Esquirla de sílex"
+  },
+  "363": {
+    "name": "Cuarzo tallado"
+  },
+  "365": {
+    "name": "Zinc entero"
+  },
+  "366": {
+    "name": "Kromo funesto"
+  },
+  "369": {
+    "name": "Banco de pescados empanados"
+  },
+  "370": {
+    "name": "Banco de bamgas"
+  },
+  "379": {
+    "name": "Arroz Legión"
+  },
+  "380": {
+    "name": "Makafé dorado"
+  },
+  "381": {
+    "name": "Sandía"
+  },
+  "382": {
+    "name": "Maíz"
+  },
+  "384": {
+    "name": "Judía"
+  },
+  "385": {
+    "name": "Lengua de muuugresa"
+  },
+  "386": {
+    "name": "Edelweiss"
+  },
+  "387": {
+    "name": "Algodonudo"
+  },
+  "388": {
+    "name": "Booleto"
+  },
+  "390": {
+    "name": "Mineral de bauxita real"
+  },
+  "391": {
+    "name": "Amatista sanguina"
+  },
+  "392": {
+    "name": "Koral"
+  },
+  "393": {
+    "name": "Tarudio"
+  },
+  "395": {
+    "name": "Plomo brumoso"
+  },
+  "396": {
+    "name": "Desmochado"
+  },
+  "397": {
+    "name": "Liana trepadora"
+  },
+  "398": {
+    "name": "Madera helada"
+  },
+  "400": {
+    "name": "Tejo"
+  },
+  "401": {
+    "name": "Nyunduro"
+  },
+  "402": {
+    "name": "Banco de peces zobal"
+  },
+  "403": {
+    "name": "Banco de bamgarones"
+  },
+  "405": {
+    "name": "Banco de titos de mar"
+  },
+  "406": {
+    "name": "Banco de anguilas"
+  },
+  "407": {
+    "name": "Banco de pirañañas"
+  },
+  "523": {
+    "name": "Zanahowia negwa"
+  },
+  "532": {
+    "name": "Belgameta"
+  },
+  "533": {
+    "name": "Mithwil"
+  },
+  "552": {
+    "name": "Cactus"
+  },
+  "553": {
+    "name": "Champivela"
+  },
+  "554": {
+    "name": "Trufa del desierto"
+  },
+  "555": {
+    "name": "Luciseta"
+  },
+  "556": {
+    "name": "Aloa vero"
+  },
+  "557": {
+    "name": "Dionea"
+  },
+  "558": {
+    "name": "Mineral del desierto"
+  },
+  "559": {
+    "name": "Mineral de oro negro"
+  },
+  "560": {
+    "name": "Banco de peces de arena"
+  },
+  "562": {
+    "name": "Banco de planctones"
+  },
+  "569": {
+    "name": "Saúco sanguíneo"
+  },
+  "570": {
+    "name": "Pino Silvestre"
+  },
+  "571": {
+    "name": "Zafiro de doble brillo"
+  },
+  "572": {
+    "name": "Mineral de titanio soberano"
+  },
+  "575": {
+    "name": "Col"
+  },
+  "576": {
+    "name": "Girasol"
+  },
+  "577": {
+    "name": "Éter"
+  },
+  "578": {
+    "name": "Kamamila"
+  },
+  "579": {
+    "name": "Banco de truchatunes"
+  },
+  "580": {
+    "name": "Tiburón martillo"
+  },
+  "589": {
+    "name": "Pino seco"
+  },
+  "590": {
+    "name": "Pulsatila azufrada"
+  },
+  "591": {
+    "name": "Fresa"
+  },
+  "592": {
+    "name": "Mineral de sryanuro"
+  },
+  "593": {
+    "name": "Vandam"
+  },
+  "599": {
+    "name": "Carbono oscuro"
+  },
+  "600": {
+    "name": "Ámbar"
+  },
+  "601": {
+    "name": "Kokotero"
+  },
+  "602": {
+    "name": "Divi divi"
+  },
+  "603": {
+    "name": "Banco de namos"
+  },
+  "604": {
+    "name": "Aguas turbias"
+  },
+  "605": {
+    "name": "Caña de palma"
+  },
+  "606": {
+    "name": "Yuka"
+  },
+  "607": {
+    "name": "Tahitariana"
+  },
+  "608": {
+    "name": "Gracia"
+  },
+  "612": {
+    "name": "Cerezo"
+  },
+  "613": {
+    "name": "Calabaza"
+  },
+  "614": {
+    "name": "Amanita"
+  },
+  "615": {
+    "name": "Mercurio"
+  },
+  "616": {
+    "name": "Banco de milubos marinos"
+  },
+  "643": {
+    "name": "Piedras preciosas"
+  },
+  "644": {
+    "name": "Maracajú"
+  },
+  "645": {
+    "name": "Zarza"
+  },
+  "646": {
+    "name": "Miniyute"
+  },
+  "647": {
+    "name": "Pimiento"
+  },
+  "648": {
+    "name": "Mumusgo"
+  },
+  "649": {
+    "name": "Ortiga"
+  },
+  "650": {
+    "name": "Plata vieja"
+  },
+  "651": {
+    "name": "Obsidiana"
+  },
+  "652": {
+    "name": "Salamandra"
+  },
+  "653": {
+    "name": "Espina de pescado"
+  },
+  "717": {
+    "name": "Sakura mística"
+  },
+  "761": {
+    "name": "Carya"
+  },
+  "762": {
+    "name": "Algatrenza"
+  },
+  "763": {
+    "name": "Arándano helado"
+  },
+  "764": {
+    "name": "Cactoso"
+  },
+  "765": {
+    "name": "Delfhiniom"
+  },
+  "766": {
+    "name": "Flor-copo"
+  },
+  "767": {
+    "name": "Granate helado"
+  },
+  "768": {
+    "name": "Zircón"
+  },
+  "769": {
+    "name": "Ganva"
+  },
+  "770": {
+    "name": "Ostra"
+  },
+  "781": {
+    "name": "Desesperárbol"
+  },
+  "782": {
+    "name": "Noaya"
+  },
+  "783": {
+    "name": "Fruta del demonio"
+  },
+  "784": {
+    "name": "Frijol maléfico"
+  },
+  "785": {
+    "name": "Galinsoga demoníaca"
+  },
+  "786": {
+    "name": "Cardominador"
+  },
+  "787": {
+    "name": "Piedra de vacío"
+  },
+  "788": {
+    "name": "Piedra simbiótica"
+  },
+  "789": {
+    "name": "Pezostil"
+  },
+  "790": {
+    "name": "Trompembustero"
+  },
+  "802": {
+    "name": "Árbol Wakfu"
+  },
+  "824": {
+    "name": "Árbol de Wakfu"
+  },
+  "825": {
+    "name": "Flor celestial"
+  },
+  "826": {
+    "name": "Árbol de Haluín"
+  },
+  "833": {
+    "name": "Abedul de test"
+  },
+  "834": {
+    "name": "Ortiga de test"
+  },
+  "835": {
+    "name": "Jefesú"
+  },
+  "836": {
+    "name": "Pecelenio"
+  },
+  "837": {
+    "name": "Sanguiflor"
+  },
+  "838": {
+    "name": "Raíz esbirria"
+  },
+  "839": {
+    "name": "Zircometa"
+  },
+  "840": {
+    "name": "Fragmonita"
+  },
+  "841": {
+    "name": "Primaniola"
+  },
+  "842": {
+    "name": "Rosen"
+  },
+  "843": {
+    "name": "Astracacia"
+  },
+  "844": {
+    "name": "Lucil"
+  }
+}

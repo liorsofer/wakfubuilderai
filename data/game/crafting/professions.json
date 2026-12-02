@@ -1,0 +1,114 @@
+[
+  {
+    "id": 40,
+    "isArchive": false,
+    "isNoCraft": false,
+    "isHidden": false,
+    "xpFactor": 1,
+    "isInnate": false
+  },
+  {
+    "id": 64,
+    "isArchive": false,
+    "isNoCraft": false,
+    "isHidden": false,
+    "xpFactor": 1,
+    "isInnate": true
+  },
+  {
+    "id": 71,
+    "isArchive": false,
+    "isNoCraft": false,
+    "isHidden": false,
+    "xpFactor": 1,
+    "isInnate": true
+  },
+  {
+    "id": 72,
+    "isArchive": false,
+    "isNoCraft": false,
+    "isHidden": false,
+    "xpFactor": 1,
+    "isInnate": true
+  },
+  {
+    "id": 73,
+    "isArchive": false,
+    "isNoCraft": false,
+    "isHidden": false,
+    "xpFactor": 1,
+    "isInnate": true
+  },
+  {
+    "id": 74,
+    "isArchive": false,
+    "isNoCraft": false,
+    "isHidden": false,
+    "xpFactor": 1,
+    "isInnate": true
+  },
+  {
+    "id": 75,
+    "isArchive": false,
+    "isNoCraft": false,
+    "isHidden": false,
+    "xpFactor": 1,
+    "isInnate": true
+  },
+  {
+    "id": 76,
+    "isArchive": false,
+    "isNoCraft": false,
+    "isHidden": false,
+    "xpFactor": 1,
+    "isInnate": false
+  },
+  {
+    "id": 77,
+    "isArchive": false,
+    "isNoCraft": false,
+    "isHidden": false,
+    "xpFactor": 1,
+    "isInnate": false
+  },
+  {
+    "id": 78,
+    "isArchive": false,
+    "isNoCraft": false,
+    "isHidden": false,
+    "xpFactor": 1,
+    "isInnate": false
+  },
+  {
+    "id": 79,
+    "isArchive": false,
+    "isNoCraft": false,
+    "isHidden": false,
+    "xpFactor": 1,
+    "isInnate": false
+  },
+  {
+    "id": 80,
+    "isArchive": false,
+    "isNoCraft": false,
+    "isHidden": false,
+    "xpFactor": 1,
+    "isInnate": false
+  },
+  {
+    "id": 81,
+    "isArchive": false,
+    "isNoCraft": false,
+    "isHidden": false,
+    "xpFactor": 1,
+    "isInnate": false
+  },
+  {
+    "id": 83,
+    "isArchive": false,
+    "isNoCraft": false,
+    "isHidden": false,
+    "xpFactor": 1,
+    "isInnate": false
+  }
+]

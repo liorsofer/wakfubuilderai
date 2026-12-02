@@ -1,0 +1,374 @@
+{
+  "about": "Character rules that Ankama's data files do not include. Written by hand: edit freely, no script overwrites this file.",
+  "sources": {
+    "wiki": "https://wakfu.wiki.gg/wiki/Characteristic (last edited 3 Oct 2026, mentions update 1.91)",
+    "player": "Checked in game by the repo owner"
+  },
+  "baseStats": {
+    "_note": "Before characteristic points, gear, passives and level scaling. Same for every class.",
+    "ap": {
+      "value": 6,
+      "verified": true,
+      "source": "wiki"
+    },
+    "mp": {
+      "value": 3,
+      "verified": true,
+      "source": "wiki"
+    },
+    "wp": {
+      "value": 6,
+      "verified": true,
+      "source": "wiki"
+    },
+    "criticalDamagePercent": {
+      "value": 125,
+      "verified": true,
+      "source": "wiki",
+      "note": "a critical hit deals 125% of normal damage"
+    },
+    "criticalHitPercent": {
+      "value": 3,
+      "verified": true,
+      "source": "player"
+    },
+    "hp": {
+      "formula": "50 + level * 10",
+      "verified": true,
+      "source": "player",
+      "note": "level 200: 2050 HP"
+    },
+    "range": {
+      "value": 0,
+      "verified": true,
+      "source": "player"
+    },
+    "control": {
+      "value": 0,
+      "verified": true,
+      "source": "player"
+    },
+    "blockPercent": {
+      "value": 0,
+      "verified": true,
+      "source": "player"
+    }
+  },
+  "pointsByLevel": {
+    "_note": "Characteristic points available at a given character level, per category.",
+    "200": {
+      "intelligence": 50,
+      "strength": 50,
+      "agility": 50,
+      "fortune": 49,
+      "major": 4,
+      "source": "player"
+    }
+  },
+  "pointsSchedule": {
+    "_note": "How many points a character has at any level. Checked against the in-game totals at level 200.",
+    "regularPoints": {
+      "rule": "Every level from 2 gives 1 point, cycling intelligence, strength, agility, fortune (level 2 = intelligence, 3 = strength, 4 = agility, 5 = fortune, 6 = intelligence...).",
+      "formula": "for each level L from 2 to the character level: category = order[(L - 2) % 4]",
+      "order": [
+        "intelligence",
+        "strength",
+        "agility",
+        "fortune"
+      ],
+      "source": "wiki (order) + player (checked at level 200)"
+    },
+    "majorPoints": {
+      "rule": "1 Major point at levels 25, 75, 125, 175 and 225, on top of the regular point of that level.",
+      "levels": [
+        25,
+        75,
+        125,
+        175,
+        225
+      ],
+      "source": "player"
+    },
+    "examples": {
+      "25": {
+        "intelligence": 6,
+        "strength": 6,
+        "agility": 6,
+        "fortune": 6,
+        "major": 1
+      },
+      "200": {
+        "intelligence": 50,
+        "strength": 50,
+        "agility": 50,
+        "fortune": 49,
+        "major": 4
+      },
+      "245": {
+        "intelligence": 61,
+        "strength": 61,
+        "agility": 61,
+        "fortune": 61,
+        "major": 5
+      }
+    },
+    "verified": true
+  },
+  "categories": {
+    "_note": "perPoint = what one point gives. maxPoints = how many points this option accepts (null = no cap).",
+    "intelligence": [
+      {
+        "id": "hp_percent",
+        "stat": "% Health Points",
+        "perPoint": 4,
+        "maxPoints": null
+      },
+      {
+        "id": "elemental_resistance",
+        "stat": "Elemental Resistance",
+        "perPoint": 10,
+        "maxPoints": 10
+      },
+      {
+        "id": "barrier",
+        "stat": "Barrier (reduces a hit by half your level, 1 activation per turn per point)",
+        "perPoint": 1,
+        "maxPoints": 10
+      },
+      {
+        "id": "heals_received_percent",
+        "stat": "% Heals Received",
+        "perPoint": 6,
+        "maxPoints": 5
+      },
+      {
+        "id": "armor_hp_percent",
+        "stat": "% HP as Armor",
+        "perPoint": 4,
+        "maxPoints": 10
+      }
+    ],
+    "strength": [
+      {
+        "id": "elemental_mastery",
+        "stat": "Elemental Mastery",
+        "perPoint": 5,
+        "maxPoints": null
+      },
+      {
+        "id": "melee_mastery",
+        "stat": "Melee Mastery",
+        "perPoint": 8,
+        "maxPoints": 40
+      },
+      {
+        "id": "distance_mastery",
+        "stat": "Distance Mastery",
+        "perPoint": 8,
+        "maxPoints": 40
+      },
+      {
+        "id": "hp",
+        "stat": "Health Points",
+        "perPoint": 20,
+        "maxPoints": null
+      }
+    ],
+    "agility": [
+      {
+        "id": "lock",
+        "stat": "Lock",
+        "perPoint": 6,
+        "maxPoints": null
+      },
+      {
+        "id": "dodge",
+        "stat": "Dodge",
+        "perPoint": 6,
+        "maxPoints": null
+      },
+      {
+        "id": "initiative",
+        "stat": "Initiative",
+        "perPoint": 4,
+        "maxPoints": 20
+      },
+      {
+        "id": "lock_and_dodge",
+        "stat": "Lock and Dodge",
+        "perPoint": 4,
+        "maxPoints": null
+      },
+      {
+        "id": "force_of_will",
+        "stat": "Force of Will",
+        "perPoint": 1,
+        "maxPoints": 20
+      }
+    ],
+    "fortune": [
+      {
+        "id": "critical_hit_percent",
+        "stat": "% Critical Hit",
+        "perPoint": 1,
+        "maxPoints": 20
+      },
+      {
+        "id": "block_percent",
+        "stat": "% Block",
+        "perPoint": 1,
+        "maxPoints": 20
+      },
+      {
+        "id": "critical_mastery",
+        "stat": "Critical Mastery",
+        "perPoint": 4,
+        "maxPoints": null
+      },
+      {
+        "id": "rear_mastery",
+        "stat": "Rear Mastery",
+        "perPoint": 6,
+        "maxPoints": null
+      },
+      {
+        "id": "berserk_mastery",
+        "stat": "Berserk Mastery (below 50% HP)",
+        "perPoint": 8,
+        "maxPoints": null
+      },
+      {
+        "id": "healing_mastery",
+        "stat": "Healing Mastery",
+        "perPoint": 6,
+        "maxPoints": null
+      },
+      {
+        "id": "rear_resistance",
+        "stat": "Rear Resistance",
+        "perPoint": 4,
+        "maxPoints": 20
+      },
+      {
+        "id": "critical_resistance",
+        "stat": "Critical Resistance",
+        "perPoint": 4,
+        "maxPoints": 20
+      }
+    ],
+    "major": [
+      {
+        "id": "ap",
+        "gives": {
+          "ap": 1
+        },
+        "maxPoints": 1
+      },
+      {
+        "id": "mp_and_damage",
+        "gives": {
+          "mp": 1,
+          "elemental_mastery": 20
+        },
+        "maxPoints": 1
+      },
+      {
+        "id": "range_and_damage",
+        "gives": {
+          "range": 1,
+          "elemental_mastery": 40
+        },
+        "maxPoints": 1
+      },
+      {
+        "id": "wp",
+        "gives": {
+          "wp": 2
+        },
+        "maxPoints": 1,
+        "note": "or 150 QB for classes that use QB"
+      },
+      {
+        "id": "armor_given_percent",
+        "gives": {
+          "armor_given_percent": 20
+        },
+        "maxPoints": 1
+      },
+      {
+        "id": "damage_inflicted_percent",
+        "gives": {
+          "damage_inflicted_percent": 10
+        },
+        "maxPoints": 1
+      },
+      {
+        "id": "elemental_resistance",
+        "gives": {
+          "elemental_resistance": 50
+        },
+        "maxPoints": 1
+      },
+      {
+        "id": "heals_performed_percent",
+        "gives": {
+          "heals_performed_percent": 10
+        },
+        "maxPoints": 1
+      },
+      {
+        "id": "indirect_damage",
+        "gives": {
+          "indirect_damage_percent": 10,
+          "elemental_mastery": 40
+        },
+        "maxPoints": 1
+      }
+    ]
+  },
+  "formulas": {
+    "_source": "https://wakfu.wiki.gg/wiki/Damage (last edited 11 Jun 2026)",
+    "resistancePercent": {
+      "formula": "1 - 0.8 ** (flatResistance / 100)",
+      "capPercent": 90,
+      "capFlat": 1032,
+      "examples": {
+        "100 flat": "20%",
+        "311 flat": "50%",
+        "621 flat": "75%",
+        "1032 flat": "90% (cap)"
+      },
+      "verified": true,
+      "source": "wiki"
+    },
+    "damage": {
+      "formula": "(((baseDamage * (1 + masteries / 100) * orientation * critical * (1 + damageInflicted / 100)) * (1 - resistancePercent / 100)) + fixedDamage - barrier) * block",
+      "critical": 1.25,
+      "blockMultiplier": 0.8,
+      "notes": [
+        "masteries = elemental mastery of the spell's element + secondary masteries whose condition is met (critical, rear, melee, distance...)",
+        "fixed damage is not affected by damage inflicted",
+        "indirect damage % is added to damage inflicted for poisons, glyphs and similar"
+      ],
+      "verified": true,
+      "source": "wiki",
+      "orientation": {
+        "front": 1.0,
+        "side": 1.15,
+        "back": 1.25,
+        "source": "player"
+      }
+    },
+    "elements": {
+      "light": "uses the caster's highest elemental mastery, reduced by the target's matching resistance",
+      "stasis": "uses the caster's highest elemental mastery, reduced by the target's weakest resistance",
+      "tieOrder": [
+        "fire",
+        "water",
+        "earth",
+        "air"
+      ],
+      "source": "https://wakfu.wiki.gg/wiki/Element (last edited 8 May 2026)"
+    }
+  }
+}

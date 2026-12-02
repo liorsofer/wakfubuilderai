@@ -1,0 +1,1282 @@
+{
+  "about": "French and Spanish translations of the English-only sublimation effects from the 1.88 community sheet. Keyed by the sheet's sublimation name (without I/II/III). Read by scripts/build_sublimations.py; never overwritten.",
+  "translatedBy": "Claude (unofficial). Stat names follow the game's own French/Spanish wording from Ankama's data; state names (e.g. Flaming) and sentence wording may differ from the game. Fix freely.",
+  "sublimations": {
+    "Influence": {
+      "fr": {
+        "effects": ["3 % Coup critique"],
+        "perLevel": "Par niveau supplémentaire : +3 % Coup critique"
+      },
+      "es": {
+        "effects": ["3% de golpe crítico"],
+        "perLevel": "Por nivel adicional: +3% de golpe crítico"
+      }
+    },
+    "Length": {
+      "fr": {
+        "effects": ["2 % Dommages infligés aux cibles alignées situées à 2 cases ou plus du porteur"],
+        "perLevel": "Par niveau supplémentaire : +2 % Dommages infligés"
+      },
+      "es": {
+        "effects": ["2% de daños infligidos a los objetivos alineados a 2 casillas o más del portador"],
+        "perLevel": "Por nivel adicional: +2% de daños infligidos"
+      }
+    },
+    "Condemnation": {
+      "fr": {
+        "effects": ["-20 Volonté. Réduit de 1 la prochaine perte de PA subie. L'effet est réappliqué à chaque tour"],
+        "perLevel": "Tous les 2 niveaux supplémentaires : réduit 1 perte de PA de plus"
+      },
+      "es": {
+        "effects": ["-20 voluntad. Reduce en 1 la próxima pérdida de PA sufrida. El efecto se vuelve a aplicar cada turno"],
+        "perLevel": "Cada 2 niveles adicionales: reduce 1 pérdida de PA más"
+      }
+    },
+    "Strong Hand": {
+      "fr": {
+        "effects": ["Finir son tour au contact d'un ennemi lui applique -5 % Armure reçue (1 tour)"],
+        "perLevel": "Par niveau supplémentaire : -5 % Armure reçue"
+      },
+      "es": {
+        "effects": ["Terminar el turno en contacto con un enemigo le aplica -5% de armadura recibida (1 turno)"],
+        "perLevel": "Por nivel adicional: -5% de armadura recibida"
+      }
+    },
+    "Vital Return": {
+      "fr": {
+        "effects": ["Soin : 10 % des PV perdus du lanceur en tuant un ennemi (2 déclenchements par tour)"],
+        "perLevel": "Par niveau supplémentaire : +10 % PV"
+      },
+      "es": {
+        "effects": ["Cura: 10% de los PdV perdidos del lanzador al matar a un enemigo (2 activaciones por turno)"],
+        "perLevel": "Por nivel adicional: +10% de PdV"
+      }
+    },
+    "lock Steal": {
+      "fr": {
+        "effects": ["-10 % Dommages infligés avec une arme. En infligeant des dommages à un ennemi avec une arme à deux mains : vole 15 % du niveau en Tacle (1 tour, non cumulable)"],
+        "perLevel": "Par niveau supplémentaire : vole +15 % du niveau en Tacle"
+      },
+      "es": {
+        "effects": ["-10% de daños infligidos con un arma. Al infligir daños a un enemigo con un arma a dos manos: roba un 15% del nivel en placaje (1 turno, no acumulable)"],
+        "perLevel": "Por nivel adicional: roba +15% del nivel en placaje"
+      }
+    },
+    "Solid Weapon": {
+      "fr": {
+        "effects": ["En infligeant des dommages à un ennemi avec une arme : cet ennemi inflige -5 % de dommages au porteur (1 tour, non cumulable). Le porteur doit avoir un bouclier équipé"],
+        "perLevel": "Par niveau supplémentaire : réduit les dommages de -5 % supplémentaires"
+      },
+      "es": {
+        "effects": ["Al infligir daños a un enemigo con un arma: ese enemigo inflige -5% de daños al portador (1 turno, no acumulable). El portador debe llevar un escudo equipado"],
+        "perLevel": "Por nivel adicional: reduce los daños un -5% adicional"
+      }
+    },
+    "Counterattack": {
+      "fr": {
+        "effects": ["Quand le porteur subit des dommages directs au corps à corps (une fois par tour de l'attaquant) : il inflige des dommages Lumière à l'attaquant (10 % du niveau)"],
+        "perLevel": "Par niveau supplémentaire : +10 % du niveau en dommages"
+      },
+      "es": {
+        "effects": ["Cuando el portador sufre daños directos cuerpo a cuerpo (una vez por turno del atacante): inflige daños de luz al atacante (10% del nivel)"],
+        "perLevel": "Por nivel adicional: +10% del nivel en daños"
+      }
+    },
+    "Nature": {
+      "fr": {
+        "effects": ["2 % Soins réalisés sur un allié adjacent à un autre allié"],
+        "perLevel": "Par niveau supplémentaire : +2 % Soins"
+      },
+      "es": {
+        "effects": ["2% de curas realizadas a un aliado adyacente a otro aliado"],
+        "perLevel": "Por nivel adicional: +2% de curas"
+      }
+    },
+    "Wakfu Influence": {
+      "fr": {
+        "effects": ["Quand le porteur commence son tour avec tous ses PW (ou tout son SQ) : 10 % Coup critique (1 tour)"],
+        "perLevel": "Par niveau supplémentaire : +10 % Coup critique"
+      },
+      "es": {
+        "effects": ["Cuando el portador empieza su turno con todos sus PW (o todo su SC): 10% de golpe crítico (1 turno)"],
+        "perLevel": "Por nivel adicional: +10% de golpe crítico"
+      }
+    },
+    "Reinvigoration": {
+      "fr": {
+        "effects": ["-10 % Soins réalisés. Le porteur est soigné de 4 % des soins réalisés sur ses alliés"],
+        "perLevel": "Par niveau supplémentaire : +4 % soignés"
+      },
+      "es": {
+        "effects": ["-10% de curas realizadas. El portador se cura un 4% de las curas realizadas a sus aliados"],
+        "perLevel": "Por nivel adicional: +4% curado"
+      }
+    },
+    "Technical Critical": {
+      "fr": {
+        "effects": ["Le premier coup critique du tour inflige 6 % de dommages supplémentaires ; les suivants infligent -3 % de dommages"],
+        "perLevel": "Par niveau supplémentaire : +6 % de dommages supplémentaires, -3 % de dommages"
+      },
+      "es": {
+        "effects": ["El primer golpe crítico del turno inflige un 6% de daños adicionales; los siguientes infligen un -3% de daños"],
+        "perLevel": "Por nivel adicional: +6% de daños adicionales, -3% de daños"
+      }
+    },
+    "Precaution": {
+      "fr": {
+        "effects": ["En finissant son tour avec moins de 50 % de PV : soin de 5 % des PV manquants"],
+        "perLevel": "Par niveau supplémentaire : +5 % des PV manquants"
+      },
+      "es": {
+        "effects": ["Al terminar el turno con menos del 50% de PdV: cura un 5% de los PdV que faltan"],
+        "perLevel": "Por nivel adicional: +5% de los PdV que faltan"
+      }
+    },
+    "Abandon": {
+      "fr": {
+        "effects": ["Au début du premier tour, si les maîtrises secondaires sont <= 0 : 1 PW max et 1 Portée, -10 % Armure donnée et reçue"],
+        "perLevel": "Tous les 2 niveaux supplémentaires : +1 PW max, +1 Portée, -10 % Armure donnée et reçue"
+      },
+      "es": {
+        "effects": ["Al principio del primer turno, si los dominios secundarios son <= 0: 1 PW máx. y 1 alcance, -10% de armadura dada y recibida"],
+        "perLevel": "Cada 2 niveles adicionales: +1 PW máx., +1 alcance, -10% de armadura dada y recibida"
+      }
+    },
+    "Courage": {
+      "fr": {
+        "effects": ["2 % Dommages et soins non critiques infligés, -2 % Dommages et soins critiques infligés"],
+        "perLevel": "Par niveau supplémentaire : +2 % dommages/soins non critiques, -2 % dommages/soins critiques"
+      },
+      "es": {
+        "effects": ["2% de daños y curas no críticos infligidos, -2% de daños y curas críticos infligidos"],
+        "perLevel": "Por nivel adicional: +2% de daños/curas no críticos, -2% de daños/curas críticos"
+      }
+    },
+    "Berserk Wakfu": {
+      "fr": {
+        "effects": ["Quand le porteur commence son tour avec 50 % ou moins de ses PW (ou de son SQ) : 3 % Dommages critiques infligés (1 tour) et 100 % du niveau en Armure"],
+        "perLevel": "Par niveau supplémentaire : +3 % Dommages critiques, +100 % du niveau en Armure"
+      },
+      "es": {
+        "effects": ["Cuando el portador empieza su turno con el 50% o menos de sus PW (o de su SC): 3% de daños críticos infligidos (1 turno) y 100% del nivel en armadura"],
+        "perLevel": "Por nivel adicional: +3% de daños críticos, +100% del nivel en armadura"
+      }
+    },
+    "Light Weapons Expert": {
+      "fr": {
+        "effects": ["Si aucun bouclier, dague ou arme à deux mains n'est équipé en début de combat : 25 % du niveau en Maîtrise Élémentaire et 2 % Dommages infligés sur une cible qui a de l'Armure"],
+        "perLevel": "Par niveau supplémentaire : +25 % du niveau en Maîtrise Élémentaire, +2 % Dommages infligés sur une cible avec Armure"
+      },
+      "es": {
+        "effects": ["Si no hay escudo, daga ni arma a dos manos equipados al principio del combate: 25% del nivel en dominio elemental y 2% de daños infligidos a un objetivo con armadura"],
+        "perLevel": "Por nivel adicional: +25% del nivel en dominio elemental, +2% de daños infligidos a un objetivo con armadura"
+      }
+    },
+    "Last Heal": {
+      "fr": {
+        "effects": ["Soigne 5 % des PV max en passant sous 20 % des PV max (une fois par combat)"],
+        "perLevel": "Par niveau supplémentaire : soin +5 % des PV max"
+      },
+      "es": {
+        "effects": ["Cura un 5% de los PdV máx. al bajar del 20% de los PdV máx. (una vez por combate)"],
+        "perLevel": "Por nivel adicional: cura +5% de los PdV máx."
+      }
+    },
+    "Evasion": {
+      "fr": {
+        "effects": ["En début de combat : 50 % du niveau en Esquive"],
+        "perLevel": "Par niveau supplémentaire : +50 % du niveau en Esquive"
+      },
+      "es": {
+        "effects": ["Al principio del combate: 50% del nivel en esquiva"],
+        "perLevel": "Por nivel adicional: +50% del nivel en esquiva"
+      }
+    },
+    "Intermediate Vision": {
+      "fr": {
+        "effects": ["3 % Dommages infligés sur les cibles situées à exactement 3 cases"],
+        "perLevel": "Par niveau supplémentaire : +3 % Dommages"
+      },
+      "es": {
+        "effects": ["3% de daños infligidos a los objetivos situados a exactamente 3 casillas"],
+        "perLevel": "Por nivel adicional: +3% de daños"
+      }
+    },
+    "Interception": {
+      "fr": {
+        "effects": ["En début de combat : 50 % du niveau en Tacle"],
+        "perLevel": "Par niveau supplémentaire : +50 % du niveau en Tacle"
+      },
+      "es": {
+        "effects": ["Al principio del combate: 50% del nivel en placaje"],
+        "perLevel": "Por nivel adicional: +50% del nivel en placaje"
+      }
+    },
+    "Blood Carapace": {
+      "fr": {
+        "effects": ["En début de tour : convertit 10 % des PV actuels en Armure"],
+        "perLevel": "Par niveau supplémentaire : +10 % des PV actuels convertis"
+      },
+      "es": {
+        "effects": ["Al principio del turno: convierte un 10% de los PdV actuales en armadura"],
+        "perLevel": "Por nivel adicional: +10% de los PdV actuales convertidos"
+      }
+    },
+    "Vampiric Madness": {
+      "fr": {
+        "effects": ["-4 % Soins reçus. Quand le porteur inflige des dommages en diagonale : vole 4 % des dommages infligés"],
+        "perLevel": "Par niveau supplémentaire : +4 % des dommages volés"
+      },
+      "es": {
+        "effects": ["-4% de curas recibidas. Cuando el portador inflige daños en diagonal: roba un 4% de los daños infligidos"],
+        "perLevel": "Por nivel adicional: +4% de daños robados"
+      }
+    },
+    "Rocky Envelope": {
+      "fr": {
+        "effects": ["3 % Armure donnée"],
+        "perLevel": "Par niveau supplémentaire : +3 % Armure donnée"
+      },
+      "es": {
+        "effects": ["3% de armadura dada"],
+        "perLevel": "Por nivel adicional: +3% de armadura dada"
+      }
+    },
+    "Recklessness": {
+      "fr": {
+        "effects": ["Quand le porteur retire toute l'Armure d'une cible : 3 % Dommages infligés jusqu'à la fin du tour (30 % maximum)"],
+        "perLevel": "Par niveau supplémentaire : +3 % Dommages"
+      },
+      "es": {
+        "effects": ["Cuando el portador quita toda la armadura a un objetivo: 3% de daños infligidos durante el resto del turno (30% máximo)"],
+        "perLevel": "Por nivel adicional: +3% de daños"
+      }
+    },
+    "Indirect Force of Will": {
+      "fr": {
+        "effects": ["Hors de votre tour : 3 Volonté. Pendant votre tour : -4 Volonté"],
+        "perLevel": "Par niveau supplémentaire : +3 Volonté hors du tour, -4 Volonté pendant le tour"
+      },
+      "es": {
+        "effects": ["Fuera de tu turno: 3 voluntad. Durante tu turno: -4 voluntad"],
+        "perLevel": "Por nivel adicional: +3 voluntad fuera del turno, -4 voluntad durante el turno"
+      }
+    },
+    "Solidity": {
+      "fr": {
+        "effects": ["Réduit de 400 % du niveau les dommages directs reçus supérieurs à 20 % des PV max (une fois par tour de table)"]
+      },
+      "es": {
+        "effects": ["Reduce en un 400% del nivel los daños directos recibidos superiores al 20% de los PdV máx. (una vez por ronda)"]
+      }
+    },
+    "Tenacity": {
+      "fr": {
+        "effects": ["En fin de tour, si le porteur a 2 PA ou plus : 25 Résistance Élémentaire (1 tour)"],
+        "perLevel": "Tous les 2 niveaux supplémentaires : +25 Résistance Élémentaire"
+      },
+      "es": {
+        "effects": ["Al final del turno, si el portador tiene 2 PA o más: 25 de resistencia elemental (1 turno)"],
+        "perLevel": "Cada 2 niveles adicionales: +25 de resistencia elemental"
+      }
+    },
+    "Escape": {
+      "fr": {
+        "effects": ["En début de combat : 5 % Parade (1 tour)"],
+        "perLevel": "Par niveau supplémentaire : +5 % Parade"
+      },
+      "es": {
+        "effects": ["Al principio del combate: 5% de anticipación (1 turno)"],
+        "perLevel": "Por nivel adicional: +5% de anticipación"
+      }
+    },
+    "Propagation": {
+      "fr": {
+        "effects": ["En infligeant des dommages directs, une fois par tour : inflige 10 % du niveau en dommages Lumière aux ennemis alignés avec la cible"],
+        "perLevel": "Par niveau supplémentaire : +10 % du niveau en dommages"
+      },
+      "es": {
+        "effects": ["Al infligir daños directos, una vez por turno: inflige un 10% del nivel en daños de luz a los enemigos alineados con el objetivo"],
+        "perLevel": "Por nivel adicional: +10% del nivel en daños"
+      }
+    },
+    "Destruction": {
+      "fr": {
+        "effects": ["3 % Dommages de dos, -2 % Dommages de face et de côté"],
+        "perLevel": "Par niveau supplémentaire : +3 % Dommages de dos, -2 % Dommages de face/côté"
+      },
+      "es": {
+        "effects": ["3% de daños por la espalda, -2% de daños de frente y de lado"],
+        "perLevel": "Por nivel adicional: +3% de daños por la espalda, -2% de daños de frente/lado"
+      }
+    },
+    "Flaming Return": {
+      "fr": {
+        "effects": ["Gagne 50 % du niveau en Flamboyant en tuant un ennemi (1 déclenchement par tour)"],
+        "perLevel": "Par niveau supplémentaire : +50 % du niveau"
+      },
+      "es": {
+        "effects": ["Gana un 50% del nivel en Llameante al matar a un enemigo (1 activación por turno)"],
+        "perLevel": "Por nivel adicional: +50% del nivel"
+      }
+    },
+    "Dodge Steal": {
+      "fr": {
+        "effects": ["-10 % Dommages infligés avec une arme. En infligeant des dommages à un ennemi avec une arme à deux mains : vole 15 % du niveau en Esquive (1 tour, non cumulable)"],
+        "perLevel": "Par niveau supplémentaire : +15 % du niveau en Esquive"
+      },
+      "es": {
+        "effects": ["-10% de daños infligidos con un arma. Al infligir daños a un enemigo con un arma a dos manos: roba un 15% del nivel en esquiva (1 turno, no acumulable)"],
+        "perLevel": "Por nivel adicional: +15% del nivel en esquiva"
+      }
+    },
+    "Last Armor": {
+      "fr": {
+        "effects": ["Reçoit 5 % des PV max en Armure en passant sous 20 % des PV max (une fois par combat)"],
+        "perLevel": "Par niveau supplémentaire : +5 % des PV max en Armure"
+      },
+      "es": {
+        "effects": ["Recibe un 5% de los PdV máx. en armadura al bajar del 20% de los PdV máx. (una vez por combate)"],
+        "perLevel": "Por nivel adicional: +5% de los PdV máx. en armadura"
+      }
+    },
+    "Violent Rupture": {
+      "fr": {
+        "effects": ["Quand vous faites perdre de l'Armure à un ennemi : inflige 10 % du niveau en dommages à la cible (2 déclenchements par tour)"],
+        "perLevel": "Par niveau supplémentaire : +10 % de dommages"
+      },
+      "es": {
+        "effects": ["Cuando haces perder armadura a un enemigo: inflige un 10% del nivel en daños al objetivo (2 activaciones por turno)"],
+        "perLevel": "Por nivel adicional: +10% de daños"
+      }
+    },
+    "Secondary Freezing": {
+      "fr": {
+        "effects": ["+2 % Dommages Eau en lançant un sort Feu, Air ou Terre. Cumulable jusqu'à 30 %. Consommé au prochain dommage Eau direct"],
+        "perLevel": "Par niveau supplémentaire : +2 % Dommages Eau"
+      },
+      "es": {
+        "effects": ["+2% de daños de agua al lanzar un hechizo de fuego, aire o tierra. Acumulable hasta 30%. Se consume con el próximo daño directo de agua"],
+        "perLevel": "Por nivel adicional: +2% de daños de agua"
+      }
+    },
+    "Earthbound": {
+      "fr": {
+        "effects": ["4 % Dommages Terre"],
+        "perLevel": "Par niveau supplémentaire : +4 % Dommages Terre"
+      },
+      "es": {
+        "effects": ["4% de daños de tierra"],
+        "perLevel": "Por nivel adicional: +4% de daños de tierra"
+      }
+    },
+    "Secondary Burn": {
+      "fr": {
+        "effects": ["+2 % Dommages Feu en lançant un sort Eau, Air ou Terre. Cumulable jusqu'à 30 %. Consommé au prochain dommage Feu direct"],
+        "perLevel": "Par niveau supplémentaire : +2 % Dommages Feu"
+      },
+      "es": {
+        "effects": ["+2% de daños de fuego al lanzar un hechizo de agua, aire o tierra. Acumulable hasta 30%. Se consume con el próximo daño directo de fuego"],
+        "perLevel": "Por nivel adicional: +2% de daños de fuego"
+      }
+    },
+    "Ventilation": {
+      "fr": {
+        "effects": ["4 % Dommages Air"],
+        "perLevel": "Par niveau supplémentaire : +4 % Dommages Air"
+      },
+      "es": {
+        "effects": ["4% de daños de aire"],
+        "perLevel": "Por nivel adicional: +4% de daños de aire"
+      }
+    },
+    "Freezing": {
+      "fr": {
+        "effects": ["4 % Dommages Eau"],
+        "perLevel": "Par niveau supplémentaire : +4 % Dommages Eau"
+      },
+      "es": {
+        "effects": ["4% de daños de agua"],
+        "perLevel": "Por nivel adicional: +4% de daños de agua"
+      }
+    },
+    "Secondary Earthbound": {
+      "fr": {
+        "effects": ["+2 % Dommages Terre en lançant un sort Feu, Air ou Eau. Cumulable jusqu'à 30 %. Consommé au prochain dommage Terre direct"],
+        "perLevel": "Par niveau supplémentaire : +2 % Dommages Terre"
+      },
+      "es": {
+        "effects": ["+2% de daños de tierra al lanzar un hechizo de fuego, aire o agua. Acumulable hasta 30%. Se consume con el próximo daño directo de tierra"],
+        "perLevel": "Por nivel adicional: +2% de daños de tierra"
+      }
+    },
+    "Secondary Ventilation": {
+      "fr": {
+        "effects": ["+2 % Dommages Air en lançant un sort Feu, Eau ou Terre. Cumulable jusqu'à 30 %. Consommé au prochain dommage Air direct"],
+        "perLevel": "Par niveau supplémentaire : +2 % Dommages Air"
+      },
+      "es": {
+        "effects": ["+2% de daños de aire al lanzar un hechizo de fuego, agua o tierra. Acumulable hasta 30%. Se consume con el próximo daño directo de aire"],
+        "perLevel": "Por nivel adicional: +2% de daños de aire"
+      }
+    },
+    "Burn": {
+      "fr": {
+        "effects": ["4 % Dommages Feu"],
+        "perLevel": "Par niveau supplémentaire : +4 % Dommages Feu"
+      },
+      "es": {
+        "effects": ["4% de daños de fuego"],
+        "perLevel": "Por nivel adicional: +4% de daños de fuego"
+      }
+    },
+    "Poise": {
+      "fr": {
+        "effects": ["Après avoir subi une perte de 2 PM : 5 Volonté (3 tours)"],
+        "perLevel": "Par niveau supplémentaire : +5 Volonté"
+      },
+      "es": {
+        "effects": ["Tras sufrir una pérdida de 2 PM: 5 voluntad (3 turnos)"],
+        "perLevel": "Por nivel adicional: +5 voluntad"
+      }
+    },
+    "Prosperity": {
+      "fr": {
+        "effects": ["3 % aux bonus de caractéristiques reçus. Concerne tous les bonus de caractéristiques (Maîtrises, Résistances, Armure) reçus en combat et lancés par une autre entité que le porteur. La valeur est toujours arrondie à l'inférieur"],
+        "perLevel": "Par niveau supplémentaire : +3 % aux bonus de caractéristiques"
+      },
+      "es": {
+        "effects": ["3% a las bonificaciones de características recibidas. Afecta a todas las bonificaciones de características (dominios, resistencias, armadura) recibidas en combate y lanzadas por una entidad distinta del portador. El valor siempre se redondea hacia abajo"],
+        "perLevel": "Por nivel adicional: +3% a las bonificaciones de características"
+      }
+    },
+    "MP Return": {
+      "fr": {
+        "effects": ["Récupère 1 PM en tuant un ennemi (2 déclenchements par tour)"],
+        "perLevel": "Tous les 2 niveaux supplémentaires : +1 PM"
+      },
+      "es": {
+        "effects": ["Recupera 1 PM al matar a un enemigo (2 activaciones por turno)"],
+        "perLevel": "Cada 2 niveles adicionales: +1 PM"
+      }
+    },
+    "Ruin": {
+      "fr": {
+        "effects": ["5 % Dommages indirects"],
+        "perLevel": "Par niveau supplémentaire : +5 % Dommages indirects"
+      },
+      "es": {
+        "effects": ["5% de daños indirectos"],
+        "perLevel": "Por nivel adicional: +5% de daños indirectos"
+      }
+    },
+    "Last Resistance": {
+      "fr": {
+        "effects": ["Reçoit 20 Résistances en passant sous 20 % des PV max (une fois par combat)"],
+        "perLevel": "Par niveau supplémentaire : +20 Résistances"
+      },
+      "es": {
+        "effects": ["Recibe 20 de resistencias al bajar del 20% de los PdV máx. (una vez por combate)"],
+        "perLevel": "Por nivel adicional: +20 de resistencias"
+      }
+    },
+    "Vitality Well": {
+      "fr": {
+        "effects": ["Augmente de 5 % les vols de vie réalisés"],
+        "perLevel": "Par niveau supplémentaire : +5 % Vol de vie"
+      },
+      "es": {
+        "effects": ["Aumenta un 5% los robos de vida realizados"],
+        "perLevel": "Por nivel adicional: +5% de robo de vida"
+      }
+    },
+    "Cyclothymia": {
+      "fr": {
+        "effects": ["Tours pairs : 10 Volonté. Tours impairs : -10 Volonté"],
+        "perLevel": "Par niveau supplémentaire : +10 Volonté les tours pairs, -10 Volonté les tours impairs"
+      },
+      "es": {
+        "effects": ["Turnos pares: 10 voluntad. Turnos impares: -10 voluntad"],
+        "perLevel": "Por nivel adicional: +10 voluntad en turnos pares, -10 voluntad en turnos impares"
+      }
+    },
+    "Madness": {
+      "fr": {
+        "effects": ["6 % Dommages infligés en diagonale"],
+        "perLevel": "Par niveau supplémentaire : +6 % Dommages"
+      },
+      "es": {
+        "effects": ["6% de daños infligidos en diagonal"],
+        "perLevel": "Por nivel adicional: +6% de daños"
+      }
+    },
+    "Wakfu Conservation": {
+      "fr": {
+        "effects": ["-1 PW max. +1 PW en fin de tour si aucun PW n'a été dépensé pendant le tour"]
+      },
+      "es": {
+        "effects": ["-1 PW máx. +1 PW al final del turno si no se ha gastado ningún PW durante el turno"]
+      }
+    },
+    "Theory of Matter": {
+      "fr": {
+        "effects": ["50 % Coup critique, -50 % Dommages et soins"],
+        "perLevel": "Par niveau supplémentaire : +50 % Coup critique, -50 % Dommages et soins"
+      },
+      "es": {
+        "effects": ["50% de golpe crítico, -50% de daños y curas"],
+        "perLevel": "Por nivel adicional: +50% de golpe crítico, -50% de daños y curas"
+      }
+    },
+    "Dimensionality": {
+      "fr": {
+        "effects": ["Au premier tour du porteur : 1 PW (non régénérable)"]
+      },
+      "es": {
+        "effects": ["En el primer turno del portador: 1 PW (no regenerable)"]
+      }
+    },
+    "Determination": {
+      "fr": {
+        "effects": ["-15 % Dommages indirects reçus"],
+        "perLevel": "Tous les 2 niveaux supplémentaires : -15 % Dommages indirects reçus"
+      },
+      "es": {
+        "effects": ["-15% de daños indirectos recibidos"],
+        "perLevel": "Cada 2 niveles adicionales: -15% de daños indirectos recibidos"
+      }
+    },
+    "Slow Influence": {
+      "fr": {
+        "effects": ["1 % Coup critique par tour (max 30)"],
+        "perLevel": "Par niveau supplémentaire : +1 % Coup critique par tour"
+      },
+      "es": {
+        "effects": ["1% de golpe crítico por turno (máx. 30)"],
+        "perLevel": "Por nivel adicional: +1% de golpe crítico por turno"
+      }
+    },
+    "Focalization": {
+      "fr": {
+        "effects": ["-15 % Dommages infligés. En début de tour : 25 % Dommages infligés si un seul ennemi a été touché au tour précédent"]
+      },
+      "es": {
+        "effects": ["-15% de daños infligidos. Al principio del turno: 25% de daños infligidos si se golpeó a un solo enemigo en el turno anterior"]
+      }
+    },
+    "Poisoned Weapon": {
+      "fr": {
+        "effects": ["-20 % Dommages infligés avec une arme. En infligeant des dommages à un ennemi avec une arme à deux mains : Incurable (niveau : coût en PA de l'arme) sur l'ennemi et le porteur"],
+        "perLevel": "Par niveau supplémentaire : +5 % Dommages infligés avec une arme"
+      },
+      "es": {
+        "effects": ["-20% de daños infligidos con un arma. Al infligir daños a un enemigo con un arma a dos manos: Incurable (nivel: coste en PA del arma) sobre el enemigo y el portador"],
+        "perLevel": "Por nivel adicional: +5% de daños infligidos con un arma"
+      }
+    },
+    "Mania": {
+      "fr": {
+        "effects": ["Les dommages en mêlée retirent 50 % du niveau en Armure à la cible, -3 % Armure reçue"],
+        "perLevel": "Par niveau supplémentaire : +50 % du niveau en Armure retirée, -3 % Armure reçue"
+      },
+      "es": {
+        "effects": ["Los daños cuerpo a cuerpo quitan un 50% del nivel en armadura al objetivo, -3% de armadura recibida"],
+        "perLevel": "Por nivel adicional: +50% del nivel en armadura quitada, -3% de armadura recibida"
+      }
+    },
+    "Social Relations": {
+      "fr": {
+        "effects": ["2 % Dommages de dos les tours pairs, 2 % Dommages de face les tours impairs"],
+        "perLevel": "Par niveau supplémentaire : +2 % sur les deux effets"
+      },
+      "es": {
+        "effects": ["2% de daños por la espalda en los turnos pares, 2% de daños de frente en los turnos impares"],
+        "perLevel": "Por nivel adicional: +2% en ambos efectos"
+      }
+    },
+    "Clamor": {
+      "fr": {
+        "effects": ["-20 Volonté. Réduit de 1 la prochaine perte de PM subie. L'effet est réappliqué à chaque tour"],
+        "perLevel": "Tous les 2 niveaux supplémentaires : réduit 1 perte de PM de plus"
+      },
+      "es": {
+        "effects": ["-20 voluntad. Reduce en 1 la próxima pérdida de PM sufrida. El efecto se vuelve a aplicar cada turno"],
+        "perLevel": "Cada 2 niveles adicionales: reduce 1 pérdida de PM más"
+      }
+    },
+    "Berserk Lock": {
+      "fr": {
+        "effects": ["Quand les PV sont sous 50 % : 50 % du niveau en Tacle"],
+        "perLevel": "Par niveau supplémentaire : +50 % du niveau en Tacle"
+      },
+      "es": {
+        "effects": ["Cuando los PdV están por debajo del 50%: 50% del nivel en placaje"],
+        "perLevel": "Por nivel adicional: +50% del nivel en placaje"
+      }
+    },
+    "Vivacity": {
+      "fr": {
+        "effects": ["1 PA, -150 Résistance Élémentaire"],
+        "perLevel": "Par niveau supplémentaire : +75 Résistances"
+      },
+      "es": {
+        "effects": ["1 PA, -150 de resistencia elemental"],
+        "perLevel": "Por nivel adicional: +75 de resistencias"
+      }
+    },
+    "Endurance": {
+      "fr": {
+        "effects": ["-5 % aux malus de caractéristiques reçus. Concerne tous les malus de caractéristiques (Maîtrises, Résistances, Armure, Coup critique, etc.) reçus en combat et lancés par une autre entité que le porteur. La valeur est toujours arrondie à l'inférieur"],
+        "perLevel": "Par niveau supplémentaire : -5 %"
+      },
+      "es": {
+        "effects": ["-5% a los malus de características recibidos. Afecta a todos los malus de características (dominios, resistencias, armadura, golpe crítico, etc.) recibidos en combate y lanzados por una entidad distinta del portador. El valor siempre se redondea hacia abajo"],
+        "perLevel": "Por nivel adicional: -5%"
+      }
+    },
+    "Berserk Dodge": {
+      "fr": {
+        "effects": ["Quand les PV sont sous 50 % : 50 % du niveau en Esquive"],
+        "perLevel": "Par niveau supplémentaire : +50 % du niveau en Esquive"
+      },
+      "es": {
+        "effects": ["Cuando los PdV están por debajo del 50%: 50% del nivel en esquiva"],
+        "perLevel": "Por nivel adicional: +50% del nivel en esquiva"
+      }
+    },
+    "Devastation": {
+      "fr": {
+        "effects": ["1 PW, -30 Volonté"],
+        "perLevel": "Par niveau supplémentaire : +10 Volonté"
+      },
+      "es": {
+        "effects": ["1 PW, -30 voluntad"],
+        "perLevel": "Por nivel adicional: +10 voluntad"
+      }
+    },
+    "Blocking Expert": {
+      "fr": {
+        "effects": ["-50 Résistance Élémentaire, -15 % Dommages reçus pendant une Parade"]
+      },
+      "es": {
+        "effects": ["-50 de resistencia elemental, -15% de daños recibidos durante una anticipación"]
+      }
+    },
+    "Distance Barrier": {
+      "fr": {
+        "effects": ["Réduit les dommages à distance subis de 50 % du niveau, 2 fois par tour"],
+        "perLevel": "Par niveau supplémentaire : +2 fois par tour"
+      },
+      "es": {
+        "effects": ["Reduce los daños a distancia sufridos en un 50% del nivel, 2 veces por turno"],
+        "perLevel": "Por nivel adicional: +2 veces por turno"
+      }
+    },
+    "Visibility": {
+      "fr": {
+        "effects": ["1 Portée, -300 Tacle, -300 Esquive"],
+        "perLevel": "Par niveau supplémentaire : +150 Tacle, +150 Esquive"
+      },
+      "es": {
+        "effects": ["1 alcance, -300 placaje, -300 esquiva"],
+        "perLevel": "Por nivel adicional: +150 placaje, +150 esquiva"
+      }
+    },
+    "Wall": {
+      "fr": {
+        "effects": ["En début de combat : 150 % du niveau en Armure"],
+        "perLevel": "Par niveau supplémentaire : +150 % du niveau en Armure"
+      },
+      "es": {
+        "effects": ["Al principio del combate: 150% del nivel en armadura"],
+        "perLevel": "Por nivel adicional: +150% del nivel en armadura"
+      }
+    },
+    "Melee Barrier": {
+      "fr": {
+        "effects": ["Réduit les dommages en mêlée subis de 50 % du niveau, 2 fois par tour"],
+        "perLevel": "Par niveau supplémentaire : +2 fois par tour"
+      },
+      "es": {
+        "effects": ["Reduce los daños cuerpo a cuerpo sufridos en un 50% del nivel, 2 veces por turno"],
+        "perLevel": "Por nivel adicional: +2 veces por turno"
+      }
+    },
+    "Swiftness": {
+      "fr": {
+        "effects": ["1 PM, -20 % Dommages infligés"],
+        "perLevel": "Par niveau supplémentaire : +10 % Dommages infligés"
+      },
+      "es": {
+        "effects": ["1 PM, -20% de daños infligidos"],
+        "perLevel": "Por nivel adicional: +10% de daños infligidos"
+      }
+    },
+    "Slow Evasion": {
+      "fr": {
+        "effects": ["3 % Parade par tour (max 40)"],
+        "perLevel": "Par niveau supplémentaire : +3 % Parade"
+      },
+      "es": {
+        "effects": ["3% de anticipación por turno (máx. 40)"],
+        "perLevel": "Por nivel adicional: +3% de anticipación"
+      }
+    },
+    "Topology": {
+      "fr": {
+        "effects": ["En début de combat : toute l'Esquive du porteur est convertie en Armure. L'Esquive convertie est perdue"],
+        "perLevel": "Par niveau supplémentaire : l'Armure gagnée augmente de 100 %"
+      },
+      "es": {
+        "effects": ["Al principio del combate: toda la esquiva del portador se convierte en armadura. La esquiva convertida se pierde"],
+        "perLevel": "Por nivel adicional: la armadura obtenida aumenta un 100%"
+      }
+    },
+    "Cyclical Ruin": {
+      "fr": {
+        "effects": ["20 % Dommages indirects les tours pairs"]
+      },
+      "es": {
+        "effects": ["20% de daños indirectos en los turnos pares"]
+      }
+    },
+    "Frenzy": {
+      "fr": {
+        "effects": ["-20 % Dommages infligés. En début de tour : 10 % Dommages infligés par ennemi touché au tour précédent"]
+      },
+      "es": {
+        "effects": ["-20% de daños infligidos. Al principio del turno: 10% de daños infligidos por cada enemigo golpeado en el turno anterior"]
+      }
+    },
+    "Berserk Block": {
+      "fr": {
+        "effects": ["Quand les PV sont sous 50 % : 5 % Parade"],
+        "perLevel": "Par niveau supplémentaire : +5 % Parade"
+      },
+      "es": {
+        "effects": ["Cuando los PdV están por debajo del 50%: 5% de anticipación"],
+        "perLevel": "Por nivel adicional: +5% de anticipación"
+      }
+    },
+    "Stupefaction": {
+      "fr": {
+        "effects": ["En début de combat : 5 % Coup critique (1 tour) et 5 % du niveau en Maîtrise Critique (1 tour)"],
+        "perLevel": "Par niveau supplémentaire : +5 % pour les deux effets"
+      },
+      "es": {
+        "effects": ["Al principio del combate: 5% de golpe crítico (1 turno) y 5% del nivel en dominio crítico (1 turno)"],
+        "perLevel": "Por nivel adicional: +5% en ambos efectos"
+      }
+    },
+    "Fury": {
+      "fr": {
+        "effects": ["-15 % Dommages infligés. En début de tour : 5 % Dommages infligés par entité touchée au tour précédent"]
+      },
+      "es": {
+        "effects": ["-15% de daños infligidos. Al principio del turno: 5% de daños infligidos por cada entidad golpeada en el turno anterior"]
+      }
+    },
+    "Integrity": {
+      "fr": {
+        "effects": ["En soignant un allié qui a moins de 15 % de PV : soin de 7 % des PV max de la cible"],
+        "perLevel": "Par niveau supplémentaire : soin allié +7 % des PV max de la cible"
+      },
+      "es": {
+        "effects": ["Al curar a un aliado con menos del 15% de PdV: cura un 7% de los PdV máx. del objetivo"],
+        "perLevel": "Por nivel adicional: cura al aliado +7% de los PdV máx. del objetivo"
+      }
+    },
+    "Resolute": {
+      "fr": {
+        "effects": ["Après avoir subi une perte de 3 PA : 10 Volonté (3 tours)"],
+        "perLevel": "Par niveau supplémentaire : +10 Volonté"
+      },
+      "es": {
+        "effects": ["Tras sufrir una pérdida de 3 PA: 10 voluntad (3 turnos)"],
+        "perLevel": "Por nivel adicional: +10 voluntad"
+      }
+    },
+    "Save": {
+      "fr": {
+        "effects": ["En fin de tour : les PA non utilisés sont reportés au tour suivant (1 PA max)"],
+        "perLevel": "Tous les 2 niveaux supplémentaires : +1 PA max"
+      },
+      "es": {
+        "effects": ["Al final del turno: los PA no utilizados se trasladan al turno siguiente (1 PA máx.)"],
+        "perLevel": "Cada 2 niveles adicionales: +1 PA máx."
+      }
+    },
+    "Devastate": {
+      "fr": {
+        "effects": ["En début de combat : toutes les Maîtrises +5 % du niveau, toutes les Résistances +3"],
+        "perLevel": "Par niveau supplémentaire : +5 % du niveau en Maîtrises, +3 Résistances"
+      },
+      "es": {
+        "effects": ["Al principio del combate: todos los dominios +5% del nivel, todas las resistencias +3"],
+        "perLevel": "Por nivel adicional: +5% del nivel en dominios, +3 de resistencias"
+      }
+    },
+    "Lone Wolf": {
+      "fr": {
+        "effects": ["Si aucun allié n'est à 1 à 4 cases du porteur : 2 % Dommages infligés"],
+        "perLevel": "Par niveau supplémentaire : +2 % Dommages"
+      },
+      "es": {
+        "effects": ["Si no hay aliados a 1-4 casillas del portador: 2% de daños infligidos"],
+        "perLevel": "Por nivel adicional: +2% de daños"
+      }
+    },
+    "Lightness": {
+      "fr": {
+        "effects": ["Après avoir subi une perte de 3 PM : 10 Volonté (3 tours)"],
+        "perLevel": "Par niveau supplémentaire : +10 Volonté"
+      },
+      "es": {
+        "effects": ["Tras sufrir una pérdida de 3 PM: 10 voluntad (3 turnos)"],
+        "perLevel": "Por nivel adicional: +10 voluntad"
+      }
+    },
+    "Moon Scales": {
+      "fr": {
+        "effects": ["3 % Armure reçue"],
+        "perLevel": "Par niveau supplémentaire : +3 % Armure reçue"
+      },
+      "es": {
+        "effects": ["3% de armadura recibida"],
+        "perLevel": "Por nivel adicional: +3% de armadura recibida"
+      }
+    },
+    "Spines": {
+      "fr": {
+        "effects": ["Réaliser une Parade donne Préparation (+1 niv.)"],
+        "perLevel": "Par niveau supplémentaire : +1 niv. de Préparation"
+      },
+      "es": {
+        "effects": ["Realizar una anticipación otorga Preparación (+1 niv.)"],
+        "perLevel": "Por nivel adicional: +1 niv. de Preparación"
+      }
+    },
+    "Secret of Life": {
+      "fr": {
+        "effects": ["En début de combat : réduit la Maîtrise Soin à 0, 10 % Soins réalisés"]
+      },
+      "es": {
+        "effects": ["Al principio del combate: reduce el dominio cura a 0, 10% de curas realizadas"]
+      }
+    },
+    "Critical Hit Expert": {
+      "fr": {
+        "effects": ["En fin de tour, si un coup critique a été réalisé : soin de 2 % des PV perdus du lanceur"],
+        "perLevel": "Par niveau supplémentaire : +2 % des PV perdus"
+      },
+      "es": {
+        "effects": ["Al final del turno, si se ha realizado un golpe crítico: cura un 2% de los PdV perdidos del lanzador"],
+        "perLevel": "Por nivel adicional: +2% de los PdV perdidos"
+      }
+    },
+    "Carnage": {
+      "fr": {
+        "effects": ["Quand les PV sont au-dessus de 90 % : 15 % du niveau en Maîtrise Élémentaire"],
+        "perLevel": "Par niveau supplémentaire : +15 % du niveau en Maîtrises Élémentaires"
+      },
+      "es": {
+        "effects": ["Cuando los PdV están por encima del 90%: 15% del nivel en dominio elemental"],
+        "perLevel": "Por nivel adicional: +15% del nivel en dominios elementales"
+      }
+    },
+    "Tolerance": {
+      "fr": {
+        "effects": ["En fin de tour : 50 % des PM non utilisés sont reportés au tour suivant (1 PM max)"],
+        "perLevel": "Par niveau supplémentaire : +1 PM max"
+      },
+      "es": {
+        "effects": ["Al final del turno: el 50% de los PM no utilizados se trasladan al turno siguiente (1 PM máx.)"],
+        "perLevel": "Por nivel adicional: +1 PM máx."
+      }
+    },
+    "Berserk Critical": {
+      "fr": {
+        "effects": ["Quand les PV sont sous 50 % : 5 % Coup critique"],
+        "perLevel": "Par niveau supplémentaire : +5 % Coup critique"
+      },
+      "es": {
+        "effects": ["Cuando los PdV están por debajo del 50%: 5% de golpe crítico"],
+        "perLevel": "Por nivel adicional: +5% de golpe crítico"
+      }
+    },
+    "Healing": {
+      "fr": {
+        "effects": ["5 % Points de Vie (bonus sur le modificateur de PV)"],
+        "perLevel": "Par niveau supplémentaire : +5 % PV"
+      },
+      "es": {
+        "effects": ["5% de puntos de vida (bonificación al modificador de PdV)"],
+        "perLevel": "Por nivel adicional: +5% de PdV"
+      }
+    },
+    "Distant Ambush": {
+      "fr": {
+        "effects": ["4 % Dommages infligés sur les cibles à 2 cases (1 case entre le porteur et la cible)"],
+        "perLevel": "Par niveau supplémentaire : +4 % Dommages"
+      },
+      "es": {
+        "effects": ["4% de daños infligidos a los objetivos a 2 casillas (1 casilla entre el portador y el objetivo)"],
+        "perLevel": "Por nivel adicional: +4% de daños"
+      }
+    },
+    "Secondary Devastation": {
+      "fr": {
+        "effects": ["En début de combat : 3 % Coup critique, 3 % Parade, 3 Volonté"],
+        "perLevel": "Tous les 2 niveaux supplémentaires : +3 % Coup critique, +3 % Parade, +3 Volonté"
+      },
+      "es": {
+        "effects": ["Al principio del combate: 3% de golpe crítico, 3% de anticipación, 3 voluntad"],
+        "perLevel": "Cada 2 niveles adicionales: +3% de golpe crítico, +3% de anticipación, +3 voluntad"
+      }
+    },
+    "Obstinacy": {
+      "fr": {
+        "effects": ["Après avoir subi une perte de 2 PA : 5 Volonté (3 tours)"],
+        "perLevel": "Par niveau supplémentaire : +5 Volonté"
+      },
+      "es": {
+        "effects": ["Tras sufrir una pérdida de 2 PA: 5 voluntad (3 turnos)"],
+        "perLevel": "Por nivel adicional: +5 voluntad"
+      }
+    },
+    "Persistence": {
+      "fr": {
+        "effects": ["En fin de tour, si le porteur a 6 PA ou plus : 60 Résistance Élémentaire (2 tours)"]
+      },
+      "es": {
+        "effects": ["Al final del turno, si el portador tiene 6 PA o más: 60 de resistencia elemental (2 turnos)"]
+      }
+    },
+    "Critical Shield": {
+      "fr": {
+        "effects": ["5 Résistance Critique"],
+        "perLevel": "Par niveau supplémentaire : +5 Résistance Critique"
+      },
+      "es": {
+        "effects": ["5 de resistencia crítica"],
+        "perLevel": "Por nivel adicional: +5 de resistencia crítica"
+      }
+    },
+    "Constant Evasion": {
+      "fr": {
+        "effects": ["3 % Parade"],
+        "perLevel": "Par niveau supplémentaire : +3 % Parade"
+      },
+      "es": {
+        "effects": ["3% de anticipación"],
+        "perLevel": "Por nivel adicional: +3% de anticipación"
+      }
+    },
+    "Scrupulosity": {
+      "fr": {
+        "effects": ["2 % Dommages infligés sur les cibles à 5 cases ou plus"],
+        "perLevel": "Par niveau supplémentaire : +2 % Dommages"
+      },
+      "es": {
+        "effects": ["2% de daños infligidos a los objetivos a 5 casillas o más"],
+        "perLevel": "Por nivel adicional: +2% de daños"
+      }
+    },
+    "Vital Influence": {
+      "fr": {
+        "effects": ["Quand les PV sont au-dessus de 90 % : 4 % Coup critique"],
+        "perLevel": "Par niveau supplémentaire : +4 % Coup critique"
+      },
+      "es": {
+        "effects": ["Cuando los PdV están por encima del 90%: 4% de golpe crítico"],
+        "perLevel": "Por nivel adicional: +4% de golpe crítico"
+      }
+    },
+    "Bashell": {
+      "fr": {
+        "effects": ["6 % Dommages infligés sur une cible qui a de l'Armure"],
+        "perLevel": "Par niveau supplémentaire : +6 % Dommages"
+      },
+      "es": {
+        "effects": ["6% de daños infligidos a un objetivo con armadura"],
+        "perLevel": "Por nivel adicional: +6% de daños"
+      }
+    },
+    "Profit": {
+      "fr": {
+        "effects": ["Récupère 1 PA en retirant 1 PA ou 1 PM à un ennemi (1 max par tour)"],
+        "perLevel": "Par niveau supplémentaire : +1 max par tour"
+      },
+      "es": {
+        "effects": ["Recupera 1 PA al quitar 1 PA o 1 PM a un enemigo (1 máx. por turno)"],
+        "perLevel": "Por nivel adicional: +1 máx. por turno"
+      }
+    },
+    "Blood Stains": {
+      "fr": {
+        "effects": ["Pour chaque malus ou perte appliqué à un ennemi : Taches de sang +2 niv. (Taches de sang : 1 % de dommages reçus du lanceur, max 40 %)"],
+        "perLevel": "Par niveau supplémentaire : +2 niv. de Taches de sang"
+      },
+      "es": {
+        "effects": ["Por cada malus o pérdida aplicada a un enemigo: Manchas de sangre +2 niv. (Manchas de sangre: 1% de daños recibidos del lanzador, máx. 40%)"],
+        "perLevel": "Por nivel adicional: +2 niv. de Manchas de sangre"
+      }
+    },
+    "Conservation": {
+      "fr": {
+        "effects": ["Quand les PV sont au-dessus de 90 % : 10 % Parade"],
+        "perLevel": "Par niveau supplémentaire : +10 % Parade"
+      },
+      "es": {
+        "effects": ["Cuando los PdV están por encima del 90%: 10% de anticipación"],
+        "perLevel": "Por nivel adicional: +10% de anticipación"
+      }
+    },
+    "Direct Force of Will": {
+      "fr": {
+        "effects": ["Hors de votre tour : -4 Volonté. Pendant votre tour : 3 Volonté"],
+        "perLevel": "Par niveau supplémentaire : -4 Volonté hors du tour, +3 Volonté pendant le tour"
+      },
+      "es": {
+        "effects": ["Fuera de tu turno: -4 voluntad. Durante tu turno: 3 voluntad"],
+        "perLevel": "Por nivel adicional: -4 voluntad fuera del turno, +3 voluntad durante el turno"
+      }
+    },
+    "Paradoxical Influence": {
+      "fr": {
+        "effects": ["Si un coup non critique est réalisé avec un sort élémentaire : 5 % Coup critique au tour suivant"],
+        "perLevel": "Par niveau supplémentaire : +5 % Coup critique"
+      },
+      "es": {
+        "effects": ["Si se realiza un golpe no crítico con un hechizo elemental: 5% de golpe crítico en el turno siguiente"],
+        "perLevel": "Por nivel adicional: +5% de golpe crítico"
+      }
+    },
+    "Light Strength": {
+      "fr": {
+        "effects": ["Tant que le porteur n'a pas d'Armure : 3 % Dommages infligés"],
+        "perLevel": "Par niveau supplémentaire : +3 % Dommages"
+      },
+      "es": {
+        "effects": ["Mientras el portador no tenga armadura: 3% de daños infligidos"],
+        "perLevel": "Por nivel adicional: +3% de daños"
+      }
+    },
+    "Critical Scale": {
+      "fr": {
+        "effects": ["À chaque sort lancé sans coup critique : 2 % Coup critique. Le bonus est perdu au prochain sort critique"],
+        "perLevel": "Par niveau supplémentaire : +2 % Coup critique"
+      },
+      "es": {
+        "effects": ["Cada vez que se lanza un hechizo sin golpe crítico: 2% de golpe crítico. La bonificación se pierde con el próximo hechizo crítico"],
+        "perLevel": "Por nivel adicional: +2% de golpe crítico"
+      }
+    },
+    "Vital Agility": {
+      "fr": {
+        "effects": ["En début de tour, si les PV sont au-dessus de 90 % : 1 PM"]
+      },
+      "es": {
+        "effects": ["Al principio del turno, si los PdV están por encima del 90%: 1 PM"]
+      }
+    },
+    "Reprisal": {
+      "fr": {
+        "effects": ["En subissant des dommages directs à distance : 6 % Dommages infligés supplémentaires sur l'attaquant (1 tour, non cumulable)"],
+        "perLevel": "Par niveau supplémentaire : +6 % Dommages"
+      },
+      "es": {
+        "effects": ["Al sufrir daños directos a distancia: 6% de daños infligidos adicionales al atacante (1 turno, no acumulable)"],
+        "perLevel": "Por nivel adicional: +6% de daños"
+      }
+    },
+    "Embellishement": {
+      "fr": {
+        "effects": ["En fin de tour, par ennemi au contact : 1 % Dommages infligés pour le tour suivant"],
+        "perLevel": "Par niveau supplémentaire : +1 % Dommages"
+      },
+      "es": {
+        "effects": ["Al final del turno, por cada enemigo en contacto: 1% de daños infligidos para el turno siguiente"],
+        "perLevel": "Por nivel adicional: +1% de daños"
+      }
+    },
+    "Rear Shield": {
+      "fr": {
+        "effects": ["5 Résistance Dos"],
+        "perLevel": "Par niveau supplémentaire : +5 Résistance Dos"
+      },
+      "es": {
+        "effects": ["5 de resistencia por la espalda"],
+        "perLevel": "Por nivel adicional: +5 de resistencia por la espalda"
+      }
+    },
+    "Critical Consolation": {
+      "fr": {
+        "effects": ["À chaque sort lancé sans coup critique : +6 % Dommages critiques (cumulable jusqu'à 40 %). Le bonus est perdu au prochain sort critique"],
+        "perLevel": "Par niveau supplémentaire : +6 % Dommages critiques"
+      },
+      "es": {
+        "effects": ["Cada vez que se lanza un hechizo sin golpe crítico: +6% de daños críticos (acumulable hasta 40%). La bonificación se pierde con el próximo hechizo crítico"],
+        "perLevel": "Por nivel adicional: +6% de daños críticos"
+      }
+    },
+    "Vital Strength": {
+      "fr": {
+        "effects": ["En début de tour, si les PV sont au-dessus de 90 % : 1 PA"]
+      },
+      "es": {
+        "effects": ["Al principio del turno, si los PdV están por encima del 90%: 1 PA"]
+      }
+    },
+    "Offensive Block": {
+      "fr": {
+        "effects": ["En réalisant une Parade sur une attaque ennemie directe : 2 % Dommages infligés (1 tour), -10 % Parade"],
+        "perLevel": "Par niveau supplémentaire : +2 % Dommages"
+      },
+      "es": {
+        "effects": ["Al realizar una anticipación ante un ataque enemigo directo: 2% de daños infligidos (1 turno), -10% de anticipación"],
+        "perLevel": "Por nivel adicional: +2% de daños"
+      }
+    },
+    "Tactical Critical": {
+      "fr": {
+        "effects": ["3 % Dommages critiques infligés si la cible a plus de 50 % de PV, -3 % si elle a 50 % de PV ou moins"],
+        "perLevel": "Par niveau supplémentaire : +3 % Dommages critiques si PV > 50 %, -3 % si PV <= 50 %"
+      },
+      "es": {
+        "effects": ["3% de daños críticos infligidos si el objetivo tiene más del 50% de PdV, -3% si tiene el 50% o menos"],
+        "perLevel": "Por nivel adicional: +3% de daños críticos si PdV > 50%, -3% si PdV <= 50%"
+      }
+    },
+    "Neutrality": {
+      "fr": {
+        "effects": ["Au début du premier tour, si les maîtrises secondaires sont <= 0 : 8 % Dommages infligés"],
+        "perLevel": "Par niveau supplémentaire : +8 % Dommages"
+      },
+      "es": {
+        "effects": ["Al principio del primer turno, si los dominios secundarios son <= 0: 8% de daños infligidos"],
+        "perLevel": "Por nivel adicional: +8% de daños"
+      }
+    },
+    "Pretension": {
+      "fr": {
+        "effects": ["Au début du premier tour, si les maîtrises secondaires sont <= 0 : 5 % Parade"],
+        "perLevel": "Par niveau supplémentaire : +5 % Parade"
+      },
+      "es": {
+        "effects": ["Al principio del primer turno, si los dominios secundarios son <= 0: 5% de anticipación"],
+        "perLevel": "Por nivel adicional: +5% de anticipación"
+      }
+    },
+    "Last Breath": {
+      "fr": {
+        "effects": ["Quand le porteur commence son tour sous 20 % de PV : 3 % Dommages infligés (1 tour) et 50 % du niveau en Armure"],
+        "perLevel": "Par niveau supplémentaire : +3 % Dommages infligés, +50 % du niveau en Armure"
+      },
+      "es": {
+        "effects": ["Cuando el portador empieza su turno por debajo del 20% de PdV: 3% de daños infligidos (1 turno) y 50% del nivel en armadura"],
+        "perLevel": "Por nivel adicional: +3% de daños infligidos, +50% del nivel en armadura"
+      }
+    },
+    "Firm Foot": {
+      "fr": {
+        "effects": ["Finir son tour au contact d'un ennemi lui applique -5 % Soins réalisés (1 tour)"],
+        "perLevel": "Par niveau supplémentaire : -5 % Soins"
+      },
+      "es": {
+        "effects": ["Terminar el turno en contacto con un enemigo le aplica -5% de curas realizadas (1 turno)"],
+        "perLevel": "Por nivel adicional: -5% de curas"
+      }
+    },
+    "Sensitivity": {
+      "fr": {
+        "effects": ["S'il y a deux alliés ou plus à 1 à 4 cases du porteur : 2 % Dommages infligés"],
+        "perLevel": "Par niveau supplémentaire : +2 % Dommages"
+      },
+      "es": {
+        "effects": ["Si hay dos aliados o más a 1-4 casillas del portador: 2% de daños infligidos"],
+        "perLevel": "Por nivel adicional: +2% de daños"
+      }
+    },
+    "Raw Power": {
+      "fr": {
+        "effects": ["En début de combat : -1 PW max. Pour chaque PW dépensé pendant le tour : 2 % Dommages infligés (1 tour, max 30)"],
+        "perLevel": "Par niveau supplémentaire : -1 PW max, +2 % Dommages"
+      },
+      "es": {
+        "effects": ["Al principio del combate: -1 PW máx. Por cada PW gastado durante el turno: 2% de daños infligidos (1 turno, máx. 30)"],
+        "perLevel": "Por nivel adicional: -1 PW máx., +2% de daños"
+      }
+    },
+    "Brawling": {
+      "fr": {
+        "effects": ["-1 Portée, +50 % du niveau en Tacle et Esquive"],
+        "perLevel": "Par niveau supplémentaire : +50 % du niveau en Tacle et Esquive"
+      },
+      "es": {
+        "effects": ["-1 alcance, +50% del nivel en placaje y esquiva"],
+        "perLevel": "Por nivel adicional: +50% del nivel en placaje y esquiva"
+      }
+    },
+    "Critical Preparation": {
+      "fr": {
+        "effects": ["À chaque coup critique réalisé (5 déclenchements par tour) : Préparation (+2 niv.)"],
+        "perLevel": "Par niveau supplémentaire : +2 niv. de Préparation"
+      },
+      "es": {
+        "effects": ["Cada vez que se realiza un golpe crítico (5 activaciones por turno): Preparación (+2 niv.)"],
+        "perLevel": "Por nivel adicional: +2 niv. de Preparación"
+      }
+    },
+    "Locking": {
+      "fr": {
+        "effects": ["4 % Dommages infligés sur les cibles hors ligne de vue situées à 3 cases ou plus du porteur"],
+        "perLevel": "Par niveau supplémentaire : +4 % Dommages"
+      },
+      "es": {
+        "effects": ["4% de daños infligidos a los objetivos fuera de la línea de visión a 3 casillas o más del portador"],
+        "perLevel": "Por nivel adicional: +4% de daños"
+      }
+    },
+    "Delay": {
+      "fr": {
+        "effects": ["En début de tour, si aucun PW n'a été utilisé au tour précédent : 4 % Dommages infligés et 4 % Soins réalisés"],
+        "perLevel": "Par niveau supplémentaire : +4 % Dommages, +4 % Soins"
+      },
+      "es": {
+        "effects": ["Al principio del turno, si no se usó ningún PW en el turno anterior: 4% de daños infligidos y 4% de curas realizadas"],
+        "perLevel": "Por nivel adicional: +4% de daños, +4% de curas"
+      }
+    },
+    "Carapace": {
+      "fr": {
+        "effects": ["-2 PA max, 75 Résistance Élémentaire"],
+        "perLevel": "Par niveau supplémentaire : +1 PA"
+      },
+      "es": {
+        "effects": ["-2 PA máx., 75 de resistencia elemental"],
+        "perLevel": "Por nivel adicional: +1 PA"
+      }
+    },
+    "Heavy Armor": {
+      "fr": {
+        "effects": ["-1 PM max, 5 % Dommages infligés"],
+        "perLevel": "Par niveau supplémentaire : +5 % Dommages"
+      },
+      "es": {
+        "effects": ["-1 PM máx., 5% de daños infligidos"],
+        "perLevel": "Por nivel adicional: +5% de daños"
+      }
+    },
+    "Featherweight": {
+      "fr": {
+        "effects": ["En début de combat, par PM au-delà de 4 : 2 % Dommages infligés (maximum 24)"],
+        "perLevel": "Par niveau supplémentaire : +2 % Dommages infligés par PM"
+      },
+      "es": {
+        "effects": ["Al principio del combate, por cada PM por encima de 4: 2% de daños infligidos (máximo 24)"],
+        "perLevel": "Por nivel adicional: +2% de daños infligidos por PM"
+      }
+    }
+  }
+}

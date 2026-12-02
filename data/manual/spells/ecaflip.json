@@ -1,0 +1,371 @@
+{
+  "class": "Ecaflip",
+  "wiki": "https://wakfu.wiki.gg/wiki/Ecaflip",
+  "pageLastEdited": "3 October 2026",
+  "latestVersionOnPage": "1.92",
+  "source": "wakfu.wiki.gg, read 29 Nov 2026. Damage values are min-max (level 1 - max spell level). Not checked in game.",
+  "checkedInGame": false,
+  "spells": [
+    {
+      "name": "Loaded Dice",
+      "element": "fire",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Damage: 2-65. 50% chance of a second damage line (+1% per Lucky Day level). On kill: regains 2 AP"
+    },
+    {
+      "name": "Craps",
+      "element": "fire",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Enemies: Damage: 2-60. Preparation 1-30 on an ally, 1-60 on the Ecaflip"
+    },
+    {
+      "name": "D-Six",
+      "element": "fire",
+      "level": 9,
+      "cost": "6 AP, 1 WP",
+      "effect": "Damage: 7-247. Each use makes the next cost 1 AP less (resets when the deck is shuffled)"
+    },
+    {
+      "name": "Dice Roulette",
+      "element": "fire",
+      "level": 15,
+      "cost": "4 AP",
+      "effect": "Size 3 around the Ecaflip: enemies Damage: 4-121; allies heal 6-66 and gain 5-30% damage inflicted"
+    },
+    {
+      "name": "Yowling",
+      "element": "fire",
+      "level": 21,
+      "cost": "6 AP, 1 WP",
+      "effect": "Cross area, Damage: 6-197. Per target hit: 5% max HP health steal and 5% max HP Armor"
+    },
+    {
+      "name": "Rough Tongue",
+      "element": "water",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Pulls target 2 cells. Enemy Damage: 3-98; ally Healing: 6-53"
+    },
+    {
+      "name": "Up to Scratch",
+      "element": "water",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Teleports along a 3-cell line: melee Damage: 3-98 to enemies, Healing: 5-50 to allies in the path"
+    },
+    {
+      "name": "Fleahopper",
+      "element": "water",
+      "level": 11,
+      "cost": "4 AP",
+      "effect": "Enemy Damage: 4-111, rebounds within 3 cells: 5-139 and 6-167. Allies: Healing 8-61 (chain)"
+    },
+    {
+      "name": "Paws Off",
+      "element": "water",
+      "level": 17,
+      "cost": "2 AP",
+      "effect": "Pushes 1 cell per Water spell cast earlier this turn. Enemy Damage: 2-65; ally Healing: 4-35"
+    },
+    {
+      "name": "Fleeflee",
+      "element": "water",
+      "level": 23,
+      "cost": "4 AP",
+      "effect": "Ally: 1 MP (1 turn), 1 WP, Healing 6-50. Enemy: -1 WP and Damage: 4-141"
+    },
+    {
+      "name": "Heads or Tails",
+      "element": "earth",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Enemy: Damage: 3-91, 50% health steal. Ally: Healing 6-50 to ally and the Ecaflip"
+    },
+    {
+      "name": "All In",
+      "element": "earth",
+      "level": 7,
+      "cost": "1 AP per AP used (max 10)",
+      "effect": "Damage: 1-19 per AP used. 50% chance to regain the AP. +5 per card in the discard pile"
+    },
+    {
+      "name": "Battle",
+      "element": "earth",
+      "level": 13,
+      "cost": "4 AP, 1 WP",
+      "effect": "Damage: 5-164. Win: +2 AP and 20% Critical Hit (2 turns). Loss: -2 AP. 50% base win chance, ±1% per % HP difference"
+    },
+    {
+      "name": "All or Nothing",
+      "element": "earth",
+      "level": 19,
+      "cost": "2 AP",
+      "effect": "Damage: 3-98. 50% chance the Ecaflip also takes the damage (adjusted by relative HP)"
+    },
+    {
+      "name": "Three Cards",
+      "element": "earth",
+      "level": 25,
+      "cost": "5 AP, 1 WP",
+      "effect": "3-cell line: enemies Damage: 6-167, allies Healing 12-92. Per card in hand: +1-27 damage, +2-15 healing. Discards the hand"
+    },
+    {
+      "name": "Roll Again",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Discards cards and draws 3. Per discarded card: 15% Critical Hit (2 turns)"
+    },
+    {
+      "name": "The Croquette",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Tarot: 50% more healing performed; heals apply at end of the target's turn"
+    },
+    {
+      "name": "God Ouginak",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Tarot: 50% more healing performed; neutral spells cost 1 AP less, max range 1"
+    },
+    {
+      "name": "Ecaflip's Crawlies",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Tarot aura (1 turn): fighters entering an adjacent cell are pushed 1 cell; the Ecaflip gains 20 Elemental Resistance"
+    },
+    {
+      "name": "The Hairy Hermit",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Tarot: -4 MP; summons a Cat Tree"
+    },
+    {
+      "name": "Hairy Moon",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Tarot: target +20% damage inflicted and 35% Critical Hit; the Ecaflip -15% damage inflicted"
+    },
+    {
+      "name": "Fickle Dice",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Tarot: next 6 spells alternate -50%/+50% damage and +50%/-50% healing"
+    },
+    {
+      "name": "Black Bow Meow",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Tarot: 66 Elemental Resistance; summons a Black Bow Meow (5 AP, 4 MP, 20% of max HP); its damage taken is replicated on the Ecaflip"
+    },
+    {
+      "name": "Wheel of Fortune",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Tarot: sets Critical Hit to 50%. Each crit: +50% damage, -20% crit. Each non-crit: -50% damage, +20% crit"
+    },
+    {
+      "name": "Meowtyrdom",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Tarot: allies in area gain Armor = 25% of the caster's current HP; caster loses 50% of current HP"
+    },
+    {
+      "name": "The God Ecaflip",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Tarot: 3 AP (1 turn) and 20% Critical Hit (2 turns)"
+    },
+    {
+      "name": "Misadventure",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Tarot: target -20% damage inflicted, -1 max MP, 75 Elemental Resistance (1 turn)"
+    },
+    {
+      "name": "Misfortune",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Tarot: converts the target's % Critical Hit into % Block 1:1 (1 turn)"
+    },
+    {
+      "name": "Ecaflip's Fate",
+      "element": "light",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Light Damage: 0-122. If the target is alive at the Ecaflip's next turn, the Ecaflip takes the same damage"
+    },
+    {
+      "name": "Universe",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Tarot: steals 4 Range, 3 MP, 2 AP and 1 WP. If not played: converts Lucky Day into Armor"
+    },
+    {
+      "name": "Feline Leap",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 AP",
+      "effect": "Teleports to the targeted cell (or onto a Cat Tree)"
+    },
+    {
+      "name": "Double or Quits",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Draws the next three tarot cards and plays them on the Ecaflip"
+    },
+    {
+      "name": "Topkaj",
+      "element": "neutral",
+      "level": 15,
+      "cost": "3 AP",
+      "effect": "KO'd ally: revives with 25% max HP, In Recovery, 2 MP (2 turns). On the Ecaflip: crit bonus and +1 MP (2 turns) for the Ecaflip and nearby allies"
+    },
+    {
+      "name": "Felintuition",
+      "element": "light",
+      "level": 30,
+      "cost": "2 AP",
+      "effect": "Cross glyph. Start of turn: allies heal 1-38 Light and +2 Dodge; enemies take 1-74 Light and -2 Dodge (1 turn)"
+    },
+    {
+      "name": "Life Token",
+      "element": "neutral",
+      "level": 45,
+      "cost": "2 AP, 1 WP",
+      "effect": "Ally survives one lethal attack with 1 HP (1 turn). If still held at the Ecaflip's next turn, the Ecaflip's HP is set to the carrier's HP"
+    },
+    {
+      "name": "Spell Strike",
+      "element": "light",
+      "level": 60,
+      "cost": "1 AP, 1 WP",
+      "effect": "Caster: draws a discarded card, discards others, +10% damage inflicted (2 turns) per discarded card. Enemy: random Light Damage 1-32 to 4-131; black cards +50% health steal, white +50% damage"
+    },
+    {
+      "name": "Clubs",
+      "element": "neutral",
+      "level": 90,
+      "cost": "3 AP",
+      "effect": "Pushes adjacent targets 2 cells. Ally: Clubs (2 turns). Enemy: Cataplasm (2 turns)"
+    }
+  ],
+  "passives": [
+    {
+      "name": "Misadventure",
+      "level": 10,
+      "effect": "Adds the Misadventure tarot card and an extra card in the draw pile"
+    },
+    {
+      "name": "Fleassive",
+      "level": 10,
+      "effect": "Healing halved and applies equal Fleas, replicated at end of the target's turn and transferred to the nearest ally"
+    },
+    {
+      "name": "Winning Streak",
+      "level": 15,
+      "effect": "Each % Critical Hit given increases Lucky Day by 1. Critical Hit gains last only 1 turn"
+    },
+    {
+      "name": "Misfortune",
+      "level": 20,
+      "effect": "Adds the Misfortune card. If in hand at end of turn: 300% of level as Lock (1 turn)"
+    },
+    {
+      "name": "Lucky Tarot",
+      "level": 25,
+      "effect": "Each card played grants Lucky Day and Critical Hit (1 turn) by its value; no flat 7 Lucky Day"
+    },
+    {
+      "name": "Prophetic Tarot",
+      "level": 30,
+      "effect": "Cards have colors. 2 white in a row: 1 WP; 2 black in a row: 25 Lucky Day (once per turn). Roll Again costs 3 AP"
+    },
+    {
+      "name": "Ecaflip's Fate",
+      "level": 35,
+      "effect": "Adds the Ecaflip's Fate card and an extra card in the draw pile"
+    },
+    {
+      "name": "Feline Impact",
+      "level": 40,
+      "effect": "End of turn next to an enemy: next Feline Leap costs no AP. Feline Leap max 2 per turn"
+    },
+    {
+      "name": "Cheat",
+      "level": 45,
+      "effect": "First card of the turn is free, then draw another. Draws only one card at turn start unless using Roll Again"
+    },
+    {
+      "name": "Healing Luck",
+      "level": 50,
+      "effect": "Per Lucky Day point: 1% more healing. Each heal grants 5 Lucky Day. Lucky Day lost at end of turn"
+    },
+    {
+      "name": "Feline Tarot",
+      "level": 55,
+      "effect": "Card used on another fighter: switch places, Stabilized until the end of their turn"
+    },
+    {
+      "name": "Fortune Favors the Bold",
+      "level": 60,
+      "effect": "Below 50% HP: 50 Lucky Day, 2 WP, 100% Incurable (1 turn)"
+    },
+    {
+      "name": "Heads, I win",
+      "level": 65,
+      "effect": "Card played at 100 Lucky Day: heal 20% max HP, 50 Resistance and 100% of level Lock (1 turn). Dodge 0 at start of fight"
+    },
+    {
+      "name": "Generous Dice",
+      "level": 70,
+      "effect": "Lucky Star grants heals performed instead of damage"
+    },
+    {
+      "name": "Graceful Feline",
+      "level": 75,
+      "effect": "Feline Leap: no line of sight, max Range 2, +1 AP cost"
+    },
+    {
+      "name": "Blackjack",
+      "level": 80,
+      "effect": "Start of turn: card values in hand 1-20 total: 10% max HP Armor; over 20: Armor penalty (1 turn)"
+    },
+    {
+      "name": "Trump Cards",
+      "level": 85,
+      "effect": "Odd turns: only odd cards; even turns: only even cards"
+    },
+    {
+      "name": "Lucky Cards",
+      "level": 90,
+      "effect": "End of turn: +15 Lucky Day per white card in hand, -15 per black card"
+    },
+    {
+      "name": "Lucky Seven",
+      "level": 95,
+      "effect": "After 6 cards played with normal effect: Lucky Day maxed at 100 and the draw pile emptied"
+    },
+    {
+      "name": "Universe",
+      "level": 100,
+      "effect": "At exactly 42 Lucky Day: unlocks the Universe card; if in hand at end of turn, converts Lucky Day to % max HP Armor. Lucky Day gains halved"
+    }
+  ]
+}

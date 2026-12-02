@@ -1,0 +1,279 @@
+{
+  "class": "Pandawa",
+  "wiki": "https://wakfu.wiki.gg/wiki/Pandawa",
+  "pageLastEdited": "3 October 2026",
+  "latestVersionOnPage": "1.91",
+  "source": "wakfu.wiki.gg, read 29 Nov 2026. Damage values are min-max (level 1 - max spell level). Not checked in game.",
+  "checkedInGame": false,
+  "spells": [
+    {
+      "name": "Flaming Burp",
+      "element": "fire",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Enemy Damage: 2-60 / ally Healing 4-33. Dizzy: enemy -100 Elemental Resistance, ally +20% damage (1 turn)"
+    },
+    {
+      "name": "Light My Fire",
+      "element": "fire",
+      "level": null,
+      "cost": "4 AP, 1 WP",
+      "effect": "Enemy Damage: 3-83 / ally Healing 6-46. Dizzy: spreads in a 1-cell cross"
+    },
+    {
+      "name": "Dairy Springer",
+      "element": "fire",
+      "level": 9,
+      "cost": "2 AP",
+      "effect": "Damage: 2-65 (cross). Empty cell: teleport. Merry: +1 Range"
+    },
+    {
+      "name": "Explosive Flask",
+      "element": "fire",
+      "level": 15,
+      "cost": "4 AP",
+      "effect": "Damage: 4-121 (cross; size 3 on Barrel)"
+    },
+    {
+      "name": "Milking It",
+      "element": "fire",
+      "level": 21,
+      "cost": "5 AP",
+      "effect": "Damage: 5-139 (size 2), Scalded (Lvl 3); 195 on Dizzy targets"
+    },
+    {
+      "name": "Splash of Milk",
+      "element": "water",
+      "level": null,
+      "cost": "4 AP",
+      "effect": "Damage: 4-141 (100% steal if Dizzy). On Barrel: Healing 8-76, Milk Cloud 12-92"
+    },
+    {
+      "name": "Milky Breath",
+      "element": "water",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Enemy Damage: 2-65 / ally Healing 4-35, line of 2. Merry: push 1"
+    },
+    {
+      "name": "Bubble Trouble",
+      "element": "water",
+      "level": 11,
+      "cost": "3 AP",
+      "effect": "Enemy Damage: 3-83 / ally Healing 6-46; size 3 on Barrel; replays on previous targets"
+    },
+    {
+      "name": "Milk Wave",
+      "element": "water",
+      "level": 17,
+      "cost": "6 AP, 1 WP",
+      "effect": "Enemy Damage: 7-247 / ally Healing 14-134. Dizzy: 11-370, -15% damage; ally 21-201, +75 Elemental Resistance"
+    },
+    {
+      "name": "Milk Fountain",
+      "element": "water",
+      "level": 23,
+      "cost": "4 AP, 1 WP",
+      "effect": "Enemy Damage: 5-152 (cross 2); ally +1 MP (+2 if Dizzy); caster +1 MP per target"
+    },
+    {
+      "name": "Triple Whammy",
+      "element": "earth",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Damage: 2-51. Carrying a Barrel: +4 max Range, attracts; otherwise pushes 2"
+    },
+    {
+      "name": "Six Roses",
+      "element": "earth",
+      "level": 7,
+      "cost": "4 AP",
+      "effect": "Damage: 4-121 and caster Armor 8-37 (+5% per MP, max 30%). Dizzy: +50 Elemental Resistance and 200% of level Lock"
+    },
+    {
+      "name": "Barrel Blow",
+      "element": "earth",
+      "level": 13,
+      "cost": "3 AP",
+      "effect": "Switch with Barrel; Damage: 3-98 (square); Dizzy around"
+    },
+    {
+      "name": "Lactic Acid",
+      "element": "earth",
+      "level": 19,
+      "cost": "4 AP",
+      "effect": "Damage: 4-111 (+5% per MP, max 30%), diagonal cross"
+    },
+    {
+      "name": "Blisskrieg",
+      "element": "earth",
+      "level": 25,
+      "cost": "6 AP, 1 WP",
+      "effect": "Damage: 7-178. Dizzy: +1 AP. Carrying a Barrel: teleport (3 cells)"
+    },
+    {
+      "name": "Barrel",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Summons a Barrel (20% of max HP, caster's resistances); max 2"
+    },
+    {
+      "name": "Karcham",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 AP",
+      "effect": "Carries a target or Barrel"
+    },
+    {
+      "name": "Barrelhop",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Dizzy around a Barrel; teleport next to it, +1 Dodge; on Barrel: destroys it"
+    },
+    {
+      "name": "Exhilaration",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Self: toggles Merry. Others: Dizzy (Lvl 1)"
+    },
+    {
+      "name": "Chamrak",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 AP",
+      "effect": "Throws the carried target"
+    },
+    {
+      "name": "Bamboo Blow",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP, 1 WP",
+      "effect": "Target (1 turn): -50 Elemental Resistance, -15% Critical Hit, -15% Block"
+    },
+    {
+      "name": "Thirst",
+      "element": "neutral",
+      "level": 15,
+      "cost": "2 AP",
+      "effect": "Moves closer to a Barrel"
+    },
+    {
+      "name": "Bamboozle",
+      "element": "neutral",
+      "level": 30,
+      "cost": "2 AP, 1 WP",
+      "effect": "Self: neutral spells cost 1 AP (1 turn), +2 AP. Barrel: Worn-Out area, 20% damage"
+    },
+    {
+      "name": "Ether",
+      "element": "neutral",
+      "level": 45,
+      "cost": "2 AP, 1 WP",
+      "effect": "Stabilized and can't be locked / can't lock (1 turn)"
+    },
+    {
+      "name": "Worn-Out",
+      "element": "neutral",
+      "level": 60,
+      "cost": "2 AP, 1 WP",
+      "effect": "Self: Armor 10% max HP, +100 Elemental Resistance (1 turn), removes Merry. Ally: heal over time"
+    },
+    {
+      "name": "Pandiniuras",
+      "element": "neutral",
+      "level": 75,
+      "cost": "2 AP",
+      "effect": "Merry: +3 MP (1 turn); otherwise +3 Range (1 turn)"
+    }
+  ],
+  "passives": [
+    {
+      "name": "Bottomless Barrel",
+      "level": 10,
+      "effect": "End of turn next to own Barrel: carries it and becomes Merry"
+    },
+    {
+      "name": "Bambottle",
+      "level": 10,
+      "effect": "Merry: +200% of level Dodge, -200% of level Lock"
+    },
+    {
+      "name": "Tunslucent",
+      "level": 15,
+      "effect": "Barrels don't block line of sight"
+    },
+    {
+      "name": "Pandemic",
+      "level": 20,
+      "effect": "Dizzy enemies deal 20% less to the Pandawa; no damage bonus on Dizzy enemies"
+    },
+    {
+      "name": "Cocktail",
+      "level": 25,
+      "effect": "Merry: +25% heals instead of damage inflicted"
+    },
+    {
+      "name": "Master of Merriment",
+      "level": 30,
+      "effect": "Exhilaration once per turn, +1 WP, Range 1"
+    },
+    {
+      "name": "Poisoned Chalice",
+      "level": 35,
+      "effect": "End of turn: enemies' Dizzy becomes poison (Lvl 6)"
+    },
+    {
+      "name": "Milky Instinct",
+      "level": 40,
+      "effect": "Barrel summoned Dizzy; destroyed when no longer Dizzy"
+    },
+    {
+      "name": "Straight Through",
+      "level": 45,
+      "effect": "Barrelhop ignores line of sight, straight line only"
+    },
+    {
+      "name": "One Too Many",
+      "level": 50,
+      "effect": "Consuming Dizzy: Armor 5% max HP; no WP regain"
+    },
+    {
+      "name": "Aggressive Barrel",
+      "level": 55,
+      "effect": "Barrel explodes at end of turn applying Dizzy (not if carried)"
+    },
+    {
+      "name": "Pandaperitif",
+      "level": 60,
+      "effect": "Throwing/summoning a Barrel triggers it and applies Dizzy in a cross"
+    },
+    {
+      "name": "Purified Chalice",
+      "level": 65,
+      "effect": "End of turn: allies' Dizzy becomes a heal at start of turn"
+    },
+    {
+      "name": "Tunnel Vision",
+      "level": 70,
+      "effect": "Merry: -20% melee damage received, +20% ranged damage received"
+    },
+    {
+      "name": "Lactic Fermentation",
+      "level": 80,
+      "effect": "End of turn carrying a Barrel: Armor 20% max HP; lost on direct damage from behind"
+    },
+    {
+      "name": "One for the Road",
+      "level": 90,
+      "effect": "Turn ends aligned with a Barrel: attracted 4 cells toward it"
+    },
+    {
+      "name": "Buzzed",
+      "level": 100,
+      "effect": "Merry: +4 Range on neutral spells (instead of 2); Chamrak max Range 1"
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "class": "Masqueraider",
+  "wiki": "https://wakfu.wiki.gg/wiki/Masqueraider",
+  "pageLastEdited": "3 October 2026",
+  "latestVersionOnPage": "1.92",
+  "source": "wakfu.wiki.gg, read 29 Nov 2026. Damage values are min-max (level 1 - max spell level). Not checked in game.",
+  "checkedInGame": false,
+  "spells": [
+    {
+      "name": "Fracture",
+      "element": "fire",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Damage: 3-91 in area; Incurable and Crumbly (Lvl 3)"
+    },
+    {
+      "name": "Whipkick",
+      "element": "fire",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Damage: 3-83; turns the target away (push 1 if already)"
+    },
+    {
+      "name": "Unhinging",
+      "element": "fire",
+      "level": 9,
+      "cost": "3 AP",
+      "effect": "Enemy Damage: 3-98; allies in area: Unhinging (+10 Lvl)"
+    },
+    {
+      "name": "Neurosis",
+      "element": "fire",
+      "level": 15,
+      "cost": "4 AP, 1 WP",
+      "effect": "Ally: Flaming (Lvl 5-152), attracts an aligned target 3 cells. Enemy: Damage: 5-176, Scalded (Lvl 4)"
+    },
+    {
+      "name": "Capering",
+      "element": "fire",
+      "level": 21,
+      "cost": "6 AP",
+      "effect": "Along the path: enemies 6-153 (melee), allies 5-2,398 Armor; teleports"
+    },
+    {
+      "name": "Armature",
+      "element": "water",
+      "level": null,
+      "cost": "4 AP",
+      "effect": "Ally: Lock 1 (1 turn), 4-2,038 Armor"
+    },
+    {
+      "name": "Sign",
+      "element": "water",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Enemy Damage: 2-70; ally Healing 4-35"
+    },
+    {
+      "name": "Deliverance",
+      "element": "water",
+      "level": 11,
+      "cost": "3 AP",
+      "effect": "Size 3: enemies 3-76; allies Healing 6-42 and 15-88 Dodge"
+    },
+    {
+      "name": "Manhunt",
+      "element": "water",
+      "level": 17,
+      "cost": "5 AP",
+      "effect": "Enemy Damage: 5-139 / ally Healing 10-88 (size 1 cross)"
+    },
+    {
+      "name": "Sarabande",
+      "element": "water",
+      "level": 23,
+      "cost": "5 AP, 1 WP",
+      "effect": "Enemy Damage: 6-197, -1 WP; ally Healing 12-119, 50 Elemental Resistance"
+    },
+    {
+      "name": "Fugue",
+      "element": "air",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Damage: 3-98; moves away 1 and pushes the target 1"
+    },
+    {
+      "name": "Pursuit",
+      "element": "air",
+      "level": 7,
+      "cost": "2 MP",
+      "effect": "Damage: 1-30; pushes 2 cells, then follows"
+    },
+    {
+      "name": "Somersault",
+      "element": "air",
+      "level": 13,
+      "cost": "2 AP",
+      "effect": "Attracts by 1 cell"
+    },
+    {
+      "name": "Cavalcade",
+      "element": "air",
+      "level": 19,
+      "cost": "2 AP",
+      "effect": "Damage: 2-51; Cavalcade link"
+    },
+    {
+      "name": "Dislocation",
+      "element": "air",
+      "level": 25,
+      "cost": "4 AP, 1 WP",
+      "effect": "Switch places; Damage: 4-131"
+    },
+    {
+      "name": "Psychopath Mask",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "2 turns: 35% damage inflicted, 10% ranged damage suffered; allies within 4: 15% Critical Hit"
+    },
+    {
+      "name": "Coward Mask",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "2 turns: spells on adjacent targets push 1 per AP/MP/WP; 10% melee damage suffered; allies within 4: 2 Range"
+    },
+    {
+      "name": "Classic Mask",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "2 turns: 30% heals and 30% Armor given; can't lock or flee; allies within 4: 50 Elemental Resistance"
+    },
+    {
+      "name": "Masked Spirit",
+      "element": "neutral",
+      "level": null,
+      "cost": "4 AP, 1 WP",
+      "effect": "Summons a spirit (40% max HP, copies characteristics, 6 AP + unused AP, 6 WP); its damage goes to the Masqueraider"
+    },
+    {
+      "name": "Clashing",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Enemy (Lvl 50): -50 Elemental Resistance; collides with the bearer on movement spells"
+    },
+    {
+      "name": "Inspiring Dance",
+      "element": "neutral",
+      "level": 15,
+      "cost": "3 AP",
+      "effect": "2 turns: at start of turn 2 MP and 4% of max HP as Armor"
+    },
+    {
+      "name": "Dance of Death",
+      "element": "neutral",
+      "level": 30,
+      "cost": "2 AP, 1 WP",
+      "effect": "Revives a KO'd ally at 30% max HP; In Recovery, 2 AP (1 turn)"
+    },
+    {
+      "name": "Acrobatics",
+      "element": "neutral",
+      "level": 45,
+      "cost": "3 AP",
+      "effect": "Teleports next to a fighter; 50 Elemental Resistance"
+    },
+    {
+      "name": "Brutality Aura",
+      "element": "neutral",
+      "level": 60,
+      "cost": "2 AP",
+      "effect": "20% damage inflicted to adjacent allies' opponents"
+    },
+    {
+      "name": "Solidity",
+      "element": "neutral",
+      "level": 75,
+      "cost": "1 AP, 1 WP",
+      "effect": "Stabilized (1 turn); Armor 10% of caster's max HP"
+    }
+  ],
+  "passives": [
+    {
+      "name": "Masks Off",
+      "level": 10,
+      "effect": "Changing masks regenerates 2 AP (once per turn)"
+    },
+    {
+      "name": "Fancy Footwork",
+      "level": 10,
+      "effect": "Dodge +200% of level; 1 MP per dodge (max 3 per turn); -50 Elemental Resistance"
+    },
+    {
+      "name": "Violent Pushes",
+      "level": 15,
+      "effect": "Collisions normally reduce AP"
+    },
+    {
+      "name": "Artful Locker",
+      "level": 20,
+      "effect": "1 Melee Mastery per 2 Lock (max 200% of level)"
+    },
+    {
+      "name": "Health Mask",
+      "level": 25,
+      "effect": "Attacking from the front: 50% health steal"
+    },
+    {
+      "name": "Carnival",
+      "level": 30,
+      "effect": "Masks cost no WP; 4-turn shared recast"
+    },
+    {
+      "name": "Unique Armor",
+      "level": 35,
+      "effect": "100% Armor given to targets with no Armor; otherwise -50%"
+    },
+    {
+      "name": "Anchor",
+      "level": 40,
+      "effect": "Start of fight: Lock doubled, -1 max MP"
+    },
+    {
+      "name": "Brute",
+      "level": 45,
+      "effect": "25% damage inflicted; -40% Armor received and given"
+    },
+    {
+      "name": "Cautious Protector",
+      "level": 50,
+      "effect": "No heals this turn: 30% heals and 1 Range (1 turn); after a heal: -20% heals"
+    },
+    {
+      "name": "Support Collisions",
+      "level": 55,
+      "effect": "Collisions apply Critical Bonus to allies; -30% heals received"
+    },
+    {
+      "name": "Erosion",
+      "level": 60,
+      "effect": "-25% damage inflicted; spells remove 15 Resistance per AP/MP and 30% per WP (1 turn)"
+    },
+    {
+      "name": "Pirouette",
+      "level": 65,
+      "effect": "25% damage from the side; -25% from the front"
+    },
+    {
+      "name": "Regenerating Collisions",
+      "level": 70,
+      "effect": "Collision heals allies 1-8 per spell AP; -30 Armor received"
+    },
+    {
+      "name": "Mirrors",
+      "level": 75,
+      "effect": "Switches places with the direct target of a melee spell (once per target per turn)"
+    },
+    {
+      "name": "Keep in Contact",
+      "level": 80,
+      "effect": "End of turn next to a fighter: 15% damage and 75 Elemental Resistance; otherwise -10% damage (1 turn)"
+    },
+    {
+      "name": "Artful Dodger",
+      "level": 85,
+      "effect": "1 Distance Mastery per 2 Dodge (max 200% of level)"
+    },
+    {
+      "name": "Masked Gaze",
+      "level": 90,
+      "effect": "+1 MP; +1 minimum Range on elemental spells"
+    },
+    {
+      "name": "Debuff Pushes",
+      "level": 95,
+      "effect": "-1 MP on collision with an enemy (max 3 per target per turn); -2 Range"
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "class": "Iop",
+  "wiki": "https://wakfu.wiki.gg/wiki/Iop",
+  "pageLastEdited": "3 October 2026",
+  "latestVersionOnPage": "1.92",
+  "source": "wakfu.wiki.gg, read 29 Nov 2026. Damage values are min-max (level 1 - max spell level). Not checked in game.",
+  "checkedInGame": false,
+  "spells": [
+    {
+      "name": "Thunderbolt",
+      "element": "fire",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Damage: 3-93; Lost (Lvl 2-55); at 100 Concentration +2-55 Fire; +15 Concentration"
+    },
+    {
+      "name": "Celestial Sword",
+      "element": "fire",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Area Damage: 2-65; +25% vs targets at 65%+ HP; +10 Concentration"
+    },
+    {
+      "name": "Super Iop Punch",
+      "element": "fire",
+      "level": 9,
+      "cost": "4 AP",
+      "effect": "Damage: 4-141; on kill +2 AP and +50 Concentration; +20 Concentration"
+    },
+    {
+      "name": "Judgment",
+      "element": "fire",
+      "level": 15,
+      "cost": "1 AP",
+      "effect": "Enemy: Damage: 1-30, next Fire hit +15%. Ally: Preparation (+10 Lvl). +5 Concentration"
+    },
+    {
+      "name": "Iop's Wrath",
+      "element": "fire",
+      "level": 21,
+      "cost": "6 AP, 1 WP",
+      "effect": "Area Damage: 6-182; Concentration (Lvl 3-91); at 100 Concentration +3-91; +40 Concentration; Lost"
+    },
+    {
+      "name": "Shaker",
+      "element": "earth",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Damage: 2-70; Shaken (+30% Armor damage taken, 1 turn); +10 Concentration"
+    },
+    {
+      "name": "Rocknoceros",
+      "element": "earth",
+      "level": null,
+      "cost": "4 AP",
+      "effect": "Damage: 4-121 through Armor; target loses that much Armor; +20 Concentration"
+    },
+    {
+      "name": "Cleaver",
+      "element": "earth",
+      "level": 11,
+      "cost": "3 AP",
+      "effect": "Cross: enemies 2-55; allies Armor 1-20 and 25% Block (1 turn); caster Armor 1-20 per hit; +15 Concentration"
+    },
+    {
+      "name": "Charge",
+      "element": "earth",
+      "level": 17,
+      "cost": "1 AP + 1 per cell",
+      "effect": "Damage: 1-30; moves next to the target; +5 Concentration"
+    },
+    {
+      "name": "Devastate",
+      "element": "earth",
+      "level": 23,
+      "cost": "5 AP",
+      "effect": "Area Damage: 5-164; can teleport first; +25 Concentration, +5 per target"
+    },
+    {
+      "name": "Jabs",
+      "element": "air",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Damage: 3-105; +25 Concentration"
+    },
+    {
+      "name": "Flurry",
+      "element": "air",
+      "level": 7,
+      "cost": "1 AP",
+      "effect": "Damage: 1-32; pulls 1 cell; +5 Concentration"
+    },
+    {
+      "name": "Wallop",
+      "element": "air",
+      "level": 13,
+      "cost": "2 AP",
+      "effect": "Damage: 2-70; +15 Concentration"
+    },
+    {
+      "name": "Pounding",
+      "element": "air",
+      "level": 19,
+      "cost": "4 AP",
+      "effect": "Damage: 6-197; target gains Armor = half the damage; +20 Concentration"
+    },
+    {
+      "name": "Sword of Iop",
+      "element": "air",
+      "level": 25,
+      "cost": "3 AP",
+      "effect": "Cross: enemies 3-83; allies +10% damage (2 turns); +15 Concentration"
+    },
+    {
+      "name": "Gutting Gust",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 MP",
+      "effect": "Damage: 1-25 in the last spell's element (Fire by default)"
+    },
+    {
+      "name": "Uppercut",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Damage: 2-65 in the last spell's element; +10 Concentration"
+    },
+    {
+      "name": "Focus",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Stabilized (1 turn); -50 Elemental Resistance (1 turn); Incurable and Crumbly (Lvl 5)"
+    },
+    {
+      "name": "Virtue",
+      "element": "neutral",
+      "level": 15,
+      "cost": "2 AP, 1 WP",
+      "effect": "2-cell circle around the Standard: heals 20% of caster's max HP for caster and allies"
+    },
+    {
+      "name": "Jump",
+      "element": "neutral",
+      "level": 21,
+      "cost": "4 AP",
+      "effect": "Teleports ignoring line of sight; +50 Elemental Resistance"
+    },
+    {
+      "name": "Increase",
+      "element": "neutral",
+      "level": 30,
+      "cost": "2 MP, 2 WP",
+      "effect": "2-cell circle around the Standard: +15% damage (2 turns); +1 MP per ally"
+    },
+    {
+      "name": "Bravery Standard",
+      "element": "neutral",
+      "level": 36,
+      "cost": "2 AP",
+      "effect": "Places the Standard and Bravery Aura: allies +50 Elemental Resistance (caster +50 more); removing it gives 2 WP"
+    },
+    {
+      "name": "Duel",
+      "element": "neutral",
+      "level": 45,
+      "cost": "1 AP",
+      "effect": "Target faces the caster; both -30% Block (1 turn)"
+    },
+    {
+      "name": "Stance",
+      "element": "neutral",
+      "level": 60,
+      "cost": "2 AP, 1 WP",
+      "effect": "Stance by last element: Fire counter (3-83, 2 WP), Earth -25% direct damage with Armor, Air +1 max MP; Armor 1-25"
+    },
+    {
+      "name": "Hour of Glory",
+      "element": "neutral",
+      "level": 90,
+      "cost": "3 AP",
+      "effect": "+2 min/max Range on modifiable elemental spells; Melee Mastery converted to Distance Mastery (1 turn)"
+    }
+  ],
+  "passives": [
+    {
+      "name": "Compulsion",
+      "level": 10,
+      "effect": "Gains a level of Wrath at turn start; loses Wrath at turn end"
+    },
+    {
+      "name": "Virility",
+      "level": 10,
+      "effect": "HP bonus 300% of level; Jump requires line of sight"
+    },
+    {
+      "name": "Duelist",
+      "level": 15,
+      "effect": "Facing an enemy at turn end: both gain large resistance (1 turn)"
+    },
+    {
+      "name": "Authority",
+      "level": 20,
+      "effect": "Frontal/straight-line hits pull 1 cell; rear hits push 1 cell"
+    },
+    {
+      "name": "Mini-jump",
+      "level": 25,
+      "effect": "Jump costs 2 AP 1 WP, range 1-3, usable 3 times per turn"
+    },
+    {
+      "name": "Impetuous",
+      "level": 30,
+      "effect": "Jump AP refunded, lost at start of next turn"
+    },
+    {
+      "name": "Show Off",
+      "level": 35,
+      "effect": "End of turn per Wrath level: 1 WP and 15 Preparation"
+    },
+    {
+      "name": "King of the Hill",
+      "level": 40,
+      "effect": "End turn on the Standard: 200% of level Lock and 50% of level Flaming (1 turn); otherwise -100% Lock"
+    },
+    {
+      "name": "Pecipitation",
+      "level": 45,
+      "effect": "1 MP after moving with a spell; -25 Elemental Resistance (1 turn, stackable)"
+    },
+    {
+      "name": "Conquest",
+      "level": 50,
+      "effect": "Kills place a Conquest glyph; the Standard moves there at turn end"
+    },
+    {
+      "name": "Standard Bearer",
+      "level": 60,
+      "effect": "Bravery Standard on self: Bravery Aura at turn end, Stabilized; Standard 50% less HP"
+    },
+    {
+      "name": "Dissipation",
+      "level": 65,
+      "effect": "Gutting Gust and Uppercut +2 max Range; combos give no Concentration"
+    },
+    {
+      "name": "Rallying",
+      "level": 70,
+      "effect": "Summoning the Standard attracts nearby targets 2 cells; -1 Range"
+    },
+    {
+      "name": "Seismic Rift",
+      "level": 75,
+      "effect": "Gutting Gust gives target and caster Dodge and Lock (50% of level, 1 turn)"
+    },
+    {
+      "name": "Outpost",
+      "level": 80,
+      "effect": "Bravery Standard needs no line of sight; destroyed if the caster jumps on it"
+    },
+    {
+      "name": "Hit and Run",
+      "level": 85,
+      "effect": "Consuming Wrath (level 2+): 1 MP per Wrath level"
+    },
+    {
+      "name": "The Iop of Wazemmes",
+      "level": 90,
+      "effect": "Damage up to 3 cells counts as melee; -20% Armor received"
+    },
+    {
+      "name": "Fortification",
+      "level": 95,
+      "effect": "End turn on the Standard: 50% of crit becomes Block (1 turn); each Block heals 5% missing HP"
+    },
+    {
+      "name": "Destiny",
+      "level": 100,
+      "effect": "Bravery Aura redirects 20% of allies' damage to the caster; no resistance"
+    }
+  ]
+}

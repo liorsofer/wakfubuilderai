@@ -1,0 +1,2916 @@
+{
+  "14186": {
+    "name": "Robust",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "24130": {
+    "name": "Inflexibility",
+    "description": "This rune fits into an epic item to increase the wearer's stats."
+  },
+  "24131": {
+    "name": "Steadfast",
+    "description": "This rune fits into an epic item to increase the wearer's stats."
+  },
+  "24132": {
+    "name": "Unraveling",
+    "description": "This rune fits into an epic item to increase the wearer's stats."
+  },
+  "24133": {
+    "name": "Surgical Precision",
+    "description": "This rune fits into an epic item to increase the wearer's stats."
+  },
+  "24134": {
+    "name": "Measure",
+    "description": "This rune fits into an epic item to increase the wearer's stats."
+  },
+  "24135": {
+    "name": "Smashell",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "24136": {
+    "name": "Alternation",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats.",
+    "effects": ["If the bearer only used one element to inflict damage during their turn, they gain +20% Damage inflicted and Heals performed in the other elements.", "If the bearer has only used one element to cause damage during their turn, they gain +20% to their Elemental Mastery in their other elements."]
+  },
+  "24137": {
+    "name": "Trust",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "24138": {
+    "name": "Brazier",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "25793": {
+    "name": "Robust Health",
+    "description": "This rune fits into an epic item to increase the wearer's stats."
+  },
+  "25794": {
+    "name": "Positioning Knowledge",
+    "description": "This rune fits into an epic item to increase the wearer's stats."
+  },
+  "25795": {
+    "name": "Anatomy",
+    "description": "This rune fits into an epic item to increase the wearer's stats.",
+    "effects": ["Converts 50% of Elemental Mastery into Rear Mastery (at the rate of 1 to 1.3) at the start of combat.", "At the start of combat, if the highest Elemental Mastery is greater than the Rear Mastery:", "-20% Damage inflicted", "40% Damage inflicted from behind"]
+  },
+  "25796": {
+    "name": "Brutality",
+    "description": "This rune fits into an epic item to increase the wearer's stats."
+  },
+  "25797": {
+    "name": "Herculean Strength",
+    "description": "This rune fits into an epic item to increase the wearer's stats."
+  },
+  "25798": {
+    "name": "Alternation II",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats.",
+    "effects": ["If the bearer inflicts damage in an element, they gain +15% Damage inflicted and Heals performed in the other elements for the next spell.", "Only the first line of damage caused by the spell is taken into account."]
+  },
+  "25799": {
+    "name": "Excess",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "25800": {
+    "name": "Heartbreaking Blood",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "25801": {
+    "name": "Guard Up",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "25802": {
+    "name": "Flame Aura",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "27111": {
+    "name": "Ruin II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["5% Indirect Damage"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% Indirect Damage"
+  },
+  "27112": {
+    "name": "Devastation II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 3.",
+    "effects": ["1 WP-30 Force of Will"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10 Force of Will"
+  },
+  "27113": {
+    "name": "Devastate II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["At start of fight: All Masteries: 5% of level. All Resistances: 3"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% of level Masteries +3 resis"
+  },
+  "27114": {
+    "name": "Carnage II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["When HP are above 90%: 15% of level in Elemental Mastery"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +15% of level in Elem Masteries"
+  },
+  "27115": {
+    "name": "Healing II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["5% health points (bonus on HP modifier)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% HP"
+  },
+  "27116": {
+    "name": "Ambush II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["4% Damage Inflicted on targets in close combat"]
+  },
+  "27117": {
+    "name": "Escape II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["At start of fight:5% Block (1 turn)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% Block"
+  },
+  "27118": {
+    "name": "Determination II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["-15% indirect Damage received"],
+    "effectsAtLevel": 2,
+    "perLevel": "Per additional 2 levels: -15% Indirect Damage received"
+  },
+  "27119": {
+    "name": "Tenacity II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["At end of turn if the state bearer has 2 or more AP:25 Elemental Resistance (1 turn)"],
+    "effectsAtLevel": 2,
+    "perLevel": "Per additional 2 levels: +25 Elemental Resistance"
+  },
+  "27120": {
+    "name": "Solidity II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["Reduces direct damage received greater than 20% of max HP by 400% of level (once per round)"],
+    "effectsAtLevel": 2
+  },
+  "27121": {
+    "name": "Resolute II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 3.",
+    "effects": ["After suffering a loss of 3 AP:10 Force of Will (3 turns)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10 FoW"
+  },
+  "27122": {
+    "name": "Lightness II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 3.",
+    "effects": ["After suffering a loss of 3 MP:10 Force of Will (3 turns)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10 FoW"
+  },
+  "27123": {
+    "name": "Topology II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 3.",
+    "effects": ["At the start of combat:Any Dodge by the state bearer is converted into Armor.Converted Dodge is lost."],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: the Armor gained increases by 100%"
+  },
+  "27124": {
+    "name": "Condemnation II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["-20 Force of Will. Reduces the next AP loss suffered by 1. The effect is reapplied every turn"],
+    "effectsAtLevel": 2,
+    "perLevel": "Per additional 2 levels: reduces 1 more \"AP loss\" suffered"
+  },
+  "27125": {
+    "name": "Stupefaction II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["At start of fight: 5% Critical Hit (1 turn) of 5% level as Critical Mastery (1 turn)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% for both effects"
+  },
+  "27126": {
+    "name": "Frenzy II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["-20% Damage inflicted. At start of turn:10% Damage inflicted per enemy hit in the previous turn."],
+    "effectsAtLevel": 2
+  },
+  "27127": {
+    "name": "Dimensionality II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["On the state bearer's first turn:1 WP (non-regenerable)"],
+    "effectsAtLevel": 2
+  },
+  "27128": {
+    "name": "Theory of Matter II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["50% Critical Hit-50% Damage and Heals"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +50% Crit/ -50% DMG and Heals"
+  },
+  "27129": {
+    "name": "AP Return II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Regains 1 AP upon killing an enemy (1 activation per turn)"]
+  },
+  "27130": {
+    "name": "Endurance II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["-5% to characterstic penalties received. Affects all characterstic penalties (Masteries, Resitances, Armor, Critical Hits, etc.) received in combat and cast by an entity other than the state bearer. The value is always rounded down."],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: -5%"
+  },
+  "27131": {
+    "name": "Moon Scales II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["3% Armor received"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% Armor received"
+  },
+  "27132": {
+    "name": "Swiftness II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["1 MP-20% Damage inflicted"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10% DMG inflicted"
+  },
+  "27133": {
+    "name": "Save II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["At end of turn: Unused AP are carried over to the next turn Max 1 AP"],
+    "effectsAtLevel": 2,
+    "perLevel": "Per additional 2 levels: +1 AP max"
+  },
+  "27134": {
+    "name": "Good Deed",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. According to the scroll, this effect can become more powerful if it is also applied to other equipment items. Max Stacking: 1"
+  },
+  "27135": {
+    "name": "Vivacity II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["1 AP-150 Elemental Resistance"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +75 resistances"
+  },
+  "27136": {
+    "name": "Berserk Critical II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["When HP are at less than 50%: 5% Critical Hit"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% Crit"
+  },
+  "27137": {
+    "name": "Visibility II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["1 Range -300 Lock -300 Dodge"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +150 Lock + 150 Dodge"
+  },
+  "27138": {
+    "name": "Cyclical Ruin II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["20% indirect Damage in even rounds"],
+    "effectsAtLevel": 2
+  },
+  "27139": {
+    "name": "Berserk Lock II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["When HP are at less than 50%: 50% of level as Lock"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +50% of lvl as Lock"
+  },
+  "27140": {
+    "name": "Secondary Devastation II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["At start of fight:3% Critical Hit 3% Block 3 Force of Will"],
+    "effectsAtLevel": 2,
+    "perLevel": "Per additional 2 levels: +3% Crit +3% Block +3 force of Will"
+  },
+  "27141": {
+    "name": "Slow Escape II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["3% Blocks per turn (max 40)"],
+    "effectsAtLevel": 2,
+    "perLevel": "Per additional level: +3% Blocks"
+  },
+  "27142": {
+    "name": "Distant Ambush II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["4% Damage Inflicted on targets 2 cells away (1 cell between the state bearer and the target)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% DMG"
+  },
+  "27143": {
+    "name": "Spines II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Performing a Block gives Preparation (+1 Lvl.)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +1 lvl Preparation"
+  },
+  "27144": {
+    "name": "Berserk Dodge II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["When HP are at less than 50%: 50% of level as Dodge"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +50% of lvl as Dodge"
+  },
+  "27145": {
+    "name": "Distance Barrier II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["Reduces Ranged Damage suffered by 50% of level 2 times per turn"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: + 2 times per turn"
+  },
+  "27146": {
+    "name": "Melee Barrier II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["Reduces Melee Damage suffered by 50% of level 2 times per turn"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: + 2 times per turn"
+  },
+  "27147": {
+    "name": "Persistence II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["At end of turn if the state bearer has 6 or more AP:60 Elemental Resistance (2 turns)"],
+    "effectsAtLevel": 2
+  },
+  "27148": {
+    "name": "Obstinacy II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["After suffering a loss of 2 AP:5 Force of Will (3 turns)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5 Force of Will"
+  },
+  "27149": {
+    "name": "Poise II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["After suffering a loss of 2 MP: 5 Force of Will (3 turns)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5 Force of Will"
+  },
+  "27150": {
+    "name": "Berserk Block II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["When HP are at less than 50%: 5% Block"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% Block"
+  },
+  "27151": {
+    "name": "Vitality Well II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Increases Health Steals performed by 5%"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% Health Steals"
+  },
+  "27152": {
+    "name": "Influence II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["3% Critical Hit"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% Critical hit"
+  },
+  "27153": {
+    "name": "Fury II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["-15% Damage inflicted. At start of turn:5% Damage inflicted per entity hit in the previous turn."],
+    "effectsAtLevel": 2
+  },
+  "27154": {
+    "name": "Wall II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["At start of fight 150% of level as Armor"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +150% of lvl as Armor"
+  },
+  "27155": {
+    "name": "Cyclothymia II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["Even turns: 10 Force of Will. Odd turns: -10 Force of Will"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10 FoW Even turns. -10 FoW Odd turns"
+  },
+  "27156": {
+    "name": "MP Return II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["Recovers 1 MP on killing an enemy (2 activations per turn)"],
+    "effectsAtLevel": 2,
+    "perLevel": "Per additional 2 levels: +1 MP"
+  },
+  "27157": {
+    "name": "Prosperity II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["3% to characteristic bonuses received. Affects all characteristic bonuses (Masteries Resistances Armor) received in combat and cast by an entity other than the state bearer.The value is always rounded down."],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% to characteristic bonuses"
+  },
+  "27158": {
+    "name": "Clamor II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["-20 Force of Will. Reduces the next MP loss suffered by 1The effect is reapplied every turn"],
+    "effectsAtLevel": 2,
+    "perLevel": "Per additional 2 levels: reduces 1 more \"MP loss\" suffered"
+  },
+  "27159": {
+    "name": "Focalization II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["-15% Damage inflicted. At start of turn:25% Damage inflicted if a single enemy was hit the previous turn"],
+    "effectsAtLevel": 2
+  },
+  "27160": {
+    "name": "Length II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["2% Damage Inflicted on aligned targets 2 or more cells away from the state bearer"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% Damage Inflicted"
+  },
+  "27161": {
+    "name": "Blocking Expert II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["-50 Elemental Resistance, -15% Damage received during a Block"],
+    "effectsAtLevel": 2
+  },
+  "27162": {
+    "name": "Rocky Envelope II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["3% Armor given"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% Armor given"
+  },
+  "27163": {
+    "name": "Slow Influence II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["1% Critical Hits per turn (max 30)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +1% Critical Hits per turn"
+  },
+  "27164": {
+    "name": "Critical Hit Expert II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["At end of turn if a critical hit was performed: Heal: 2% of HP lost of the caster"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% of HP lost"
+  },
+  "27186": {
+    "name": "Wield type: Two-handed",
+    "description": "This rune fits into an epic item to increase the wearer's stats."
+  },
+  "27187": {
+    "name": "Wield type: Dagger",
+    "description": "This rune fits into an epic item to increase the wearer's stats."
+  },
+  "27188": {
+    "name": "Wield type: Shield",
+    "description": "This rune fits into an epic item to increase the wearer's stats."
+  },
+  "27189": {
+    "name": "Wakfu Pact",
+    "description": "This rune fits into an epic item to increase the wearer's stats."
+  },
+  "27190": {
+    "name": "Elemental Concentration",
+    "description": "This rune fits into an epic item to increase the wearer's stats."
+  },
+  "27191": {
+    "name": "Breeze",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "27192": {
+    "name": "Directives",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "27193": {
+    "name": "Yeah",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "27194": {
+    "name": "Stasification",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "27195": {
+    "name": "Light Weapon",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "27282": {
+    "name": "Healing",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. According to the scroll, this effect can become more powerful if it is also applied to other equipment items. Max Stacking: 3",
+    "effects": ["5% health points (bonus on HP modifier)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% HP"
+  },
+  "27957": {
+    "name": "Integrity II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["When healing an ally, if the ally has less than 15% HP: Heal Ally: 7% of HP max of the target enemy"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: Heal Ally +7% of HP Max of target"
+  },
+  "27958": {
+    "name": "Lone Wolf II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["If there are no allies 1 to 4 cells from the bearer: 2% Damage Inflicted"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% DMG"
+  },
+  "27959": {
+    "name": "Secret of Life II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["At start of fight: Reduces Healing Mastery to 0 10% Heals performed"],
+    "effectsAtLevel": 2
+  },
+  "27960": {
+    "name": "Tolerance II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["At end of turn: 50% of unused MP are carried over to the next turn Max 1 MP"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +1 Max MP"
+  },
+  "28383": {
+    "name": "Outrage",
+    "description": "This rune fits into an epic item to increase the wearer's stats."
+  },
+  "28384": {
+    "name": "Outrage II",
+    "description": "This rune fits into an epic item to increase the wearer's stats."
+  },
+  "28385": {
+    "name": "Pillar",
+    "description": "This rune fits into an epic item to increase the wearer's stats."
+  },
+  "28386": {
+    "name": "Controlling Space",
+    "description": "This rune fits into an epic item to increase the wearer's stats."
+  },
+  "28387": {
+    "name": "Longevity",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "28388": {
+    "name": "Ancestral Energy",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats.",
+    "effects": ["At start of turn, with 6 WP or greater:", "(Max. level: 3)", "The state is lost if the character starts their turn with less than 6 WP"]
+  },
+  "28389": {
+    "name": "Rebirth",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "28390": {
+    "name": "Peaceful",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "28798": {
+    "name": "Solid Weapon II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["When inflicting damage on an enemy with a weapon: That enemy reduces their damage on the state bearer by -5% (1 turn not stackable) The state bearer must have a shield equipped"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: reduces the DMG by another -5%"
+  },
+  "28799": {
+    "name": "Raw Power II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["At start of fight: -1 max WP. For each WP spent during the turn: 2% damage inflicted (1 turn) (max 30)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: -1 max WP +2% DMG"
+  },
+  "28800": {
+    "name": "Flaming Return II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["Gains 50% of level as Flaming on killing an enemy (1 activation per turn)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +50% of lvl"
+  },
+  "28801": {
+    "name": "Wakfu Influence II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["When the state bearer starts their turn with all their WP (or all their QB): 10% Critical Hit (1 turn)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10% Critical Hit"
+  },
+  "28802": {
+    "name": "Berserk Wakfu II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["When the state bearer starts their turn with 50% or less of their WP (or their QB): 3% Critical Damage inflicted (1 turn) 100% of level as Armor"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% Critical Damage +100% armor"
+  },
+  "28803": {
+    "name": "Poisoned Weapon II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["-20 Damage inflicted with a Weapon. When inflicting damage on an enemy with a two-handed weapon: Incurable (level: AP cost of the weapon) on the enemy and state bearer"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% DMG infliected with weapon"
+  },
+  "28804": {
+    "name": "Lock Steal II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["-10% Damage inflicted with a weapon. When inflicting damage on an enemy with a two-handed weapon: Steals 15% of level in Lock (1 turn not stackable)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: steals +15% of level in Lock"
+  },
+  "28805": {
+    "name": "Dodge Steal II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["-10% Damage inflicted with a weapon. When inflicting damage on an enemy with a two-handed weapon: Steals 15% of level in Dodge (1 turn not stackable)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +15% of lvl in Dodge"
+  },
+  "28806": {
+    "name": "Counterattack II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["When the state bearer suffers direct close-combat damage once per turn of the attacker: The state bearer inflicts light damage on the attacker (10% of level)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10% of level DMG"
+  },
+  "28807": {
+    "name": "Light Weapons Expert II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["If no other shield dagger or two-handed weapon is equipped at start of fight: 25% of level in Elemental Mastery 2% of Damage inflicted on a target with Armor"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +25% level of Elemental Mastery +2% Damage inflicted on a target with Armor"
+  },
+  "28808": {
+    "name": "Arcana II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["If the state bearer does not have any armor at end of turn:", "100% of level as Armor", "230  Armor"]
+  },
+  "28809": {
+    "name": "Social Relations II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["2% Damage from behind on even turns. 2% frontal Damage on odd turns"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% on both effects"
+  },
+  "28810": {
+    "name": "Vital Return II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["Heal: 10% of HP lost of the caster on killing an enemy (2 activations per turn)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10% HP"
+  },
+  "28811": {
+    "name": "Destruction II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["3% Damage from behind-2% frontal and side Damage"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% Dmg behind -2% frontal/side DMG"
+  },
+  "28812": {
+    "name": "Sensitivity II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["If there are two or more allies 1 to 4 cells from the bearer: 2% Damage Inflicted"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% DMG"
+  },
+  "28813": {
+    "name": "Armor Length II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["8% Armor given to an aligned ally at a distance"]
+  },
+  "28814": {
+    "name": "Altruism II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["4% Heals performed on an aligned ally at a distance"]
+  },
+  "28815": {
+    "name": "Mania II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["Melee damage removes 50% of level in Armor from the target-3% Armor received"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +50% of lvl in Armor removed. -3% armor received"
+  },
+  "28816": {
+    "name": "Nature II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["2% Heals performed on an ally adjacent to another ally"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% Heals"
+  },
+  "28817": {
+    "name": "Last Breath II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["When the bearer starts their turn below 20% HP: 3% Damage inflicted (1 turn) 50% of level as armor"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% DI +50% of lvl as Armor"
+  },
+  "28818": {
+    "name": "Strong Hand II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Ending a turn adjacent to an enemy applies -5% Armor received to it (1 turn)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: -5% armor received"
+  },
+  "28819": {
+    "name": "Firm Foot II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["Ending a turn adjacent to an enemy applies -5% Heals performed to it (1 turn)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: -5% Heals"
+  },
+  "28822": {
+    "name": "Ruin I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["5% Indirect Damage"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% Indirect Damage"
+  },
+  "28823": {
+    "name": "Ruin III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["5% Indirect Damage"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% Indirect Damage"
+  },
+  "28824": {
+    "name": "Devastation I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 3.",
+    "effects": ["1 WP-30 Force of Will"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10 Force of Will"
+  },
+  "28825": {
+    "name": "Devastation III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 3.",
+    "effects": ["1 WP-30 Force of Will"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10 Force of Will"
+  },
+  "28826": {
+    "name": "Devastate I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["At start of fight: All Masteries: 5% of level. All Resistances: 3"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% of level Masteries +3 resis"
+  },
+  "28827": {
+    "name": "Devastate III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["At start of fight: All Masteries: 5% of level. All Resistances: 3"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% of level Masteries +3 resis"
+  },
+  "28828": {
+    "name": "Carnage I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["When HP are above 90%: 15% of level in Elemental Mastery"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +15% of level in Elem Masteries"
+  },
+  "28829": {
+    "name": "Carnage III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["When HP are above 90%: 15% of level in Elemental Mastery"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +15% of level in Elem Masteries"
+  },
+  "28830": {
+    "name": "Healing I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["5% health points (bonus on HP modifier)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% HP"
+  },
+  "28831": {
+    "name": "Healing III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["5% health points (bonus on HP modifier)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% HP"
+  },
+  "28832": {
+    "name": "Ambush I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["2% Damage Inflicted on targets in close combat"]
+  },
+  "28833": {
+    "name": "Ambush III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["6% Damage Inflicted on targets in close combat"]
+  },
+  "28834": {
+    "name": "Escape I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["At start of fight:5% Block (1 turn)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% Block"
+  },
+  "28835": {
+    "name": "Escape III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["At start of fight:5% Block (1 turn)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% Block"
+  },
+  "28836": {
+    "name": "Resolute I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 3.",
+    "effects": ["After suffering a loss of 3 AP:10 Force of Will (3 turns)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10 FoW"
+  },
+  "28837": {
+    "name": "Resolute III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 3.",
+    "effects": ["After suffering a loss of 3 AP:10 Force of Will (3 turns)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10 FoW"
+  },
+  "28838": {
+    "name": "Lightness I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 3.",
+    "effects": ["After suffering a loss of 3 MP:10 Force of Will (3 turns)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10 FoW"
+  },
+  "28839": {
+    "name": "Lightness III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 3.",
+    "effects": ["After suffering a loss of 3 MP:10 Force of Will (3 turns)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10 FoW"
+  },
+  "28840": {
+    "name": "Topology I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 3.",
+    "effects": ["At the start of combat:Any Dodge by the state bearer is converted into Armor.Converted Dodge is lost."],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: the Armor gained increases by 100%"
+  },
+  "28841": {
+    "name": "Topology III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 3.",
+    "effects": ["At the start of combat:Any Dodge by the state bearer is converted into Armor.Converted Dodge is lost."],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: the Armor gained increases by 100%"
+  },
+  "28842": {
+    "name": "Theory of Matter I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["50% Critical Hit-50% Damage and Heals"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +50% Crit/ -50% DMG and Heals"
+  },
+  "28843": {
+    "name": "Endurance I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["-5% to characterstic penalties received. Affects all characterstic penalties (Masteries, Resitances, Armor, Critical Hits, etc.) received in combat and cast by an entity other than the state bearer. The value is always rounded down."],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: -5%"
+  },
+  "28844": {
+    "name": "Endurance III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["-5% to characterstic penalties received. Affects all characterstic penalties (Masteries, Resitances, Armor, Critical Hits, etc.) received in combat and cast by an entity other than the state bearer. The value is always rounded down."],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: -5%"
+  },
+  "28845": {
+    "name": "Moon Scales I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["3% Armor received"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% Armor received"
+  },
+  "28846": {
+    "name": "Moon Scales III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["3% Armor received"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% Armor received"
+  },
+  "28847": {
+    "name": "Swiftness I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["1 MP-20% Damage inflicted"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10% DMG inflicted"
+  },
+  "28848": {
+    "name": "Vivacity I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["1 AP-150 Elemental Resistance"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +75 resistances"
+  },
+  "28849": {
+    "name": "Berserk Critical I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["When HP are at less than 50%: 5% Critical Hit"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% Crit"
+  },
+  "28850": {
+    "name": "Berserk Critical III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["When HP are at less than 50%: 5% Critical Hit"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% Crit"
+  },
+  "28851": {
+    "name": "Visibility I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["1 Range -300 Lock -300 Dodge"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +150 Lock + 150 Dodge"
+  },
+  "28852": {
+    "name": "Berserk Lock I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["When HP are at less than 50%: 50% of level as Lock"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +50% of lvl as Lock"
+  },
+  "28853": {
+    "name": "Berserk Lock III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["When HP are at less than 50%: 50% of level as Lock"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +50% of lvl as Lock"
+  },
+  "28854": {
+    "name": "Distant Ambush I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["4% Damage Inflicted on targets 2 cells away (1 cell between the state bearer and the target)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% DMG"
+  },
+  "28855": {
+    "name": "Distant Ambush III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["4% Damage Inflicted on targets 2 cells away (1 cell between the state bearer and the target)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% DMG"
+  },
+  "28856": {
+    "name": "Spines I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Performing a Block gives Preparation (+1 Lvl.)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +1 lvl Preparation"
+  },
+  "28857": {
+    "name": "Spines III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Performing a Block gives Preparation (+1 Lvl.)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +1 lvl Preparation"
+  },
+  "28858": {
+    "name": "Berserk Dodge I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["When HP are at less than 50%: 50% of level as Dodge"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +50% of lvl as Dodge"
+  },
+  "28859": {
+    "name": "Berserk Dodge III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["When HP are at less than 50%: 50% of level as Dodge"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +50% of lvl as Dodge"
+  },
+  "28860": {
+    "name": "Distance Barrier I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["Reduces Ranged Damage suffered by 50% of level 2 times per turn"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: + 2 times per turn"
+  },
+  "28861": {
+    "name": "Distance Barrier III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["Reduces Ranged Damage suffered by 50% of level 2 times per turn"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: + 2 times per turn"
+  },
+  "28862": {
+    "name": "Melee Barrier I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["Reduces Melee Damage suffered by 50% of level 2 times per turn"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: + 2 times per turn"
+  },
+  "28863": {
+    "name": "Melee Barrier III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["Reduces Melee Damage suffered by 50% of level 2 times per turn"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: + 2 times per turn"
+  },
+  "28864": {
+    "name": "Obstinacy I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["After suffering a loss of 2 AP:5 Force of Will (3 turns)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5 Force of Will"
+  },
+  "28865": {
+    "name": "Resolute II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 3.",
+    "effects": ["After suffering a loss of 3 AP:10 Force of Will (3 turns)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10 FoW"
+  },
+  "28866": {
+    "name": "Poise I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["After suffering a loss of 2 MP: 5 Force of Will (3 turns)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5 Force of Will"
+  },
+  "28867": {
+    "name": "Berserk Block I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["When HP are at less than 50%: 5% Block"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% Block"
+  },
+  "28868": {
+    "name": "Berserk Block III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["When HP are at less than 50%: 5% Block"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% Block"
+  },
+  "28869": {
+    "name": "Vitality Well I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Increases Health Steals performed by 5%"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% Health Steals"
+  },
+  "28870": {
+    "name": "Vitality Well III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Increases Health Steals performed by 5%"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% Health Steals"
+  },
+  "28871": {
+    "name": "Influence I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["3% Critical Hit"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% Critical hit"
+  },
+  "28872": {
+    "name": "Influence III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["3% Critical Hit"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% Critical hit"
+  },
+  "28873": {
+    "name": "Wall I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["At start of fight 150% of level as Armor"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +150% of lvl as Armor"
+  },
+  "28874": {
+    "name": "Wall III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["At start of fight 150% of level as Armor"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +150% of lvl as Armor"
+  },
+  "28875": {
+    "name": "Cyclothymia I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["Even turns: 10 Force of Will. Odd turns: -10 Force of Will"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10 FoW Even turns. -10 FoW Odd turns"
+  },
+  "28876": {
+    "name": "Prosperity I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["3% to characteristic bonuses received. Affects all characteristic bonuses (Masteries Resistances Armor) received in combat and cast by an entity other than the state bearer.The value is always rounded down."],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% to characteristic bonuses"
+  },
+  "28877": {
+    "name": "Prosperity III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["3% to characteristic bonuses received. Affects all characteristic bonuses (Masteries Resistances Armor) received in combat and cast by an entity other than the state bearer.The value is always rounded down."],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% to characteristic bonuses"
+  },
+  "28878": {
+    "name": "Length I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["2% Damage Inflicted on aligned targets 2 or more cells away from the state bearer"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% Damage Inflicted"
+  },
+  "28879": {
+    "name": "Length III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["2% Damage Inflicted on aligned targets 2 or more cells away from the state bearer"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% Damage Inflicted"
+  },
+  "28880": {
+    "name": "Rocky Envelope I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["3% Armor given"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% Armor given"
+  },
+  "28881": {
+    "name": "Rocky Envelope III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["3% Armor given"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% Armor given"
+  },
+  "28882": {
+    "name": "Slow Influence I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["1% Critical Hits per turn (max 30)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +1% Critical Hits per turn"
+  },
+  "28883": {
+    "name": "Slow Influence III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["1% Critical Hits per turn (max 30)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +1% Critical Hits per turn"
+  },
+  "28884": {
+    "name": "Critical Hit Expert I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["At end of turn if a critical hit was performed: Heal: 2% of HP lost of the caster"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% of HP lost"
+  },
+  "28885": {
+    "name": "Critical Hit Expert III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["At end of turn if a critical hit was performed: Heal: 2% of HP lost of the caster"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% of HP lost"
+  },
+  "28886": {
+    "name": "Stupefaction I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["At start of fight: 5% Critical Hit (1 turn) of 5% level as Critical Mastery (1 turn)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% for both effects"
+  },
+  "28887": {
+    "name": "Stupefaction III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["At start of fight: 5% Critical Hit (1 turn) of 5% level as Critical Mastery (1 turn)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% for both effects"
+  },
+  "28888": {
+    "name": "Integrity I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["When healing an ally, if the ally has less than 15% HP: Heal Ally: 7% of HP max of the target enemy"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: Heal Ally +7% of HP Max of target"
+  },
+  "28889": {
+    "name": "Lone Wolf I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["If there are no allies 1 to 4 cells from the bearer: 2% Damage Inflicted"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% DMG"
+  },
+  "28890": {
+    "name": "Lone Wolf III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["If there are no allies 1 to 4 cells from the bearer: 2% Damage Inflicted"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% DMG"
+  },
+  "28891": {
+    "name": "Tolerance I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["At end of turn: 50% of unused MP are carried over to the next turn Max 1 MP"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +1 Max MP"
+  },
+  "28893": {
+    "name": "Solid Weapon I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["When inflicting damage on an enemy with a weapon: That enemy reduces their damage on the state bearer by -5% (1 turn not stackable) The state bearer must have a shield equipped"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: reduces the DMG by another -5%"
+  },
+  "28894": {
+    "name": "Raw Power I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["At start of fight: -1 max WP. For each WP spent during the turn: 2% damage inflicted (1 turn) (max 30)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: -1 max WP +2% DMG"
+  },
+  "28895": {
+    "name": "Raw Power III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["At start of fight: -1 max WP. For each WP spent during the turn: 2% damage inflicted (1 turn) (max 30)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: -1 max WP +2% DMG"
+  },
+  "28896": {
+    "name": "Flaming Return I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["Gains 50% of level as Flaming on killing an enemy (1 activation per turn)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +50% of lvl"
+  },
+  "28897": {
+    "name": "Wakfu Influence I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["When the state bearer starts their turn with all their WP (or all their QB): 10% Critical Hit (1 turn)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10% Critical Hit"
+  },
+  "28898": {
+    "name": "Berserk Wakfu I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["When the state bearer starts their turn with 50% or less of their WP (or their QB): 3% Critical Damage inflicted (1 turn) 100% of level as Armor"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% Critical Damage +100% armor"
+  },
+  "28899": {
+    "name": "Berserk Wakfu III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["When the state bearer starts their turn with 50% or less of their WP (or their QB): 3% Critical Damage inflicted (1 turn) 100% of level as Armor"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% Critical Damage +100% armor"
+  },
+  "28900": {
+    "name": "Poisoned Weapon I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["-20 Damage inflicted with a Weapon. When inflicting damage on an enemy with a two-handed weapon: Incurable (level: AP cost of the weapon) on the enemy and state bearer"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% DMG infliected with weapon"
+  },
+  "28901": {
+    "name": "Poisoned Weapon III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["-20 Damage inflicted with a Weapon. When inflicting damage on an enemy with a two-handed weapon: Incurable (level: AP cost of the weapon) on the enemy and state bearer"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% DMG infliected with weapon"
+  },
+  "28902": {
+    "name": "Lock Steal I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["-10% Damage inflicted with a weapon. When inflicting damage on an enemy with a two-handed weapon: Steals 15% of level in Lock (1 turn not stackable)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: steals +15% of level in Lock"
+  },
+  "28903": {
+    "name": "Lock Steal III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["-10% Damage inflicted with a weapon. When inflicting damage on an enemy with a two-handed weapon: Steals 15% of level in Lock (1 turn not stackable)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: steals +15% of level in Lock"
+  },
+  "28904": {
+    "name": "Dodge Steal I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["-10% Damage inflicted with a weapon. When inflicting damage on an enemy with a two-handed weapon: Steals 15% of level in Dodge (1 turn not stackable)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +15% of lvl in Dodge"
+  },
+  "28905": {
+    "name": "Dodge Steal III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["-10% Damage inflicted with a weapon. When inflicting damage on an enemy with a two-handed weapon: Steals 15% of level in Dodge (1 turn not stackable)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +15% of lvl in Dodge"
+  },
+  "28906": {
+    "name": "Counterattack I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["When the state bearer suffers direct close-combat damage once per turn of the attacker: The state bearer inflicts light damage on the attacker (10% of level)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10% of level DMG"
+  },
+  "28907": {
+    "name": "Counterattack III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["When the state bearer suffers direct close-combat damage once per turn of the attacker: The state bearer inflicts light damage on the attacker (10% of level)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10% of level DMG"
+  },
+  "28908": {
+    "name": "Light Weapons Expert I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["If no other shield dagger or two-handed weapon is equipped at start of fight: 25% of level in Elemental Mastery 2% of Damage inflicted on a target with Armor"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +25% level of Elemental Mastery +2% Damage inflicted on a target with Armor"
+  },
+  "28909": {
+    "name": "Light Weapons Expert III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["If no other shield dagger or two-handed weapon is equipped at start of fight: 25% of level in Elemental Mastery 2% of Damage inflicted on a target with Armor"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +25% level of Elemental Mastery +2% Damage inflicted on a target with Armor"
+  },
+  "28910": {
+    "name": "Arcana I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["If the state bearer does not have any armor at end of turn:", "50% of level as Armor", "115  Armor"]
+  },
+  "28911": {
+    "name": "Arcana III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["If the state bearer does not have any armor at end of turn:", "150% of level as Armor", "345  Armor"]
+  },
+  "28912": {
+    "name": "Social Relations I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["2% Damage from behind on even turns. 2% frontal Damage on odd turns"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% on both effects"
+  },
+  "28913": {
+    "name": "Social Relations III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["2% Damage from behind on even turns. 2% frontal Damage on odd turns"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% on both effects"
+  },
+  "28914": {
+    "name": "Vital Return I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["Heal: 10% of HP lost of the caster on killing an enemy (2 activations per turn)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10% HP"
+  },
+  "28915": {
+    "name": "Destruction I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["3% Damage from behind-2% frontal and side Damage"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% Dmg behind -2% frontal/side DMG"
+  },
+  "28916": {
+    "name": "Destruction III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["3% Damage from behind-2% frontal and side Damage"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% Dmg behind -2% frontal/side DMG"
+  },
+  "28917": {
+    "name": "Sensitivity I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["If there are two or more allies 1 to 4 cells from the bearer: 2% Damage Inflicted"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% DMG"
+  },
+  "28918": {
+    "name": "Sensitivity III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["If there are two or more allies 1 to 4 cells from the bearer: 2% Damage Inflicted"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% DMG"
+  },
+  "28919": {
+    "name": "Armor Length I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["4% Armor given to an aligned ally at a distance"]
+  },
+  "28920": {
+    "name": "Armor Length III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["12% Armor given to an aligned ally at a distance"]
+  },
+  "28921": {
+    "name": "Altruism I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["2% Heals performed on an aligned ally at a distance"]
+  },
+  "28922": {
+    "name": "Altruism III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["6% Heals performed on an aligned ally at a distance"]
+  },
+  "28923": {
+    "name": "Mania I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["Melee damage removes 50% of level in Armor from the target-3% Armor received"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +50% of lvl in Armor removed. -3% armor received"
+  },
+  "28924": {
+    "name": "Mania III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["Melee damage removes 50% of level in Armor from the target-3% Armor received"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +50% of lvl in Armor removed. -3% armor received"
+  },
+  "28925": {
+    "name": "Nature I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["2% Heals performed on an ally adjacent to another ally"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% Heals"
+  },
+  "28926": {
+    "name": "Nature III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["2% Heals performed on an ally adjacent to another ally"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% Heals"
+  },
+  "28927": {
+    "name": "Last Breath I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["When the bearer starts their turn below 20% HP: 3% Damage inflicted (1 turn) 50% of level as armor"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% DI +50% of lvl as Armor"
+  },
+  "28928": {
+    "name": "Last Breath III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["When the bearer starts their turn below 20% HP: 3% Damage inflicted (1 turn) 50% of level as armor"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% DI +50% of lvl as Armor"
+  },
+  "28929": {
+    "name": "Strong Hand I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Ending a turn adjacent to an enemy applies -5% Armor received to it (1 turn)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: -5% armor received"
+  },
+  "28930": {
+    "name": "Strong Hand III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Ending a turn adjacent to an enemy applies -5% Armor received to it (1 turn)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: -5% armor received"
+  },
+  "28931": {
+    "name": "Firm Foot I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["Ending a turn adjacent to an enemy applies -5% Heals performed to it (1 turn)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: -5% Heals"
+  },
+  "28932": {
+    "name": "Firm Foot III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["Ending a turn adjacent to an enemy applies -5% Heals performed to it (1 turn)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: -5% Heals"
+  },
+  "28933": {
+    "name": "About-Turn II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["When the state bearer suffers direct close-combat damage, once per turn of the attacker:", "The state bearer turns toward them"]
+  },
+  "28942": {
+    "name": "Courage I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["2% non-critical damage and heals inflicted-2% critical damage and heals inflicted"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% non-crit DMG/Heal. -2% crit DMG/Heal"
+  },
+  "28943": {
+    "name": "Courage II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["2% non-critical damage and heals inflicted-2% critical damage and heals inflicted"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% non-crit DMG/Heal. -2% crit DMG/Heal"
+  },
+  "28944": {
+    "name": "Courage III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["2% non-critical damage and heals inflicted-2% critical damage and heals inflicted"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% non-crit DMG/Heal. -2% crit DMG/Heal"
+  },
+  "28988": {
+    "name": "Reinvigoration I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["-10% Heals performed. The state bearer is healed by 4% of heals performed on their allies"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% healed"
+  },
+  "28989": {
+    "name": "Reinvigoration II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["-10% Heals performed. The state bearer is healed by 4% of heals performed on their allies"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% healed"
+  },
+  "28990": {
+    "name": "Reinvigoration III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["-10% Heals performed. The state bearer is healed by 4% of heals performed on their allies"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% healed"
+  },
+  "28991": {
+    "name": "Precaution I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["When ending turn with less than 50% HP: Heals: 5% of missing HP"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% of missing health"
+  },
+  "28992": {
+    "name": "Precaution II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["When ending turn with less than 50% HP: Heals: 5% of missing HP"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% of missing health"
+  },
+  "28993": {
+    "name": "Precaution III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["When ending turn with less than 50% HP: Heals: 5% of missing HP"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% of missing health"
+  },
+  "28994": {
+    "name": "Technical Critical I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["The first critical hit in the turn inflicts 6% additional damageThe following ones inflict -3% less damage"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +6% additional DMG -3% less DMG"
+  },
+  "28995": {
+    "name": "Technical Critical II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["The first critical hit in the turn inflicts 6% additional damageThe following ones inflict -3% less damage"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +6% additional DMG -3% less DMG"
+  },
+  "28996": {
+    "name": "Offensive Block I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["When performing a block on a direct enemy attack: 2% damage inflicted (1 turn) -10% Block"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% DMG"
+  },
+  "28997": {
+    "name": "Offensive Block II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["When performing a block on a direct enemy attack: 2% damage inflicted (1 turn) -10% Block"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% DMG"
+  },
+  "28998": {
+    "name": "Tactical Critical I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["3% critical damage inflicted if the target has > 50% HP-3% critical damage inflicted if the target has <= 50% HP"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional lvl +3% crit DMG if HP>50. -3% crit DMG if HP<=50%"
+  },
+  "28999": {
+    "name": "Tactical Critical II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["3% critical damage inflicted if the target has > 50% HP-3% critical damage inflicted if the target has <= 50% HP"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional lvl +3% crit DMG if HP>50. -3% crit DMG if HP<=50%"
+  },
+  "29000": {
+    "name": "Tactical Critical III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["3% critical damage inflicted if the target has > 50% HP-3% critical damage inflicted if the target has <= 50% HP"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional lvl +3% crit DMG if HP>50. -3% crit DMG if HP<=50%"
+  },
+  "29001": {
+    "name": "Neutrality I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["At the start of the first turn if secondary masteries are <= 0: 8% damage inflicted"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +8% DMG"
+  },
+  "29002": {
+    "name": "Neutrality II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["At the start of the first turn if secondary masteries are <= 0: 8% damage inflicted"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +8% DMG"
+  },
+  "29003": {
+    "name": "Neutrality III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["At the start of the first turn if secondary masteries are <= 0: 8% damage inflicted"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +8% DMG"
+  },
+  "29005": {
+    "name": "Abandon II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["At the start of the first turn, if secondary masteries are <= 0:", "1 max WP and 1 Range", "-10% Armor given and received"]
+  },
+  "29007": {
+    "name": "Pretension I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["At the start of the first turn if secondary masteries are <= 0: 5% Block"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% Block"
+  },
+  "29008": {
+    "name": "Pretension II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["At the start of the first turn if secondary masteries are <= 0: 5% Block"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% Block"
+  },
+  "29009": {
+    "name": "Pretension III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["At the start of the first turn if secondary masteries are <= 0: 5% Block"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% Block"
+  },
+  "29495": {
+    "name": "Heavy Armor I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["-1 max MP5% Damage inflicted"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% DMG"
+  },
+  "29496": {
+    "name": "Heavy Armor II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["-1 max MP5% Damage inflicted"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% DMG"
+  },
+  "29497": {
+    "name": "Carapace I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["-2 max AP75 Elemental Resistance"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +1 AP"
+  },
+  "29498": {
+    "name": "Carapace II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["-2 max AP75 Elemental Resistance"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +1 AP"
+  },
+  "29499": {
+    "name": "Brawling I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["-1 Range +50% of level as Lock and Dodge"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +50% of level as Lock and Dodge"
+  },
+  "29500": {
+    "name": "Brawling II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["-1 Range +50% of level as Lock and Dodge"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +50% of level as Lock and Dodge"
+  },
+  "29504": {
+    "name": "Critical Preparation I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["Each time a critical hit is performed (5 activations per turn): Preparation (+2 Lvl.)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2 lvl Preparation"
+  },
+  "29505": {
+    "name": "Critical Preparation II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["Each time a critical hit is performed (5 activations per turn): Preparation (+2 Lvl.)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2 lvl Preparation"
+  },
+  "29506": {
+    "name": "Critical Preparation III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["Each time a critical hit is performed (5 activations per turn): Preparation (+2 Lvl.)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2 lvl Preparation"
+  },
+  "29507": {
+    "name": "Delay I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["At start of turn if no WP were used during the previous turn: 4% Damage inflicted 4% Heals performed"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% DMG +4% Heals"
+  },
+  "29508": {
+    "name": "Delay II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["At start of turn if no WP were used during the previous turn: 4% Damage inflicted 4% Heals performed"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% DMG +4% Heals"
+  },
+  "29509": {
+    "name": "Delay III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["At start of turn if no WP were used during the previous turn: 4% Damage inflicted 4% Heals performed"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% DMG +4% Heals"
+  },
+  "29510": {
+    "name": "Locking I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["4% Damage inflicted on targets without line of sight 3 or more cells away from the state bearer"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% DMG"
+  },
+  "29511": {
+    "name": "Locking II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["4% Damage inflicted on targets without line of sight 3 or more cells away from the state bearer"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% DMG"
+  },
+  "29512": {
+    "name": "Locking III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["4% Damage inflicted on targets without line of sight 3 or more cells away from the state bearer"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% DMG"
+  },
+  "29513": {
+    "name": "Featherweight I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["At the start of combat per MP above 4: 2% Damage inflicted (maximum 24)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% DI per MP"
+  },
+  "29514": {
+    "name": "Featherweight II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["At the start of combat per MP above 4: 2% Damage inflicted (maximum 24)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% DI per MP"
+  },
+  "29515": {
+    "name": "Featherweight III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["At the start of combat per MP above 4: 2% Damage inflicted (maximum 24)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% DI per MP"
+  },
+  "29591": {
+    "name": "Ambition I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["At the start of the first turn, if secondary masteries are <= 0:", "5% Critical Hit"]
+  },
+  "29592": {
+    "name": "Ambition II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["At the start of the first turn, if secondary masteries are <= 0:", "10% Critical Hit"]
+  },
+  "29593": {
+    "name": "Ambition III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["At the start of the first turn, if secondary masteries are <= 0:", "15% Critical Hit"]
+  },
+  "29871": {
+    "name": "Excess II",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "29872": {
+    "name": "Lunatic",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "29873": {
+    "name": "Controlling Space II",
+    "description": "This sublimation fits into an epic item to increase the wearer's stats."
+  },
+  "29874": {
+    "name": "Inflexibility II",
+    "description": "This sublimation fits into an epic item to increase the wearer's stats."
+  },
+  "29875": {
+    "name": "Sentinel",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "29876": {
+    "name": "Assimilation",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats.",
+    "effects": ["-50 Elemental Resistance", "If the state bearer takes damage from an enemy:", "100 Resistance in the damage element (1 turn)"]
+  },
+  "30737": {
+    "name": "Art of Concealment I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["-6% damage received when the bearer is not in line of sight", "3% damage received when the bearer is in line of sight"]
+  },
+  "30738": {
+    "name": "Art of Concealment II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["-12% damage received when the bearer is not in line of sight", "6% damage received when the bearer is in line of sight"]
+  },
+  "30739": {
+    "name": "Art of Concealment III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["-18% damage received when the bearer is not in line of sight", "9% damage received when the bearer is in line of sight"]
+  },
+  "30740": {
+    "name": "Madness I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["6% Damage inflicted in a diagonal line"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +6% DMG"
+  },
+  "30741": {
+    "name": "Madness II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["6% Damage inflicted in a diagonal line"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +6% DMG"
+  },
+  "30742": {
+    "name": "Madness III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["6% Damage inflicted in a diagonal line"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +6% DMG"
+  },
+  "30743": {
+    "name": "Bashell I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["6% Damage inflicted on a target with armor"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +6% DMG"
+  },
+  "30744": {
+    "name": "Bashell II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["6% Damage inflicted on a target with armor"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +6% DMG"
+  },
+  "30745": {
+    "name": "Bashell III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["6% Damage inflicted on a target with armor"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +6% DMG"
+  },
+  "30746": {
+    "name": "Recklessness I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["When the bearer removes all of a target's armor: 3% damage inflicted for the rest of the turn 30% maximum"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% DMG"
+  },
+  "30747": {
+    "name": "Recklessness II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["When the bearer removes all of a target's armor: 3% damage inflicted for the rest of the turn 30% maximum"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% DMG"
+  },
+  "30748": {
+    "name": "Recklessness III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["When the bearer removes all of a target's armor: 3% damage inflicted for the rest of the turn 30% maximum"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% DMG"
+  },
+  "30749": {
+    "name": "Vampiric Madness I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["-4% Heals received. When the bearer inflicts damage in a diagonal line: Steals 4% of damage inflicted"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% DMG stolen"
+  },
+  "30750": {
+    "name": "Vampiric Madness II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["-4% Heals received. When the bearer inflicts damage in a diagonal line: Steals 4% of damage inflicted"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% DMG stolen"
+  },
+  "30751": {
+    "name": "Vampiric Madness III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["-4% Heals received. When the bearer inflicts damage in a diagonal line: Steals 4% of damage inflicted"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% DMG stolen"
+  },
+  "30752": {
+    "name": "Accumulation I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["-20% Heals performed", "For each turn without performing heals:", "5% heals performed", "Stackable up to 40%"]
+  },
+  "30753": {
+    "name": "Accumulation II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["-20% Heals performed", "For each turn without performing heals:", "10% heals performed", "Stackable up to 40%"]
+  },
+  "30754": {
+    "name": "Accumulation III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["-20% Heals performed", "For each turn without performing heals:", "15% heals performed", "Stackable up to 40%"]
+  },
+  "30763": {
+    "name": "Conservation I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["When HP are above 90%: 10% Block"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10% Block"
+  },
+  "30764": {
+    "name": "Conservation II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["When HP are above 90%: 10% Block"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10% Block"
+  },
+  "30765": {
+    "name": "Conservation III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["When HP are above 90%: 10% Block"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10% Block"
+  },
+  "30946": {
+    "name": "Blood Carapace I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["At start of turn: Converts 10% of current HP into Armor"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10% current HP converted"
+  },
+  "30947": {
+    "name": "Blood Carapace II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["At start of turn: Converts 10% of current HP into Armor"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10% current HP converted"
+  },
+  "30948": {
+    "name": "Blood Carapace III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["At start of turn: Converts 10% of current HP into Armor"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10% current HP converted"
+  },
+  "30949": {
+    "name": "Profit I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Regains 1 AP by removing 1 AP or MP from an enemy (1 max per turn)"],
+    "effectsAtLevel": 2,
+    "perLevel": "Per additional level: +1 max per turn"
+  },
+  "30950": {
+    "name": "Profit II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Regains 1 AP by removing 1 AP or MP from an enemy (1 max per turn)"],
+    "effectsAtLevel": 2,
+    "perLevel": "Per additional level: +1 max per turn"
+  },
+  "30951": {
+    "name": "Profit III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Regains 1 AP by removing 1 AP or MP from an enemy (1 max per turn)"],
+    "effectsAtLevel": 2,
+    "perLevel": "Per additional level: +1 max per turn"
+  },
+  "30952": {
+    "name": "Armor Return II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["Regains 5% of max HP as Armor by killing an enemy (2 activations per turn)", "2  Armor"]
+  },
+  "30953": {
+    "name": "Light Strength I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["As long as the bearer has no Armor: 3% Damage inflicted"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% DMG"
+  },
+  "30954": {
+    "name": "Light Strength II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["As long as the bearer has no Armor: 3% Damage inflicted"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% DMG"
+  },
+  "30955": {
+    "name": "Light Strength III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["As long as the bearer has no Armor: 3% Damage inflicted"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% DMG"
+  },
+  "30956": {
+    "name": "Vital Agility II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["At start of turn if HP are above 90%: 1 MP"],
+    "effectsAtLevel": 2
+  },
+  "30957": {
+    "name": "Vital Influence I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["When HP are above 90%: 4% Critical Hit"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% Crit"
+  },
+  "30958": {
+    "name": "Vital Influence II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["When HP are above 90%: 4% Critical Hit"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% Crit"
+  },
+  "30959": {
+    "name": "Vital Influence III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["When HP are above 90%: 4% Critical Hit"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% Crit"
+  },
+  "30960": {
+    "name": "Vital Strength II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["At start of turn if HP are above 90%: 1 AP"],
+    "effectsAtLevel": 2
+  },
+  "30961": {
+    "name": "Evasion I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["At start of fight:50% of level as Dodge"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +50% of level as Dodge"
+  },
+  "30962": {
+    "name": "Evasion II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["At start of fight:50% of level as Dodge"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +50% of level as Dodge"
+  },
+  "30963": {
+    "name": "Evasion III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["At start of fight:50% of level as Dodge"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +50% of level as Dodge"
+  },
+  "30964": {
+    "name": "Flee I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "30965": {
+    "name": "Flee II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "30966": {
+    "name": "Flee III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "30967": {
+    "name": "Interception I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["At start of fight: 50% of level as Lock"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +50% of level as Lock"
+  },
+  "30968": {
+    "name": "Interception II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["At start of fight: 50% of level as Lock"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +50% of level as Lock"
+  },
+  "30969": {
+    "name": "Interception III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["At start of fight: 50% of level as Lock"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +50% of level as Lock"
+  },
+  "30970": {
+    "name": "Interposition I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "30971": {
+    "name": "Interposition II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "30972": {
+    "name": "Interposition III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "30973": {
+    "name": "Paradoxical Influence I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["If a non-critical hit is performed with an elemental spell: 5% Critical Hit on the following turn"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% Crit"
+  },
+  "30974": {
+    "name": "Paradoxical Influence II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["If a non-critical hit is performed with an elemental spell: 5% Critical Hit on the following turn"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% Crit"
+  },
+  "30975": {
+    "name": "Paradoxical Influence III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["If a non-critical hit is performed with an elemental spell: 5% Critical Hit on the following turn"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% Crit"
+  },
+  "30993": {
+    "name": "Steadfast II",
+    "description": "This sublimation fits into an epic item to increase the wearer's stats."
+  },
+  "30994": {
+    "name": "Elementalism",
+    "description": "This sublimation fits into an epic item to increase the wearer's stats."
+  },
+  "30995": {
+    "name": "Chaos",
+    "description": "This sublimation fits into an epic item to increase the wearer's stats."
+  },
+  "30996": {
+    "name": "Abnegation",
+    "description": "This sublimation fits into an epic item to increase the wearer's stats.",
+    "effects": ["At the start of combat, converts 50% of Elemental Mastery into Healing Mastery (at the rate of 1 to 1.3)", "At the start of combat, if the highest Elemental Mastery is greater than the Healing Mastery:", "-15% Damage inflicted", "30% Heals performed"]
+  },
+  "30997": {
+    "name": "Engagement",
+    "description": "This sublimation fits into an epic item to increase the wearer's stats."
+  },
+  "30998": {
+    "name": "Iron Will",
+    "description": "This sublimation fits into an epic item to increase the wearer's stats."
+  },
+  "30999": {
+    "name": "Colossal",
+    "description": "This sublimation fits into an epic item to increase the wearer's stats."
+  },
+  "31000": {
+    "name": "Sparkle",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "31001": {
+    "name": "Contact",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "31002": {
+    "name": "Face-to-Face",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "31003": {
+    "name": "Farsighted",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "31004": {
+    "name": "Distribution",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "31369": {
+    "name": "Allocentrism I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["5% Armor given", "Withdraws effects from target"]
+  },
+  "31370": {
+    "name": "Allocentrism II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["10% Armor given", "Withdraws effects from target"]
+  },
+  "31371": {
+    "name": "Embellishment I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["At end of turn, per enemy in close combat: 1% DMG inflicted for the following turn."],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +1% DMG"
+  },
+  "31372": {
+    "name": "Embellishment II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["At end of turn, per enemy in close combat: 1% DMG inflicted for the following turn."],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +1% DMG"
+  },
+  "31373": {
+    "name": "Embellishment III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["At end of turn, per enemy in close combat: 1% DMG inflicted for the following turn."],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +1% DMG"
+  },
+  "31600": {
+    "name": "Last Moment",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "31601": {
+    "name": "Arrogance",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats.",
+    "effects": ["-100 Elemental Resistance", "When the bearer inflicts melee damage:", "Steals 25% of damage inflicted"]
+  },
+  "31602": {
+    "name": "Modularity",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "31603": {
+    "name": "Calibration",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "31604": {
+    "name": "Vehemence",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "31605": {
+    "name": "Beyond the Barrier",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "31606": {
+    "name": "Single Shared Armor",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "31607": {
+    "name": "Calibration II",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "31608": {
+    "name": "Lunatic II",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "31609": {
+    "name": "Natural Poise",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "31610": {
+    "name": "Ebullience",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "31611": {
+    "name": "Gusto",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "31612": {
+    "name": "Involuntary Heaviness",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "31613": {
+    "name": "Pillar II",
+    "description": "This rune fits into an epic item to increase the wearer's stats."
+  },
+  "31614": {
+    "name": "Measure II",
+    "description": "This rune fits into an epic item to increase the wearer's stats."
+  },
+  "31615": {
+    "name": "Direct Force of Will I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Outside of your turn: -4 FoW. During your turn: 3 FoW"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: -4 FoW outisde of turn. +3 FoW during turn"
+  },
+  "31616": {
+    "name": "Direct Force of Will II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Outside of your turn: -4 FoW. During your turn: 3 FoW"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: -4 FoW outisde of turn. +3 FoW during turn"
+  },
+  "31617": {
+    "name": "Direct Force of Will III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Outside of your turn: -4 FoW. During your turn: 3 FoW"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: -4 FoW outisde of turn. +3 FoW during turn"
+  },
+  "31618": {
+    "name": "Indirect Force of Will I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Outside of your turn: 3 FoW. During your turn: -4 FoW"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3 FoW outisde of turn. -4 FoW during turn"
+  },
+  "31619": {
+    "name": "Indirect Force of Will II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Outside of your turn: 3 FoW. During your turn: -4 FoW"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3 FoW outisde of turn. -4 FoW during turn"
+  },
+  "31620": {
+    "name": "Indirect Force of Will III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Outside of your turn: 3 FoW. During your turn: -4 FoW"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3 FoW outisde of turn. -4 FoW during turn"
+  },
+  "31621": {
+    "name": "Scrupulosity I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["2% DMG inflicted on targets 5 cells or further away"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% DMG"
+  },
+  "31622": {
+    "name": "Scrupulosity II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["2% DMG inflicted on targets 5 cells or further away"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% DMG"
+  },
+  "31623": {
+    "name": "Scrupulosity III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["2% DMG inflicted on targets 5 cells or further away"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% DMG"
+  },
+  "31624": {
+    "name": "Intermediate Vision I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["3% DMG inflicted on targets exactly 3 cells away"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% DMG"
+  },
+  "31625": {
+    "name": "Intermediate Vision II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["3% DMG inflicted on targets exactly 3 cells away"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% DMG"
+  },
+  "31626": {
+    "name": "Intermediate Vision III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["3% DMG inflicted on targets exactly 3 cells away"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% DMG"
+  },
+  "31627": {
+    "name": "Constant Evasion I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["3% Block"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% Block"
+  },
+  "31628": {
+    "name": "Constant Evasion II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["3% Block"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% Block"
+  },
+  "31629": {
+    "name": "Constant Evasion III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["3% Block"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +3% Block"
+  },
+  "31630": {
+    "name": "Critical Shield I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["5 Critical Resistance"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5 Critical Resistance"
+  },
+  "31631": {
+    "name": "Critical Shield II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["5 Critical Resistance"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5 Critical Resistance"
+  },
+  "31632": {
+    "name": "Critical Shield III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["5 Critical Resistance"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5 Critical Resistance"
+  },
+  "31633": {
+    "name": "Rear Shield I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["5 Rear Resistance"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5 Rear Resistance"
+  },
+  "31634": {
+    "name": "Rear Shield II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["5 Rear Resistance"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5 Rear Resistance"
+  },
+  "31635": {
+    "name": "Rear Shield III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["5 Rear Resistance"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5 Rear Resistance"
+  },
+  "31636": {
+    "name": "Wakfu Conservation II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 2.",
+    "effects": ["- 1 WP max. +1 wp at end of turn if you did not spend any WP during the turn"],
+    "effectsAtLevel": 2
+  },
+  "31637": {
+    "name": "Propagation I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["When you inflict direct dmg. Once per turn: Inflict 10% of level as Light damage on enemies aligned with the target"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10% of level as DMG"
+  },
+  "31638": {
+    "name": "Propagation II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["When you inflict direct dmg. Once per turn: Inflict 10% of level as Light damage on enemies aligned with the target"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10% of level as DMG"
+  },
+  "31639": {
+    "name": "Added Value I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["Each time indirect damage is inflicted:", "-2% direct damage", "2% indirect damage", "Up to 40%, the bonus is lost at start of turn"]
+  },
+  "31640": {
+    "name": "Added Value II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["Each time indirect damage is inflicted:", "-4% direct damage", "4% indirect damage", "Up to 40%, the bonus is lost at start of turn"]
+  },
+  "31641": {
+    "name": "Added Value III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["Each time indirect damage is inflicted:", "-6% direct damage", "6% indirect damage", "Up to 40%, the bonus is lost at start of turn"]
+  },
+  "31642": {
+    "name": "Blood Stains I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["For each penalty or loss applied to an enemy: Blood strains +2 lvls (Blood stains: 1% dmg received by the caster. max 40%)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2 lvls of blood stains"
+  },
+  "31643": {
+    "name": "Blood Stains II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["For each penalty or loss applied to an enemy: Blood strains +2 lvls (Blood stains: 1% dmg received by the caster. max 40%)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2 lvls of blood stains"
+  },
+  "31644": {
+    "name": "Blood Stains III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["For each penalty or loss applied to an enemy: Blood strains +2 lvls (Blood stains: 1% dmg received by the caster. max 40%)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2 lvls of blood stains"
+  },
+  "31645": {
+    "name": "Burn I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["4% Fire DMG"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% Fire DMG"
+  },
+  "31646": {
+    "name": "Burn II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["4% Fire DMG"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% Fire DMG"
+  },
+  "31647": {
+    "name": "Burn III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["4% Fire DMG"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% Fire DMG"
+  },
+  "31648": {
+    "name": "Freezing I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["4% Water DMG"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% Water DMG"
+  },
+  "31649": {
+    "name": "Freezing II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["4% Water DMG"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% Water DMG"
+  },
+  "31650": {
+    "name": "Freezing III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["4% Water DMG"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% Water DMG"
+  },
+  "31651": {
+    "name": "Earthbound I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["4% Earth DMG"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% Earth DMG"
+  },
+  "31652": {
+    "name": "Earthbound II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["4% Earth DMG"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% Earth DMG"
+  },
+  "31653": {
+    "name": "Earthbound III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["4% Earth DMG"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% Earth DMG"
+  },
+  "31654": {
+    "name": "Ventilation I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["4% Air DMG"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% Air DMG"
+  },
+  "31655": {
+    "name": "Ventilation II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["4% Air DMG"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% Air DMG"
+  },
+  "31656": {
+    "name": "Ventilation III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["4% Air DMG"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +4% Air DMG"
+  },
+  "31657": {
+    "name": "Reprisal I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["When you suffer ranged direct dmg: 6% extra DMG inflicted on the attacked. 1 turn Non stackable"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +6% DMG"
+  },
+  "31658": {
+    "name": "Reprisal II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["When you suffer ranged direct dmg: 6% extra DMG inflicted on the attacked. 1 turn Non stackable"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +6% DMG"
+  },
+  "31659": {
+    "name": "Reprisal III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["When you suffer ranged direct dmg: 6% extra DMG inflicted on the attacked. 1 turn Non stackable"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +6% DMG"
+  },
+  "31660": {
+    "name": "Shell I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "31661": {
+    "name": "Shell II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "31662": {
+    "name": "Shell III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "31663": {
+    "name": "Violent Rupture I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["When you cause an enemy to lose armor: inflict 10% of level as dmg on the target. (2 activations per turn)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10% of DMG"
+  },
+  "31664": {
+    "name": "Violent Rupture II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["When you cause an enemy to lose armor: inflict 10% of level as dmg on the target. (2 activations per turn)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10% of DMG"
+  },
+  "31665": {
+    "name": "AP Rupture II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["When the state bearer causes an enemy to lose Armor:", "The state bearer regains 1 AP", "1 activation per turn"]
+  },
+  "31706": {
+    "name": "Allocentrism III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["15% Armor given", "Withdraws effects from target"]
+  },
+  "31709": {
+    "name": "Propagation III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["When you inflict direct dmg. Once per turn: Inflict 10% of level as Light damage on enemies aligned with the target"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +10% of level as DMG"
+  },
+  "31710": {
+    "name": "Critical Scale I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Each time a non-critical spell is case: 2% Critical Hit. Bonus is lost on next critical spell"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% Critical Hit"
+  },
+  "31711": {
+    "name": "Critical Scale II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Each time a non-critical spell is case: 2% Critical Hit. Bonus is lost on next critical spell"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% Critical Hit"
+  },
+  "31712": {
+    "name": "Critical Scale III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Each time a non-critical spell is case: 2% Critical Hit. Bonus is lost on next critical spell"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% Critical Hit"
+  },
+  "31713": {
+    "name": "Critical Consolation I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["Each time a non-critical spell is case: +6% Critical DMG (Stackable up to 40%). Bonus is lost on next critical spell"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +6% Critical DMG"
+  },
+  "31714": {
+    "name": "Critical Consolation II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["Each time a non-critical spell is case: +6% Critical DMG (Stackable up to 40%). Bonus is lost on next critical spell"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +6% Critical DMG"
+  },
+  "31715": {
+    "name": "Critical Consolation III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["Each time a non-critical spell is case: +6% Critical DMG (Stackable up to 40%). Bonus is lost on next critical spell"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +6% Critical DMG"
+  },
+  "31716": {
+    "name": "Last Armor I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Receive 5% of max HP as Armor when below 20% max hp (once per fight)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% of max HP as Armor"
+  },
+  "31717": {
+    "name": "Last Armor II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Receive 5% of max HP as Armor when below 20% max hp (once per fight)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% of max HP as Armor"
+  },
+  "31718": {
+    "name": "Last Armor III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Receive 5% of max HP as Armor when below 20% max hp (once per fight)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +5% of max HP as Armor"
+  },
+  "31719": {
+    "name": "Last Heal I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Heal 5% of max HP when below 20% max hp (once per fight)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: heal +5% of max HP"
+  },
+  "31720": {
+    "name": "Last Heal II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Heal 5% of max HP when below 20% max hp (once per fight)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: heal +5% of max HP"
+  },
+  "31721": {
+    "name": "Last Heal III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Heal 5% of max HP when below 20% max hp (once per fight)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: heal +5% of max HP"
+  },
+  "31722": {
+    "name": "Last Resistance I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Receive 20 Resistances when below 20% max hp (once per fight)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +20 Resistances"
+  },
+  "31723": {
+    "name": "Last Resistance II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Receive 20 Resistances when below 20% max hp (once per fight)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +20 Resistances"
+  },
+  "31724": {
+    "name": "Last Resistance III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6.",
+    "effects": ["Receive 20 Resistances when below 20% max hp (once per fight)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +20 Resistances"
+  },
+  "31725": {
+    "name": "Secondary Burn I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["+2% Fire dmg when casting a water/air/earth spell. Stacks up to 30%. consumed on next direct Fire dmg."],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% Fire DMG"
+  },
+  "31726": {
+    "name": "Secondary Burn II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["+2% Fire dmg when casting a water/air/earth spell. Stacks up to 30%. consumed on next direct Fire dmg."],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% Fire DMG"
+  },
+  "31727": {
+    "name": "Secondary Burn III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["+2% Fire dmg when casting a water/air/earth spell. Stacks up to 30%. consumed on next direct Fire dmg."],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% Fire DMG"
+  },
+  "31728": {
+    "name": "Secondary Freezing I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["+2% Water dmg when casting a fire/air/earth spell. Stacks up to 30%. consumed on next direct Water dmg."],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% Water DMG"
+  },
+  "31729": {
+    "name": "Secondary Freezing II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["+2% Water dmg when casting a fire/air/earth spell. Stacks up to 30%. consumed on next direct Water dmg."],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% Water DMG"
+  },
+  "31730": {
+    "name": "Secondary Freezing III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["+2% Water dmg when casting a fire/air/earth spell. Stacks up to 30%. consumed on next direct Water dmg."],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% Water DMG"
+  },
+  "31731": {
+    "name": "Secondary Earthbound I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["+2% Earth dmg when casting a fire/air/water spell. Stacks up to 30%. consumed on next direct Earth dmg."],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% Earth DMG"
+  },
+  "31732": {
+    "name": "Secondary Earthbound II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["+2% Earth dmg when casting a fire/air/water spell. Stacks up to 30%. consumed on next direct Earth dmg."],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% Earth DMG"
+  },
+  "31733": {
+    "name": "Secondary Earthbound III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["+2% Earth dmg when casting a fire/air/water spell. Stacks up to 30%. consumed on next direct Earth dmg."],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% Earth DMG"
+  },
+  "31734": {
+    "name": "Secondary Ventilation I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["+2% Air dmg when casting a fire/water/earth spell. Stacks up to 30%. consumed on next direct Air dmg."],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% Air DMG"
+  },
+  "31735": {
+    "name": "Secondary Ventilation II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["+2% Air dmg when casting a fire/water/earth spell. Stacks up to 30%. consumed on next direct Air dmg."],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% Air DMG"
+  },
+  "31736": {
+    "name": "Secondary Ventilation III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 4.",
+    "effects": ["+2% Air dmg when casting a fire/water/earth spell. Stacks up to 30%. consumed on next direct Air dmg."],
+    "effectsAtLevel": 1,
+    "perLevel": "Per additional level: +2% Air DMG"
+  },
+  "31737": {
+    "name": "Single Shared Armor II",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "31738": {
+    "name": "Time Control",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "31739": {
+    "name": "Measure III",
+    "description": "This rune fits into an epic item to increase the wearer's stats."
+  },
+  "32627": {
+    "name": "Secondary Embellishment I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "32628": {
+    "name": "Secondary Embellishment II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "32629": {
+    "name": "Secondary Embellishment III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "32630": {
+    "name": "Surge I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "32631": {
+    "name": "Surge II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "32632": {
+    "name": "Surge III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "32633": {
+    "name": "Judgment I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "32634": {
+    "name": "Judgment II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "32635": {
+    "name": "Judgment III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "32636": {
+    "name": "Diagnosis I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "32637": {
+    "name": "Diagnosis II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "32638": {
+    "name": "Diagnosis III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "32639": {
+    "name": "Critical Save II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "32640": {
+    "name": "Wakfu Seal",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "32641": {
+    "name": "Single Block",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "32642": {
+    "name": "Absolution",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats.",
+    "effects": ["At start of turn, if there are at least 2 allies in melee:", "1 AP (1 turn)", "1 MP (1 turn)"]
+  },
+  "32643": {
+    "name": "Punishment",
+    "description": "This sublimation fits into a relic item to increase the wearer's stats."
+  },
+  "32644": {
+    "name": "Critical Secret",
+    "description": "This rune fits into an epic item to increase the wearer's stats."
+  },
+  "33399": {
+    "name": "Crimson Strength III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "33400": {
+    "name": "Crimson Strength II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "33401": {
+    "name": "Crimson Strength I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "33402": {
+    "name": "Crimson Influence I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "33403": {
+    "name": "Crimson Influence II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "33404": {
+    "name": "Crimson Influence III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "33405": {
+    "name": "Crimson Fury I",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "33406": {
+    "name": "Crimson Fury II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "33407": {
+    "name": "Crimson Fury III",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  },
+  "33409": {
+    "name": "Fire and Flame II",
+    "description": "This scroll can be applied to a specific combination of sockets to add a single effect to an item. This effect can stack up to level 6."
+  }
+}

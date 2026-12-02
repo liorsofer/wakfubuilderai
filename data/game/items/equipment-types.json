@@ -1,0 +1,226 @@
+[
+  {
+    "id": 101,
+    "equipmentPositions": ["FIRST_WEAPON"],
+    "equipmentDisabledPositions": ["SECOND_WEAPON"],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 103,
+    "equipmentPositions": ["LEFT_HAND", "RIGHT_HAND"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 108,
+    "equipmentPositions": ["FIRST_WEAPON"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 110,
+    "equipmentPositions": ["FIRST_WEAPON"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 111,
+    "equipmentPositions": ["FIRST_WEAPON"],
+    "equipmentDisabledPositions": ["SECOND_WEAPON"],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 112,
+    "equipmentPositions": ["SECOND_WEAPON"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 113,
+    "equipmentPositions": ["FIRST_WEAPON"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 114,
+    "equipmentPositions": ["FIRST_WEAPON"],
+    "equipmentDisabledPositions": ["SECOND_WEAPON"],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 115,
+    "equipmentPositions": ["FIRST_WEAPON"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 117,
+    "equipmentPositions": ["FIRST_WEAPON"],
+    "equipmentDisabledPositions": ["SECOND_WEAPON"],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 119,
+    "equipmentPositions": ["LEGS"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 120,
+    "equipmentPositions": ["NECK"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 132,
+    "equipmentPositions": ["BACK"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 133,
+    "equipmentPositions": ["BELT"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 134,
+    "equipmentPositions": ["HEAD"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 136,
+    "equipmentPositions": ["CHEST"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 138,
+    "equipmentPositions": ["SHOULDERS"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 189,
+    "equipmentPositions": ["SECOND_WEAPON"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 219,
+    "equipmentPositions": ["FIRST_WEAPON"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 223,
+    "equipmentPositions": ["FIRST_WEAPON"],
+    "equipmentDisabledPositions": ["SECOND_WEAPON"],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 253,
+    "equipmentPositions": ["FIRST_WEAPON"],
+    "equipmentDisabledPositions": ["SECOND_WEAPON"],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 254,
+    "equipmentPositions": ["FIRST_WEAPON"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": true,
+    "isVisibleInAnimation": true
+  },
+  {
+    "id": 480,
+    "equipmentPositions": ["ACCESSORY"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 518,
+    "equipmentPositions": ["FIRST_WEAPON"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 519,
+    "equipmentPositions": ["FIRST_WEAPON"],
+    "equipmentDisabledPositions": ["SECOND_WEAPON"],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 520,
+    "equipmentPositions": ["SECOND_WEAPON"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 537,
+    "equipmentPositions": ["ACCESSORY"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 582,
+    "equipmentPositions": ["PET"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 611,
+    "equipmentPositions": ["MOUNT"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 646,
+    "equipmentPositions": ["ACCESSORY"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 647,
+    "equipmentPositions": ["COSTUME"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  },
+  {
+    "id": 849,
+    "equipmentPositions": ["PET"],
+    "equipmentDisabledPositions": [],
+    "isRecyclable": false,
+    "isVisibleInAnimation": false
+  }
+]

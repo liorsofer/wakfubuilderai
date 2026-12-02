@@ -1,0 +1,276 @@
+{
+  "class": "Sram",
+  "wiki": "https://wakfu.wiki.gg/wiki/Sram",
+  "pageLastEdited": "3 October 2026",
+  "latestVersionOnPage": "1.92",
+  "source": "wakfu.wiki.gg, read 29 Nov 2026. Damage values are min-max (level 1 - max spell level). Not checked in game.",
+  "checkedInGame": false,
+  "spells": [
+    {
+      "name": "Cold Blood",
+      "element": "fire",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Damage: 2-70. Consumes target's Hemorrhage to heal 1% max HP per level and gain WP"
+    },
+    {
+      "name": "First Blood",
+      "element": "fire",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Damage: 2-65. Hemorrhage (+10 Lvl if none, +2 Lvl otherwise)"
+    },
+    {
+      "name": "Bled Dry",
+      "element": "fire",
+      "level": 9,
+      "cost": "3 AP",
+      "effect": "Damage: 3-91. Hemorrhage (+6 Lvl); Bled Dry (Lvl 1); 100% health steal from Hemorrhage"
+    },
+    {
+      "name": "Punishment",
+      "element": "fire",
+      "level": 15,
+      "cost": "4 AP",
+      "effect": "Damage: 4-131, cross area; 5-164 if the Sram consumed WP this turn"
+    },
+    {
+      "name": "Execution",
+      "element": "fire",
+      "level": 21,
+      "cost": "6 AP",
+      "effect": "Damage: 6-211. Per 50 WP: +1-52 Fire, Hemorrhage (+10 Lvl), +1 AP/MP/WP"
+    },
+    {
+      "name": "Kleptosram",
+      "element": "water",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Damage: 2-65. WP gain (+10 Lvl, +5 if target's back is turned)"
+    },
+    {
+      "name": "Scam",
+      "element": "water",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Damage: 2-65. Per 50 WP: +0-16 Water, Hemorrhage (+10 Lvl), heal 12.5% max HP, +1 AP/MP/WP"
+    },
+    {
+      "name": "Lethal Attack",
+      "element": "water",
+      "level": 11,
+      "cost": "4 AP",
+      "effect": "Damage: 4-141. On kill: +2 AP and +2 MP"
+    },
+    {
+      "name": "Perfidious Attack",
+      "element": "water",
+      "level": 17,
+      "cost": "3 AP",
+      "effect": "Damage: 4-121, penetrates Armor; 40% of damage converted to Armor on target"
+    },
+    {
+      "name": "Deadly Attack",
+      "element": "water",
+      "level": 23,
+      "cost": "5 AP",
+      "effect": "Damage: 5-164; 7-229 if target HP < 50%"
+    },
+    {
+      "name": "Forceful Blow",
+      "element": "air",
+      "level": null,
+      "cost": "4 AP",
+      "effect": "Damage: 4-141, 3-cell line, always melee; 2-70 Air on Armor if target has Armor"
+    },
+    {
+      "name": "Wily",
+      "element": "air",
+      "level": 7,
+      "cost": "3 AP",
+      "effect": "Teleports behind target. Damage: 3-105"
+    },
+    {
+      "name": "Tricky Blow",
+      "element": "air",
+      "level": 13,
+      "cost": "3 AP",
+      "effect": "Damage: 3-105; moves the Sram away 2 cells; repeats on previous enemies; WP +5 Lvl per extra enemy hit"
+    },
+    {
+      "name": "Fright",
+      "element": "air",
+      "level": 19,
+      "cost": "3 AP",
+      "effect": "Turns target around. Damage: 3-91; 4-121 if the Sram consumed WP"
+    },
+    {
+      "name": "Trauma",
+      "element": "air",
+      "level": 25,
+      "cost": "4 AP",
+      "effect": "Damage: 4-141, always melee. Per 50 WP: +1-35 Air, Hemorrhage (+10 Lvl), +1 AP/MP/WP"
+    },
+    {
+      "name": "Invisibility",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 WP",
+      "effect": "Target invisible for 2 turns; applies Apparent (3 turns)"
+    },
+    {
+      "name": "Remove a trap",
+      "element": "neutral",
+      "level": null,
+      "cost": null,
+      "effect": "Removes targeted trap"
+    },
+    {
+      "name": "Double",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP, 1 WP",
+      "effect": "Summons a Double; max once every 2 turns"
+    },
+    {
+      "name": "Repulsion Trap",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP, 1 WP",
+      "effect": "Pushes 2 cells when triggered; max 2 traps; regains 2 AP if triggered this turn"
+    },
+    {
+      "name": "Attraction Trap",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP, 1 WP",
+      "effect": "Attracts 2 cells; max 2 traps; regains 2 AP if triggered this turn"
+    },
+    {
+      "name": "Teleportation Trap",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP, 1 WP",
+      "effect": "Teleports to the other trap (6 cells max); max 2 traps; regains 1 AP if triggered this turn"
+    },
+    {
+      "name": "Fear",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Pushes target to chosen cell; regains 2 AP if the pushed target is the Double"
+    },
+    {
+      "name": "Scram",
+      "element": "neutral",
+      "level": 15,
+      "cost": "1 WP",
+      "effect": "3 max MP (1 turn); 4 Dodge (1 turn)"
+    },
+    {
+      "name": "Dirty Trick",
+      "element": "neutral",
+      "level": 30,
+      "cost": "2 AP, 1 WP",
+      "effect": "Switches places with the Double; second use per turn free"
+    },
+    {
+      "name": "Deviousness",
+      "element": "neutral",
+      "level": 45,
+      "cost": "2 AP",
+      "effect": "Marks target for 1 turn; the Sram teleports behind it when it triggers a Sram trap"
+    },
+    {
+      "name": "Assassination",
+      "element": "neutral",
+      "level": 60,
+      "cost": "1 AP, 2 WP",
+      "effect": "-100 Elemental Resistance; if alive at end of turn, +100 resistance for 1 turn; once per round per team"
+    },
+    {
+      "name": "Stabber",
+      "element": "neutral",
+      "level": 90,
+      "cost": "2 AP",
+      "effect": "Next turn: +20% damage from behind, +20% on critical hit, Stabilized for that turn"
+    }
+  ],
+  "passives": [
+    {
+      "name": "Murderer",
+      "level": 10,
+      "effect": "On kill: no WP gain; regains 1 AP, 1 MP, 1 WP and 20% max HP"
+    },
+    {
+      "name": "Dupery",
+      "level": 10,
+      "effect": "Switches places with the Double after receiving direct damage (once per fighter's turn)"
+    },
+    {
+      "name": "Restraint",
+      "level": 15,
+      "effect": "Invisibility cannot target allies; removed only by 4+ AP spells"
+    },
+    {
+      "name": "Hocus Pocus",
+      "level": 20,
+      "effect": "Double summonable within 4 range in a straight line without line of sight; swaps places on summon and again at end of turn"
+    },
+    {
+      "name": "Ambush",
+      "level": 25,
+      "effect": "Traps no longer return AP; trap triggers grant 1 WP and deal 3-91 Light melee damage"
+    },
+    {
+      "name": "Attraction Trap II",
+      "level": 30,
+      "effect": "1-cell cross area; pulls targets toward center"
+    },
+    {
+      "name": "Alternate Fear",
+      "level": 35,
+      "effect": "Double's Fear pulls targets toward the Double"
+    },
+    {
+      "name": "Hemophilia",
+      "level": 40,
+      "effect": "End of turn: converts enemy Hemorrhage to Hemophilia (1 turn), 4% of the Sram's level per Hemorrhage level"
+    },
+    {
+      "name": "Repulsion Trap II",
+      "level": 45,
+      "effect": "Single-target; pushes target 3 cells in the direction it faces"
+    },
+    {
+      "name": "Quantum Location",
+      "level": 50,
+      "effect": "Rear Mastery becomes Melee Mastery; targets always count as facing the Sram"
+    },
+    {
+      "name": "Lure",
+      "level": 60,
+      "effect": "Double explodes on direct damage, applying Hemorrhage (+20 Lvl) in a size-2 area"
+    },
+    {
+      "name": "Alternate Diversion",
+      "level": 70,
+      "effect": "Double's Diversion turns nearby targets' backs toward the Double"
+    },
+    {
+      "name": "Teleportation Trap II",
+      "level": 80,
+      "effect": "Not consumed; lasts 1 turn; 4-cell max teleport; only allies trigger it"
+    },
+    {
+      "name": "Lethal Assault",
+      "level": 90,
+      "effect": "Double's Lethal Mark: on kill, the Sram regains 2 AP and teleports behind the mark bearer"
+    },
+    {
+      "name": "Brutal Assault",
+      "level": 100,
+      "effect": "Spells costing 4+ AP lose WP generation and deal 5% extra damage per AP (Execution and Trauma excluded)"
+    }
+  ]
+}

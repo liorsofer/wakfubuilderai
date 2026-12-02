@@ -1,0 +1,506 @@
+{
+  "6": {
+    "name": "Pommier"
+  },
+  "8": {
+    "name": "Bouleau"
+  },
+  "15": {
+    "name": "Noisetier"
+  },
+  "18": {
+    "name": "Orge"
+  },
+  "23": {
+    "name": "Blé"
+  },
+  "37": {
+    "name": "Fer primitif"
+  },
+  "60": {
+    "name": "Chardon couronné"
+  },
+  "76": {
+    "name": "Plant de Salace"
+  },
+  "79": {
+    "name": "Topinambour"
+  },
+  "102": {
+    "name": "Gargousier"
+  },
+  "139": {
+    "name": "Frêne"
+  },
+  "150": {
+    "name": "Lin des Plaines"
+  },
+  "151": {
+    "name": "Tige de Roseau"
+  },
+  "152": {
+    "name": "Trèfle parfumé"
+  },
+  "162": {
+    "name": "Pouplier"
+  },
+  "174": {
+    "name": "Charme"
+  },
+  "179": {
+    "name": "Plant d'Cawotte"
+  },
+  "242": {
+    "name": "Fleur de Sel"
+  },
+  "243": {
+    "name": "Cuivre éclatant"
+  },
+  "252": {
+    "name": "Banc d'Esturgeons"
+  },
+  "253": {
+    "name": "Banc de Poissons Chachas"
+  },
+  "254": {
+    "name": "Banc de Poissons Lune"
+  },
+  "255": {
+    "name": "Banc de Dragocarpes"
+  },
+  "258": {
+    "name": "Banc d'Anchois grogneur"
+  },
+  "259": {
+    "name": "Banc de Loutes"
+  },
+  "260": {
+    "name": "Banc de Salamons"
+  },
+  "263": {
+    "name": "Saule pleureur"
+  },
+  "296": {
+    "name": "Orchidée"
+  },
+  "298": {
+    "name": "Tuberbulbe"
+  },
+  "315": {
+    "name": "Banc de Raies velues"
+  },
+  "316": {
+    "name": "Banc de Perches"
+  },
+  "317": {
+    "name": "Sequoiu"
+  },
+  "330": {
+    "name": "Bananagrumier"
+  },
+  "334": {
+    "name": "Boabob"
+  },
+  "335": {
+    "name": "Rhodon"
+  },
+  "347": {
+    "name": "Châtaignier"
+  },
+  "349": {
+    "name": "Irisse"
+  },
+  "350": {
+    "name": "Menthe Sauvage"
+  },
+  "351": {
+    "name": "Fougère duvet"
+  },
+  "352": {
+    "name": "Algue Narine"
+  },
+  "353": {
+    "name": "Avoine"
+  },
+  "354": {
+    "name": "Melon"
+  },
+  "356": {
+    "name": "Seigle"
+  },
+  "357": {
+    "name": "Champignon Marbré"
+  },
+  "359": {
+    "name": "Charbon antique"
+  },
+  "360": {
+    "name": "Cobalt ombreux"
+  },
+  "361": {
+    "name": "Pépite de Bronze"
+  },
+  "362": {
+    "name": "Eclat de Silex"
+  },
+  "363": {
+    "name": "Quartz Détouré"
+  },
+  "365": {
+    "name": "Zinc entier"
+  },
+  "366": {
+    "name": "Kroum Funeste"
+  },
+  "369": {
+    "name": "Banc de poissons panés"
+  },
+  "370": {
+    "name": "Banc de Greuvettes"
+  },
+  "379": {
+    "name": "Riz-Légion"
+  },
+  "380": {
+    "name": "Makafé d'or"
+  },
+  "381": {
+    "name": "Pastèque"
+  },
+  "382": {
+    "name": "Maïs"
+  },
+  "384": {
+    "name": "Fayot"
+  },
+  "385": {
+    "name": "Pied de Boufton"
+  },
+  "386": {
+    "name": "Edelweiss"
+  },
+  "387": {
+    "name": "Croton"
+  },
+  "388": {
+    "name": "Boolet"
+  },
+  "390": {
+    "name": "Minerai de Bauxit Royal"
+  },
+  "391": {
+    "name": "Améthyste sanguine"
+  },
+  "392": {
+    "name": "Korail"
+  },
+  "393": {
+    "name": "Taroudium"
+  },
+  "395": {
+    "name": "Plomb brumeux"
+  },
+  "396": {
+    "name": "Têtard"
+  },
+  "397": {
+    "name": "Liane grimpante"
+  },
+  "398": {
+    "name": "Bois gelé"
+  },
+  "400": {
+    "name": "If"
+  },
+  "401": {
+    "name": "Pazinclou"
+  },
+  "402": {
+    "name": "Banc de Poissons Zobal"
+  },
+  "403": {
+    "name": "Banc d'Egreuvisses"
+  },
+  "405": {
+    "name": "Banc de Pipocampes"
+  },
+  "406": {
+    "name": "Banc d'Anguilles"
+  },
+  "407": {
+    "name": "Banc de Piranianias"
+  },
+  "523": {
+    "name": "Plant d'Cawotte noiwe"
+  },
+  "532": {
+    "name": "Belgamète"
+  },
+  "533": {
+    "name": "Mythwil"
+  },
+  "552": {
+    "name": "Cactus"
+  },
+  "553": {
+    "name": "Myscandelle"
+  },
+  "554": {
+    "name": "Truffe du Désert"
+  },
+  "555": {
+    "name": "Champoule"
+  },
+  "556": {
+    "name": "Aloa Vero"
+  },
+  "557": {
+    "name": "Dionée"
+  },
+  "558": {
+    "name": "Minerai des Sables"
+  },
+  "559": {
+    "name": "Minerai d'Or Noir"
+  },
+  "560": {
+    "name": "Banc de Scincus"
+  },
+  "562": {
+    "name": "Banc de Planctois"
+  },
+  "569": {
+    "name": "Sureau sanguin"
+  },
+  "570": {
+    "name": "Pin Sylvestre"
+  },
+  "571": {
+    "name": "Saphir double-éclat"
+  },
+  "572": {
+    "name": "Minerai de Titan Souverain"
+  },
+  "575": {
+    "name": "Chou-Chou"
+  },
+  "576": {
+    "name": "Tournesol"
+  },
+  "577": {
+    "name": "Eter"
+  },
+  "578": {
+    "name": "Kamamille"
+  },
+  "579": {
+    "name": "Banc de Truithons"
+  },
+  "580": {
+    "name": "Requin Marteau"
+  },
+  "589": {
+    "name": "Pin sec"
+  },
+  "590": {
+    "name": "Pulsatile Soufrée"
+  },
+  "591": {
+    "name": "Fraise"
+  },
+  "592": {
+    "name": "Minerai de Sryanur"
+  },
+  "593": {
+    "name": "Vandame"
+  },
+  "599": {
+    "name": "Carbone obscur"
+  },
+  "600": {
+    "name": "Ambre"
+  },
+  "601": {
+    "name": "Kokotier"
+  },
+  "602": {
+    "name": "Divi Divi"
+  },
+  "603": {
+    "name": "Banc de Namo"
+  },
+  "604": {
+    "name": "Eaux Troubles"
+  },
+  "605": {
+    "name": "Canne à Palme"
+  },
+  "606": {
+    "name": "Maniok"
+  },
+  "607": {
+    "name": "Tahitiarée"
+  },
+  "608": {
+    "name": "Grâce"
+  },
+  "612": {
+    "name": "Cerisier"
+  },
+  "613": {
+    "name": "Citrouille"
+  },
+  "614": {
+    "name": "Amanite"
+  },
+  "615": {
+    "name": "Mercure"
+  },
+  "616": {
+    "name": "Banc de Mulous de mer"
+  },
+  "643": {
+    "name": "Pierres Précieuses"
+  },
+  "644": {
+    "name": "Acajou"
+  },
+  "645": {
+    "name": "Ronce"
+  },
+  "646": {
+    "name": "Mini-jute"
+  },
+  "647": {
+    "name": "Piment"
+  },
+  "648": {
+    "name": "Moumousse"
+  },
+  "649": {
+    "name": "Ortie"
+  },
+  "650": {
+    "name": "Veuf-argent"
+  },
+  "651": {
+    "name": "Obsidienne"
+  },
+  "652": {
+    "name": "Salamandre"
+  },
+  "653": {
+    "name": "Arête de Poisson"
+  },
+  "717": {
+    "name": "Sakoura Mystique"
+  },
+  "761": {
+    "name": "Carya"
+  },
+  "762": {
+    "name": "Algue torsade"
+  },
+  "763": {
+    "name": "Canneberge glacée"
+  },
+  "764": {
+    "name": "Cactousse"
+  },
+  "765": {
+    "name": "Delphes Hiniom"
+  },
+  "766": {
+    "name": "Fleur-flocon"
+  },
+  "767": {
+    "name": "Grenat glacé"
+  },
+  "768": {
+    "name": "Zircon"
+  },
+  "769": {
+    "name": "Kraivette"
+  },
+  "770": {
+    "name": "Huître"
+  },
+  "781": {
+    "name": "Désespoirbre"
+  },
+  "782": {
+    "name": "Non-hêtre"
+  },
+  "783": {
+    "name": "Fruit du démon"
+  },
+  "784": {
+    "name": "Haricot maléfique"
+  },
+  "785": {
+    "name": "Galinsoga démoniaque"
+  },
+  "786": {
+    "name": "Chardominateur"
+  },
+  "787": {
+    "name": "Pierre de Vide"
+  },
+  "788": {
+    "name": "Pierre symbiotique"
+  },
+  "789": {
+    "name": "Poiss'Hostile"
+  },
+  "790": {
+    "name": "Trompeur"
+  },
+  "802": {
+    "name": "Arbre Wakfu"
+  },
+  "824": {
+    "name": "Arbre de Wakfu"
+  },
+  "825": {
+    "name": "Fleur céleste"
+  },
+  "826": {
+    "name": "Arbre d'Halouine"
+  },
+  "833": {
+    "name": "Bouleau de test"
+  },
+  "834": {
+    "name": "Ortie de test"
+  },
+  "835": {
+    "name": "Beaussu"
+  },
+  "836": {
+    "name": "Poissélène"
+  },
+  "837": {
+    "name": "Sanguiflore"
+  },
+  "838": {
+    "name": "Racine grouilleuse"
+  },
+  "839": {
+    "name": "Zircomète"
+  },
+  "840": {
+    "name": "Fragmonnite"
+  },
+  "841": {
+    "name": "Primaniola"
+  },
+  "842": {
+    "name": "Rozen"
+  },
+  "843": {
+    "name": "Astracacia"
+  },
+  "844": {
+    "name": "Luzyl"
+  }
+}

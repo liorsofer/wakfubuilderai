@@ -1,0 +1,125 @@
+{
+  "101": {
+    "name": "Hache (Deux mains)",
+    "namePlural": "Haches (Deux mains)"
+  },
+  "103": {
+    "name": "Anneau",
+    "namePlural": "Anneaux"
+  },
+  "108": {
+    "name": "Baguette (Une main)",
+    "namePlural": "Baguettes (Une main)"
+  },
+  "110": {
+    "name": "Epée (Une main)",
+    "namePlural": "Epées (Une main)"
+  },
+  "111": {
+    "name": "Pelle (Deux mains)",
+    "namePlural": "Pelles (Deux mains)"
+  },
+  "112": {
+    "name": "Dague (Seconde main)",
+    "namePlural": "Dagues (Seconde main)"
+  },
+  "113": {
+    "name": "Bâton (Une main)",
+    "namePlural": "Bâtons (Une main)"
+  },
+  "114": {
+    "name": "Marteau (Deux mains)",
+    "namePlural": "Marteaux (Deux mains)"
+  },
+  "115": {
+    "name": "Aiguille (Une main)",
+    "namePlural": "Aiguilles (Une main)"
+  },
+  "117": {
+    "name": "Arc (Deux mains)",
+    "namePlural": "Arcs (Deux mains)"
+  },
+  "119": {
+    "name": "Bottes"
+  },
+  "120": {
+    "name": "Amulette",
+    "namePlural": "Amulettes"
+  },
+  "132": {
+    "name": "Cape",
+    "namePlural": "Capes"
+  },
+  "133": {
+    "name": "Ceinture",
+    "namePlural": "Ceintures"
+  },
+  "134": {
+    "name": "Casque",
+    "namePlural": "Casques"
+  },
+  "136": {
+    "name": "Plastron",
+    "namePlural": "Plastrons"
+  },
+  "138": {
+    "name": "Epaulettes"
+  },
+  "189": {
+    "name": "Bouclier (Seconde main)",
+    "namePlural": "Boucliers (Seconde main)"
+  },
+  "219": {
+    "name": "Poing"
+  },
+  "223": {
+    "name": "Epée (Deux mains)",
+    "namePlural": "Epées (Deux mains)"
+  },
+  "253": {
+    "name": "Bâton (Deux mains)",
+    "namePlural": "Bâtons (Deux mains)"
+  },
+  "254": {
+    "name": "Carte (Une main)",
+    "namePlural": "Cartes (Une main)"
+  },
+  "480": {
+    "name": "Torche",
+    "namePlural": "Torches"
+  },
+  "518": {
+    "name": "Arme 1 Main",
+    "namePlural": "Armes 1 Main"
+  },
+  "519": {
+    "name": "Arme 2 Mains",
+    "namePlural": "Armes 2 Mains"
+  },
+  "520": {
+    "name": "Seconde Main"
+  },
+  "537": {
+    "name": "Outil",
+    "namePlural": "Outils"
+  },
+  "582": {
+    "name": "Familier",
+    "namePlural": "Familiers"
+  },
+  "611": {
+    "name": "Monture",
+    "namePlural": "Montures"
+  },
+  "646": {
+    "name": "Emblème",
+    "namePlural": "Emblèmes"
+  },
+  "647": {
+    "name": "Costume",
+    "namePlural": "Costumes"
+  },
+  "849": {
+    "name": "Porte-bonheur"
+  }
+}

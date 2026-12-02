@@ -1,0 +1,275 @@
+{
+  "class": "Ouginak",
+  "wiki": "https://wakfu.wiki.gg/wiki/Ouginak",
+  "pageLastEdited": "3 October 2026",
+  "latestVersionOnPage": "1.89",
+  "source": "wakfu.wiki.gg, read 29 Nov 2026. Damage values are min-max (level 1 - max spell level). Not checked in game.",
+  "checkedInGame": false,
+  "spells": [
+    {
+      "name": "Ruckus",
+      "element": "water",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Damage: 3-98. Steals 1 MP (2 if caster above 80% max HP)"
+    },
+    {
+      "name": "Flail",
+      "element": "water",
+      "level": null,
+      "cost": "4 AP, 1 WP",
+      "effect": "Damage: 5-152, line. 40% health steal"
+    },
+    {
+      "name": "Rupture",
+      "element": "water",
+      "level": 9,
+      "cost": "2 AP",
+      "effect": "Damage: 2-70, 50% health steal. Vs summons: 4-141"
+    },
+    {
+      "name": "Weigh Down",
+      "element": "water",
+      "level": 15,
+      "cost": "3 AP",
+      "effect": "Damage: 3-98, line; 4-131 if caster above 80% max HP"
+    },
+    {
+      "name": "Gash",
+      "element": "water",
+      "level": 21,
+      "cost": "5 AP",
+      "effect": "Damage: 5-188. Incurable and Crumbly (Lvl 3; Lvl 6 above 80% max HP)"
+    },
+    {
+      "name": "Brawl",
+      "element": "earth",
+      "level": null,
+      "cost": "3 AP, 1 WP",
+      "effect": "Damage: 3-83; 9-251 if the target is Brawled"
+    },
+    {
+      "name": "Fang in the Works",
+      "element": "earth",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Damage: 2-65 and -2 MP, cross"
+    },
+    {
+      "name": "Watchdog",
+      "element": "earth",
+      "level": 11,
+      "cost": "4 AP",
+      "effect": "Cross: Damage 4-121 per enemy; caster 1-467 Armor per enemy hit"
+    },
+    {
+      "name": "Crosshatch",
+      "element": "earth",
+      "level": 17,
+      "cost": "3 AP",
+      "effect": "Damage: 3-83, line. Crosshatch: extra damage from direct Ouginak attacks (1 turn)"
+    },
+    {
+      "name": "Fits and Starts",
+      "element": "earth",
+      "level": 23,
+      "cost": "4 AP",
+      "effect": "Damage: 4-131 (+2-65 on Armor). Caster Armor 5% max HP"
+    },
+    {
+      "name": "Sweeping",
+      "element": "air",
+      "level": null,
+      "cost": "4 AP",
+      "effect": "Attracts 1. Damage: 4-131; 5-164 if adjacent"
+    },
+    {
+      "name": "Contusion",
+      "element": "air",
+      "level": 7,
+      "cost": "3 AP",
+      "effect": "Damage: 3-91, cross. Push 1"
+    },
+    {
+      "name": "Big Dog",
+      "element": "air",
+      "level": 13,
+      "cost": "3 AP, 1 WP",
+      "effect": "Damage: 4-121. Teleports behind the target"
+    },
+    {
+      "name": "Bone Breaker",
+      "element": "air",
+      "level": 19,
+      "cost": "2 AP",
+      "effect": "Damage: 1-35. Fracture (Lvl 2-70): damage on each movement"
+    },
+    {
+      "name": "Pugnacity",
+      "element": "air",
+      "level": 25,
+      "cost": "6 AP, 1 WP",
+      "effect": "Damage: 5-152. Pugnacity (Lvl 4-121, 2 turns): extra damage if the target ends its turn next to the Ouginak"
+    },
+    {
+      "name": "Prey",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Marks Prey: +0.4% direct damage per % of its current HP; +15 Fury when damaging it on its turn"
+    },
+    {
+      "name": "Bow Wow",
+      "element": "neutral",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Summons Bow Wow (6 AP, 4 MP, 40% max HP, Ouginak characteristics)"
+    },
+    {
+      "name": "Were-Ouginak",
+      "element": "neutral",
+      "level": null,
+      "cost": null,
+      "effect": "50% damage inflicted; no items; no Fury gain; -1 Fury per AP/MP/WP on elemental spells; ends at 0 Fury"
+    },
+    {
+      "name": "Hunter",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Ally: attract 3, +1 Dodge. Enemy: move 3 closer, -1 Dodge. On Prey: +2 AP"
+    },
+    {
+      "name": "Surge",
+      "element": "neutral",
+      "level": 15,
+      "cost": "1 AP per cell",
+      "effect": "Teleports, or switches with Bow Wow or Prey"
+    },
+    {
+      "name": "Canine",
+      "element": "neutral",
+      "level": 30,
+      "cost": "3 AP",
+      "effect": "Glyph (2 turns): start of turn on it -3 MP and Light Damage 3-76"
+    },
+    {
+      "name": "Appeasement",
+      "element": "neutral",
+      "level": 45,
+      "cost": "2 AP, 1 WP",
+      "effect": "Target +2 max MP (1 turn). At 20+ Fury: 1% max HP Armor per Fury, consumes all"
+    },
+    {
+      "name": "Pursuit",
+      "element": "neutral",
+      "level": 60,
+      "cost": "3 AP, 1 WP",
+      "effect": "Pursued: bearer teleports opposite the target at turn start; +10 Fury"
+    },
+    {
+      "name": "Pack",
+      "element": "neutral",
+      "level": 90,
+      "cost": "1 WP",
+      "effect": "Per ally in area: +5% damage (2 turns, max 25); +4 Fury and 3% max HP Armor"
+    }
+  ],
+  "passives": [
+    {
+      "name": "Sidekick",
+      "level": 10,
+      "effect": "Bow Wow +2 AP, 100 elemental resistance, no Dodge; +2 WP when it dies"
+    },
+    {
+      "name": "Haggling",
+      "level": 10,
+      "effect": "Entering Were-Ouginak: elemental resistance per Fury (3 turns); -5 Fury per turn"
+    },
+    {
+      "name": "Growlight",
+      "level": 15,
+      "effect": "300% of level as Lock; converted to Dodge in Were-Ouginak"
+    },
+    {
+      "name": "Relentless",
+      "level": 20,
+      "effect": "20 Force of Will; -10% damage; +4 Fury per MP removal"
+    },
+    {
+      "name": "Open Season",
+      "level": 25,
+      "effect": "-10 max Fury; attacking Prey instantly grants Fury and Tracker"
+    },
+    {
+      "name": "Digestion",
+      "level": 30,
+      "effect": "-15% indirect damage; indirect damage: +4 Fury and heal 4% max HP (5x per turn)"
+    },
+    {
+      "name": "Canine Energy",
+      "level": 35,
+      "effect": "+3 max WP; -20% damage in Were-Ouginak"
+    },
+    {
+      "name": "Ardor",
+      "level": 40,
+      "effect": "-1 max MP; +30% melee damage if the turn ends next to Prey"
+    },
+    {
+      "name": "Raiding",
+      "level": 45,
+      "effect": "-10% damage, 30% armor received, 400% of level HP; 12% max HP armor at turn start next to Prey"
+    },
+    {
+      "name": "Fury",
+      "level": 50,
+      "effect": "+10 max Fury, -1 max WP"
+    },
+    {
+      "name": "Exhaustion",
+      "level": 55,
+      "effect": "50% indirect damage; -2 Range"
+    },
+    {
+      "name": "Tailing",
+      "level": 60,
+      "effect": "+20% damage from behind, +1 MP; Prey only from behind"
+    },
+    {
+      "name": "Sniff",
+      "level": 65,
+      "effect": "Prey: 3 Light indirect damage, 5 Light at start of turn; Prey costs 2 WP"
+    },
+    {
+      "name": "Canine Art",
+      "level": 70,
+      "effect": "-15% indirect damage; 30% of indirect damage stolen as armor (max 50% max HP per turn)"
+    },
+    {
+      "name": "Burrow",
+      "level": 75,
+      "effect": "Ouginak and Bow Wow switch places at the end of each of their turns"
+    },
+    {
+      "name": "Cunning Fang",
+      "level": 80,
+      "effect": "+20% Block; converted to Critical Hit in Were-Ouginak"
+    },
+    {
+      "name": "Canine Tracker",
+      "level": 85,
+      "effect": "Ending next to Prey: Tracker +10; 2 Elemental Resistance per Tracker level (1 turn)"
+    },
+    {
+      "name": "Wise Strength",
+      "level": 90,
+      "effect": "MP removals deal 1 Light damage at start of turn instead"
+    },
+    {
+      "name": "Dog Handler",
+      "level": 95,
+      "effect": "Bow Wow can't cast spells but can be healed; replicates the Ouginak's spells"
+    }
+  ]
+}

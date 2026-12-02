@@ -1,0 +1,126 @@
+{
+  "101": {
+    "name": "Axe (Two-handed)",
+    "namePlural": "Axes (Two-handed)"
+  },
+  "103": {
+    "name": "Ring",
+    "namePlural": "Rings"
+  },
+  "108": {
+    "name": "Wand (One-handed)",
+    "namePlural": "Wands (One-handed)"
+  },
+  "110": {
+    "name": "Sword (One-handed)",
+    "namePlural": "Swords (One-handed)"
+  },
+  "111": {
+    "name": "Shovel (Two-handed)",
+    "namePlural": "Shovels (Two-handed)"
+  },
+  "112": {
+    "name": "Dagger (Second hand)",
+    "namePlural": "Daggers (Second hand)"
+  },
+  "113": {
+    "name": "Staff (One-handed)",
+    "namePlural": "Staffs (One-handed)"
+  },
+  "114": {
+    "name": "Hammer (Two-handed)",
+    "namePlural": "Hammers (Two-handed)"
+  },
+  "115": {
+    "name": "Needle (One-handed)",
+    "namePlural": "Needles (One-handed)"
+  },
+  "117": {
+    "name": "Bow (Two-handed)",
+    "namePlural": "Bows (Two-handed)"
+  },
+  "119": {
+    "name": "Boots"
+  },
+  "120": {
+    "name": "Amulet",
+    "namePlural": "Amulets"
+  },
+  "132": {
+    "name": "Cloak",
+    "namePlural": "Cloaks"
+  },
+  "133": {
+    "name": "Belt",
+    "namePlural": "Belts"
+  },
+  "134": {
+    "name": "Helmet",
+    "namePlural": "Helmets"
+  },
+  "136": {
+    "name": "Breastplate",
+    "namePlural": "Breastplates"
+  },
+  "138": {
+    "name": "Epaulettes"
+  },
+  "189": {
+    "name": "Shield (Second hand)",
+    "namePlural": "Shields (Second hand)"
+  },
+  "219": {
+    "name": "Fist"
+  },
+  "223": {
+    "name": "Sword (Two-handed)",
+    "namePlural": "Swords (Two-handed)"
+  },
+  "253": {
+    "name": "Staff (Two-handed)",
+    "namePlural": "Staffs (Two-handed)"
+  },
+  "254": {
+    "name": "Card (One-handed)",
+    "namePlural": "Cards (One-handed)"
+  },
+  "480": {
+    "name": "Torch",
+    "namePlural": "Torches"
+  },
+  "518": {
+    "name": "One-Handed Weapon",
+    "namePlural": "One-Handed Weapons"
+  },
+  "519": {
+    "name": "Two-Handed Weapon",
+    "namePlural": "Two-Handed Weapons"
+  },
+  "520": {
+    "name": "Second Hand"
+  },
+  "537": {
+    "name": "Tool",
+    "namePlural": "Tools"
+  },
+  "582": {
+    "name": "Pet",
+    "namePlural": "Pets"
+  },
+  "611": {
+    "name": "Mount",
+    "namePlural": "Mounts"
+  },
+  "646": {
+    "name": "Emblem",
+    "namePlural": "Emblems"
+  },
+  "647": {
+    "name": "Costume",
+    "namePlural": "Costumes"
+  },
+  "849": {
+    "name": "Lucky Charm",
+    "namePlural": "Lucky Charms"
+  }
+}

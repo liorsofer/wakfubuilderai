@@ -1,0 +1,3246 @@
+{
+  "14186": {
+    "name": "Robuste",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "24130": {
+    "name": "Inflexibilité",
+    "description": "Cette rune s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "24131": {
+    "name": "Constance",
+    "description": "Cette rune s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "24132": {
+    "name": "Dénouement",
+    "description": "Cette rune s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "24133": {
+    "name": "Précision chirurgicale",
+    "description": "Cette rune s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "24134": {
+    "name": "Mesure",
+    "description": "Cette rune s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "24135": {
+    "name": "Fracass'carapace",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "24136": {
+    "name": "Alternance",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur.",
+    "effects": ["Si le porteur n'a utilisé qu'un élément pour occasionner des dégâts durant son tour, il gagne +20 % Dommages infligés et Soins réalisés dans les autres éléments.", "Si le porteur n'a utilisé qu'un élément pour occasionner des dégâts durant son tour, il gagne +20 % à sa Maîtrise Élémentaire dans ses autres éléments."]
+  },
+  "24137": {
+    "name": "Confiance",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "24138": {
+    "name": "Brasero",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "25793": {
+    "name": "Santé de fer",
+    "description": "Cette rune s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "25794": {
+    "name": "Science du placement",
+    "description": "Cette rune s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "25795": {
+    "name": "Anatomie",
+    "description": "Cette rune s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur.",
+    "effects": ["Convertit 50 % de la Maîtrise Élémentaire en Maîtrise Dos (à taux de 1 vers 1.3) au lancement du combat.", "Au lancement du combat, si la Maîtrise élémentaire la plus haute est supérieure à la Maîtrise dos :", "-20 % Dommages infligés", "40 % Dommages infligés de dos"]
+  },
+  "25796": {
+    "name": "Brutalité",
+    "description": "Cette rune s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "25797": {
+    "name": "Force Herculéenne",
+    "description": "Cette rune s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "25798": {
+    "name": "Alternance II",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur.",
+    "effects": ["Si le porteur inflige des dommages dans un élément, il gagne +15 % Dommages infligés et Soins réalisés dans les autres éléments pour le prochain sort.", "Uniquement la première ligne de dégâts occasionnée par le sort est prise en compte."]
+  },
+  "25799": {
+    "name": "Excès",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "25800": {
+    "name": "Sang de la Déchirure",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "25801": {
+    "name": "Garde levée",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "25802": {
+    "name": "Aura de Flammes",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "27111": {
+    "name": "Ruine II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["5 % Dommages indirects"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Dommages indirects",
+    "translation": "unofficial"
+  },
+  "27112": {
+    "name": "Dévastation II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 3.",
+    "effects": ["1 PW, -30 Volonté"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 Volonté",
+    "translation": "unofficial"
+  },
+  "27113": {
+    "name": "Ravage II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En début de combat : toutes les Maîtrises +5 % du niveau, toutes les Résistances +3"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % du niveau en Maîtrises, +3 Résistances",
+    "translation": "unofficial"
+  },
+  "27114": {
+    "name": "Carnage II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Quand les PV sont au-dessus de 90 % : 15 % du niveau en Maîtrise Élémentaire"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +15 % du niveau en Maîtrises Élémentaires",
+    "translation": "unofficial"
+  },
+  "27115": {
+    "name": "Cicatrisation II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["5 % Points de Vie (bonus sur le modificateur de PV)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % PV",
+    "translation": "unofficial"
+  },
+  "27116": {
+    "name": "Embuscade II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["4 % Dommages infligés aux cibles au contact"]
+  },
+  "27117": {
+    "name": "Dérobade II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["En début de combat : 5 % Parade (1 tour)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Parade",
+    "translation": "unofficial"
+  },
+  "27118": {
+    "name": "Détermination II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["-15 % Dommages indirects reçus"],
+    "effectsAtLevel": 2,
+    "perLevel": "Tous les 2 niveaux supplémentaires : -15 % Dommages indirects reçus",
+    "translation": "unofficial"
+  },
+  "27119": {
+    "name": "Ténacité II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En fin de tour, si le porteur a 2 PA ou plus : 25 Résistance Élémentaire (1 tour)"],
+    "effectsAtLevel": 2,
+    "perLevel": "Tous les 2 niveaux supplémentaires : +25 Résistance Élémentaire",
+    "translation": "unofficial"
+  },
+  "27120": {
+    "name": "Solidité II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["Réduit de 400 % du niveau les dommages directs reçus supérieurs à 20 % des PV max (une fois par tour de table)"],
+    "effectsAtLevel": 2,
+    "translation": "unofficial"
+  },
+  "27121": {
+    "name": "Fermeté II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 3.",
+    "effects": ["Après avoir subi une perte de 3 PA : 10 Volonté (3 tours)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 Volonté",
+    "translation": "unofficial"
+  },
+  "27122": {
+    "name": "Légèreté II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 3.",
+    "effects": ["Après avoir subi une perte de 3 PM : 10 Volonté (3 tours)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 Volonté",
+    "translation": "unofficial"
+  },
+  "27123": {
+    "name": "Topologie II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 3.",
+    "effects": ["En début de combat : toute l'Esquive du porteur est convertie en Armure. L'Esquive convertie est perdue"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : l'Armure gagnée augmente de 100 %",
+    "translation": "unofficial"
+  },
+  "27124": {
+    "name": "Réprobation II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["-20 Volonté. Réduit de 1 la prochaine perte de PA subie. L'effet est réappliqué à chaque tour"],
+    "effectsAtLevel": 2,
+    "perLevel": "Tous les 2 niveaux supplémentaires : réduit 1 perte de PA de plus",
+    "translation": "unofficial"
+  },
+  "27125": {
+    "name": "Stupéfaction II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En début de combat : 5 % Coup critique (1 tour) et 5 % du niveau en Maîtrise Critique (1 tour)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % pour les deux effets",
+    "translation": "unofficial"
+  },
+  "27126": {
+    "name": "Frénésie II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["-20 % Dommages infligés. En début de tour : 10 % Dommages infligés par ennemi touché au tour précédent"],
+    "effectsAtLevel": 2,
+    "translation": "unofficial"
+  },
+  "27127": {
+    "name": "Dimensionnalité II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["Au premier tour du porteur : 1 PW (non régénérable)"],
+    "effectsAtLevel": 2,
+    "translation": "unofficial"
+  },
+  "27128": {
+    "name": "Théorie de la matière II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["50 % Coup critique, -50 % Dommages et soins"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +50 % Coup critique, -50 % Dommages et soins",
+    "translation": "unofficial"
+  },
+  "27129": {
+    "name": "Retour PA II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Regagne 1 PA en tuant un ennemi (1 activation par tour)"]
+  },
+  "27130": {
+    "name": "Endurance II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["-5 % aux malus de caractéristiques reçus. Concerne tous les malus de caractéristiques (Maîtrises, Résistances, Armure, Coup critique, etc.) reçus en combat et lancés par une autre entité que le porteur. La valeur est toujours arrondie à l'inférieur"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : -5 %",
+    "translation": "unofficial"
+  },
+  "27131": {
+    "name": "Ecailles de lune II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["3 % Armure reçue"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Armure reçue",
+    "translation": "unofficial"
+  },
+  "27132": {
+    "name": "Vélocité II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["1 PM, -20 % Dommages infligés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 % Dommages infligés",
+    "translation": "unofficial"
+  },
+  "27133": {
+    "name": "Sauvegarde II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["En fin de tour : les PA non utilisés sont reportés au tour suivant (1 PA max)"],
+    "effectsAtLevel": 2,
+    "perLevel": "Tous les 2 niveaux supplémentaires : +1 PA max",
+    "translation": "unofficial"
+  },
+  "27134": {
+    "name": "Bonne action",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 1."
+  },
+  "27135": {
+    "name": "Vivacité II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["1 PA, -150 Résistance Élémentaire"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +75 Résistances",
+    "translation": "unofficial"
+  },
+  "27136": {
+    "name": "Critique Berserk II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Quand les PV sont sous 50 % : 5 % Coup critique"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Coup critique",
+    "translation": "unofficial"
+  },
+  "27137": {
+    "name": "Visibilité II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["1 Portée, -300 Tacle, -300 Esquive"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +150 Tacle, +150 Esquive",
+    "translation": "unofficial"
+  },
+  "27138": {
+    "name": "Ruine cyclique II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["20 % Dommages indirects les tours pairs"],
+    "effectsAtLevel": 2,
+    "translation": "unofficial"
+  },
+  "27139": {
+    "name": "Tacle Berserk II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Quand les PV sont sous 50 % : 50 % du niveau en Tacle"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +50 % du niveau en Tacle",
+    "translation": "unofficial"
+  },
+  "27140": {
+    "name": "Ravage secondaire II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["En début de combat : 3 % Coup critique, 3 % Parade, 3 Volonté"],
+    "effectsAtLevel": 2,
+    "perLevel": "Tous les 2 niveaux supplémentaires : +3 % Coup critique, +3 % Parade, +3 Volonté",
+    "translation": "unofficial"
+  },
+  "27141": {
+    "name": "Dérobade lente II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["3 % Parade par tour (max 40)"],
+    "effectsAtLevel": 2,
+    "perLevel": "Par niveau supplémentaire : +3 % Parade",
+    "translation": "unofficial"
+  },
+  "27142": {
+    "name": "Embuscade écartée II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["4 % Dommages infligés sur les cibles à 2 cases (1 case entre le porteur et la cible)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % Dommages",
+    "translation": "unofficial"
+  },
+  "27143": {
+    "name": "Epines II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Réaliser une Parade donne Préparation (+1 niv.)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +1 niv. de Préparation",
+    "translation": "unofficial"
+  },
+  "27144": {
+    "name": "Esquive Berserk II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Quand les PV sont sous 50 % : 50 % du niveau en Esquive"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +50 % du niveau en Esquive",
+    "translation": "unofficial"
+  },
+  "27145": {
+    "name": "Barrière Distance II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Réduit les dommages à distance subis de 50 % du niveau, 2 fois par tour"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 fois par tour",
+    "translation": "unofficial"
+  },
+  "27146": {
+    "name": "Barrière Mêlée II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Réduit les dommages en mêlée subis de 50 % du niveau, 2 fois par tour"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 fois par tour",
+    "translation": "unofficial"
+  },
+  "27147": {
+    "name": "Persistance II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["En fin de tour, si le porteur a 6 PA ou plus : 60 Résistance Élémentaire (2 tours)"],
+    "effectsAtLevel": 2,
+    "translation": "unofficial"
+  },
+  "27148": {
+    "name": "Opiniâtreté II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["Après avoir subi une perte de 2 PA : 5 Volonté (3 tours)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 Volonté",
+    "translation": "unofficial"
+  },
+  "27149": {
+    "name": "Aisance II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["Après avoir subi une perte de 2 PM : 5 Volonté (3 tours)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 Volonté",
+    "translation": "unofficial"
+  },
+  "27150": {
+    "name": "Parade Berserk II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Quand les PV sont sous 50 % : 5 % Parade"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Parade",
+    "translation": "unofficial"
+  },
+  "27151": {
+    "name": "Puits de Vitalité II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Augmente de 5 % les vols de vie réalisés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Vol de vie",
+    "translation": "unofficial"
+  },
+  "27152": {
+    "name": "Influence II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["3 % Coup critique"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Coup critique",
+    "translation": "unofficial"
+  },
+  "27153": {
+    "name": "Fureur II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["-15 % Dommages infligés. En début de tour : 5 % Dommages infligés par entité touchée au tour précédent"],
+    "effectsAtLevel": 2,
+    "translation": "unofficial"
+  },
+  "27154": {
+    "name": "Muraille II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En début de combat : 150 % du niveau en Armure"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +150 % du niveau en Armure",
+    "translation": "unofficial"
+  },
+  "27155": {
+    "name": "Cyclothymie II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["Tours pairs : 10 Volonté. Tours impairs : -10 Volonté"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 Volonté les tours pairs, -10 Volonté les tours impairs",
+    "translation": "unofficial"
+  },
+  "27156": {
+    "name": "Retour PM II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Récupère 1 PM en tuant un ennemi (2 déclenchements par tour)"],
+    "effectsAtLevel": 2,
+    "perLevel": "Tous les 2 niveaux supplémentaires : +1 PM",
+    "translation": "unofficial"
+  },
+  "27157": {
+    "name": "Prospérité II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["3 % aux bonus de caractéristiques reçus. Concerne tous les bonus de caractéristiques (Maîtrises, Résistances, Armure) reçus en combat et lancés par une autre entité que le porteur. La valeur est toujours arrondie à l'inférieur"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % aux bonus de caractéristiques",
+    "translation": "unofficial"
+  },
+  "27158": {
+    "name": "Clameur II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["-20 Volonté. Réduit de 1 la prochaine perte de PM subie. L'effet est réappliqué à chaque tour"],
+    "effectsAtLevel": 2,
+    "perLevel": "Tous les 2 niveaux supplémentaires : réduit 1 perte de PM de plus",
+    "translation": "unofficial"
+  },
+  "27159": {
+    "name": "Focalisation II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["-15 % Dommages infligés. En début de tour : 25 % Dommages infligés si un seul ennemi a été touché au tour précédent"],
+    "effectsAtLevel": 2,
+    "translation": "unofficial"
+  },
+  "27160": {
+    "name": "Longueur II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["2 % Dommages infligés aux cibles alignées situées à 2 cases ou plus du porteur"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages infligés",
+    "translation": "unofficial"
+  },
+  "27161": {
+    "name": "Expert des Parades II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["-50 Résistance Élémentaire, -15 % Dommages reçus pendant une Parade"],
+    "effectsAtLevel": 2,
+    "translation": "unofficial"
+  },
+  "27162": {
+    "name": "Enveloppe rocheuse II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["3 % Armure donnée"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Armure donnée",
+    "translation": "unofficial"
+  },
+  "27163": {
+    "name": "Influence lente II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["1 % Coup critique par tour (max 30)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +1 % Coup critique par tour",
+    "translation": "unofficial"
+  },
+  "27164": {
+    "name": "Expert des Coups critiques II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En fin de tour, si un coup critique a été réalisé : soin de 2 % des PV perdus du lanceur"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % des PV perdus",
+    "translation": "unofficial"
+  },
+  "27186": {
+    "name": "Maniement : Deux mains",
+    "description": "Cette rune s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "27187": {
+    "name": "Maniement : Dague",
+    "description": "Cette rune s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "27188": {
+    "name": "Maniement : Bouclier",
+    "description": "Cette rune s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "27189": {
+    "name": "Pacte Wakfu",
+    "description": "Cette rune s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "27190": {
+    "name": "Concentration Elémentaire",
+    "description": "Cette rune s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "27191": {
+    "name": "Brise",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "27192": {
+    "name": "Directives",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "27193": {
+    "name": "Wé",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "27194": {
+    "name": "Stasification",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "27195": {
+    "name": "Arme de Lumière",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "27282": {
+    "name": "Cicatrisation test (cumul 5)",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 5.",
+    "effects": ["5 % Points de Vie (bonus sur le modificateur de PV)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % PV",
+    "translation": "unofficial"
+  },
+  "27957": {
+    "name": "Intégrité II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["En soignant un allié qui a moins de 15 % de PV : soin de 7 % des PV max de la cible"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : soin allié +7 % des PV max de la cible",
+    "translation": "unofficial"
+  },
+  "27958": {
+    "name": "Loup solitaire II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Si aucun allié n'est à 1 à 4 cases du porteur : 2 % Dommages infligés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages",
+    "translation": "unofficial"
+  },
+  "27959": {
+    "name": "Secret de la vie II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["En début de combat : réduit la Maîtrise Soin à 0, 10 % Soins réalisés"],
+    "effectsAtLevel": 2,
+    "translation": "unofficial"
+  },
+  "27960": {
+    "name": "Tolérance II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["En fin de tour : 50 % des PM non utilisés sont reportés au tour suivant (1 PM max)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +1 PM max",
+    "translation": "unofficial"
+  },
+  "28383": {
+    "name": "Furie",
+    "description": "Cette rune s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "28384": {
+    "name": "Furie II",
+    "description": "Cette rune s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "28385": {
+    "name": "Pilier",
+    "description": "Cette rune s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "28386": {
+    "name": "Contrôle de l'espace",
+    "description": "Cette rune s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "28387": {
+    "name": "Longévité",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "28388": {
+    "name": "Energie ancestrale",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur.",
+    "effects": ["En début de tour, avec 6 PW ou plus :", "(Niveau max : 3)", "L'état est perdu si le personnage commence son tour avec moins de 6 PW"]
+  },
+  "28389": {
+    "name": "Renaissance",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "28390": {
+    "name": "Paisible",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "28798": {
+    "name": "Arme solide II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["En infligeant des dommages à un ennemi avec une arme : cet ennemi inflige -5 % de dommages au porteur (1 tour, non cumulable). Le porteur doit avoir un bouclier équipé"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : réduit les dommages de -5 % supplémentaires",
+    "translation": "unofficial"
+  },
+  "28799": {
+    "name": "Puissance brute II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En début de combat : -1 PW max. Pour chaque PW dépensé pendant le tour : 2 % Dommages infligés (1 tour, max 30)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : -1 PW max, +2 % Dommages",
+    "translation": "unofficial"
+  },
+  "28800": {
+    "name": "Retour enflammé II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["Gagne 50 % du niveau en Flamboyant en tuant un ennemi (1 déclenchement par tour)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +50 % du niveau",
+    "translation": "unofficial"
+  },
+  "28801": {
+    "name": "Influence du Wakfu II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["Quand le porteur commence son tour avec tous ses PW (ou tout son SQ) : 10 % Coup critique (1 tour)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 % Coup critique",
+    "translation": "unofficial"
+  },
+  "28802": {
+    "name": "Wakfu Berserk II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Quand le porteur commence son tour avec 50 % ou moins de ses PW (ou de son SQ) : 3 % Dommages critiques infligés (1 tour) et 100 % du niveau en Armure"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Dommages critiques, +100 % du niveau en Armure",
+    "translation": "unofficial"
+  },
+  "28803": {
+    "name": "Arme empoisonnée II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["-20 % Dommages infligés avec une arme. En infligeant des dommages à un ennemi avec une arme à deux mains : Incurable (niveau : coût en PA de l'arme) sur l'ennemi et le porteur"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Dommages infligés avec une arme",
+    "translation": "unofficial"
+  },
+  "28804": {
+    "name": "Vol de Tacle II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["-10 % Dommages infligés avec une arme. En infligeant des dommages à un ennemi avec une arme à deux mains : vole 15 % du niveau en Tacle (1 tour, non cumulable)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : vole +15 % du niveau en Tacle",
+    "translation": "unofficial"
+  },
+  "28805": {
+    "name": "Vol d'Esquive II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["-10 % Dommages infligés avec une arme. En infligeant des dommages à un ennemi avec une arme à deux mains : vole 15 % du niveau en Esquive (1 tour, non cumulable)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +15 % du niveau en Esquive",
+    "translation": "unofficial"
+  },
+  "28806": {
+    "name": "Contre-attaque II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Quand le porteur subit des dommages directs au corps à corps (une fois par tour de l'attaquant) : il inflige des dommages Lumière à l'attaquant (10 % du niveau)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 % du niveau en dommages",
+    "translation": "unofficial"
+  },
+  "28807": {
+    "name": "Expert des armes légères II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Si aucun bouclier, dague ou arme à deux mains n'est équipé en début de combat : 25 % du niveau en Maîtrise Élémentaire et 2 % Dommages infligés sur une cible qui a de l'Armure"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +25 % du niveau en Maîtrise Élémentaire, +2 % Dommages infligés sur une cible avec Armure",
+    "translation": "unofficial"
+  },
+  "28808": {
+    "name": "Arcanes II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Si le porteur de l'état ne possède pas d'armure en fin de tour :", "100 % du niveau en Armure", "230 Armure"]
+  },
+  "28809": {
+    "name": "Relations sociales II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["2 % Dommages de dos les tours pairs, 2 % Dommages de face les tours impairs"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % sur les deux effets",
+    "translation": "unofficial"
+  },
+  "28810": {
+    "name": "Retour vital II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["Soin : 10 % des PV perdus du lanceur en tuant un ennemi (2 déclenchements par tour)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 % PV",
+    "translation": "unofficial"
+  },
+  "28811": {
+    "name": "Destruction II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["3 % Dommages de dos, -2 % Dommages de face et de côté"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Dommages de dos, -2 % Dommages de face/côté",
+    "translation": "unofficial"
+  },
+  "28812": {
+    "name": "Être sensible II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["S'il y a deux alliés ou plus à 1 à 4 cases du porteur : 2 % Dommages infligés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages",
+    "translation": "unofficial"
+  },
+  "28813": {
+    "name": "Longueur d'armure II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["8 % Armure donnée sur un allié en ligne et à distance"]
+  },
+  "28814": {
+    "name": "Altruisme II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["4 % Soins réalisés sur un allié en ligne et à distance"]
+  },
+  "28815": {
+    "name": "Manie II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Les dommages en mêlée retirent 50 % du niveau en Armure à la cible, -3 % Armure reçue"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +50 % du niveau en Armure retirée, -3 % Armure reçue",
+    "translation": "unofficial"
+  },
+  "28816": {
+    "name": "Nature II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["2 % Soins réalisés sur un allié adjacent à un autre allié"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Soins",
+    "translation": "unofficial"
+  },
+  "28817": {
+    "name": "Dernier souffle II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Quand le porteur commence son tour sous 20 % de PV : 3 % Dommages infligés (1 tour) et 50 % du niveau en Armure"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Dommages infligés, +50 % du niveau en Armure",
+    "translation": "unofficial"
+  },
+  "28818": {
+    "name": "Main forte II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Finir son tour au contact d'un ennemi lui applique -5 % Armure reçue (1 tour)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : -5 % Armure reçue",
+    "translation": "unofficial"
+  },
+  "28819": {
+    "name": "Pied ferme II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Finir son tour au contact d'un ennemi lui applique -5 % Soins réalisés (1 tour)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : -5 % Soins",
+    "translation": "unofficial"
+  },
+  "28822": {
+    "name": "Ruine I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["5 % Dommages indirects"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Dommages indirects",
+    "translation": "unofficial"
+  },
+  "28823": {
+    "name": "Ruine III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["5 % Dommages indirects"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Dommages indirects",
+    "translation": "unofficial"
+  },
+  "28824": {
+    "name": "Dévastation I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 3.",
+    "effects": ["1 PW, -30 Volonté"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 Volonté",
+    "translation": "unofficial"
+  },
+  "28825": {
+    "name": "Dévastation III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 3.",
+    "effects": ["1 PW, -30 Volonté"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 Volonté",
+    "translation": "unofficial"
+  },
+  "28826": {
+    "name": "Ravage I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En début de combat : toutes les Maîtrises +5 % du niveau, toutes les Résistances +3"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % du niveau en Maîtrises, +3 Résistances",
+    "translation": "unofficial"
+  },
+  "28827": {
+    "name": "Ravage III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En début de combat : toutes les Maîtrises +5 % du niveau, toutes les Résistances +3"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % du niveau en Maîtrises, +3 Résistances",
+    "translation": "unofficial"
+  },
+  "28828": {
+    "name": "Carnage I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Quand les PV sont au-dessus de 90 % : 15 % du niveau en Maîtrise Élémentaire"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +15 % du niveau en Maîtrises Élémentaires",
+    "translation": "unofficial"
+  },
+  "28829": {
+    "name": "Carnage III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Quand les PV sont au-dessus de 90 % : 15 % du niveau en Maîtrise Élémentaire"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +15 % du niveau en Maîtrises Élémentaires",
+    "translation": "unofficial"
+  },
+  "28830": {
+    "name": "Cicatrisation I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["5 % Points de Vie (bonus sur le modificateur de PV)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % PV",
+    "translation": "unofficial"
+  },
+  "28831": {
+    "name": "Cicatrisation III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["5 % Points de Vie (bonus sur le modificateur de PV)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % PV",
+    "translation": "unofficial"
+  },
+  "28832": {
+    "name": "Embuscade I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["2 % Dommages infligés aux cibles au contact"]
+  },
+  "28833": {
+    "name": "Embuscade III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["6 % Dommages infligés aux cibles au contact"]
+  },
+  "28834": {
+    "name": "Dérobade I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["En début de combat : 5 % Parade (1 tour)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Parade",
+    "translation": "unofficial"
+  },
+  "28835": {
+    "name": "Dérobade III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["En début de combat : 5 % Parade (1 tour)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Parade",
+    "translation": "unofficial"
+  },
+  "28836": {
+    "name": "Fermeté I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 3.",
+    "effects": ["Après avoir subi une perte de 3 PA : 10 Volonté (3 tours)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 Volonté",
+    "translation": "unofficial"
+  },
+  "28837": {
+    "name": "Fermeté III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 3.",
+    "effects": ["Après avoir subi une perte de 3 PA : 10 Volonté (3 tours)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 Volonté",
+    "translation": "unofficial"
+  },
+  "28838": {
+    "name": "Légèreté I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 3.",
+    "effects": ["Après avoir subi une perte de 3 PM : 10 Volonté (3 tours)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 Volonté",
+    "translation": "unofficial"
+  },
+  "28839": {
+    "name": "Légèreté III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 3.",
+    "effects": ["Après avoir subi une perte de 3 PM : 10 Volonté (3 tours)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 Volonté",
+    "translation": "unofficial"
+  },
+  "28840": {
+    "name": "Topologie I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 3.",
+    "effects": ["En début de combat : toute l'Esquive du porteur est convertie en Armure. L'Esquive convertie est perdue"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : l'Armure gagnée augmente de 100 %",
+    "translation": "unofficial"
+  },
+  "28841": {
+    "name": "Topologie III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 3.",
+    "effects": ["En début de combat : toute l'Esquive du porteur est convertie en Armure. L'Esquive convertie est perdue"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : l'Armure gagnée augmente de 100 %",
+    "translation": "unofficial"
+  },
+  "28842": {
+    "name": "Théorie de la matière I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["50 % Coup critique, -50 % Dommages et soins"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +50 % Coup critique, -50 % Dommages et soins",
+    "translation": "unofficial"
+  },
+  "28843": {
+    "name": "Endurance I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["-5 % aux malus de caractéristiques reçus. Concerne tous les malus de caractéristiques (Maîtrises, Résistances, Armure, Coup critique, etc.) reçus en combat et lancés par une autre entité que le porteur. La valeur est toujours arrondie à l'inférieur"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : -5 %",
+    "translation": "unofficial"
+  },
+  "28844": {
+    "name": "Endurance III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["-5 % aux malus de caractéristiques reçus. Concerne tous les malus de caractéristiques (Maîtrises, Résistances, Armure, Coup critique, etc.) reçus en combat et lancés par une autre entité que le porteur. La valeur est toujours arrondie à l'inférieur"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : -5 %",
+    "translation": "unofficial"
+  },
+  "28845": {
+    "name": "Ecailles de lune I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["3 % Armure reçue"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Armure reçue",
+    "translation": "unofficial"
+  },
+  "28846": {
+    "name": "Ecailles de lune III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["3 % Armure reçue"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Armure reçue",
+    "translation": "unofficial"
+  },
+  "28847": {
+    "name": "Vélocité I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["1 PM, -20 % Dommages infligés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 % Dommages infligés",
+    "translation": "unofficial"
+  },
+  "28848": {
+    "name": "Vivacité I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["1 PA, -150 Résistance Élémentaire"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +75 Résistances",
+    "translation": "unofficial"
+  },
+  "28849": {
+    "name": "Critique Berserk I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Quand les PV sont sous 50 % : 5 % Coup critique"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Coup critique",
+    "translation": "unofficial"
+  },
+  "28850": {
+    "name": "Critique Berserk III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Quand les PV sont sous 50 % : 5 % Coup critique"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Coup critique",
+    "translation": "unofficial"
+  },
+  "28851": {
+    "name": "Visibilité I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["1 Portée, -300 Tacle, -300 Esquive"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +150 Tacle, +150 Esquive",
+    "translation": "unofficial"
+  },
+  "28852": {
+    "name": "Tacle Berserk I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Quand les PV sont sous 50 % : 50 % du niveau en Tacle"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +50 % du niveau en Tacle",
+    "translation": "unofficial"
+  },
+  "28853": {
+    "name": "Tacle Berserk III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Quand les PV sont sous 50 % : 50 % du niveau en Tacle"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +50 % du niveau en Tacle",
+    "translation": "unofficial"
+  },
+  "28854": {
+    "name": "Embuscade écartée I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["4 % Dommages infligés sur les cibles à 2 cases (1 case entre le porteur et la cible)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % Dommages",
+    "translation": "unofficial"
+  },
+  "28855": {
+    "name": "Embuscade écartée III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["4 % Dommages infligés sur les cibles à 2 cases (1 case entre le porteur et la cible)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % Dommages",
+    "translation": "unofficial"
+  },
+  "28856": {
+    "name": "Epines I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Réaliser une Parade donne Préparation (+1 niv.)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +1 niv. de Préparation",
+    "translation": "unofficial"
+  },
+  "28857": {
+    "name": "Epines III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Réaliser une Parade donne Préparation (+1 niv.)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +1 niv. de Préparation",
+    "translation": "unofficial"
+  },
+  "28858": {
+    "name": "Esquive Berserk I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Quand les PV sont sous 50 % : 50 % du niveau en Esquive"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +50 % du niveau en Esquive",
+    "translation": "unofficial"
+  },
+  "28859": {
+    "name": "Esquive Berserk III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Quand les PV sont sous 50 % : 50 % du niveau en Esquive"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +50 % du niveau en Esquive",
+    "translation": "unofficial"
+  },
+  "28860": {
+    "name": "Barrière Distance I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Réduit les dommages à distance subis de 50 % du niveau, 2 fois par tour"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 fois par tour",
+    "translation": "unofficial"
+  },
+  "28861": {
+    "name": "Barrière Distance III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Réduit les dommages à distance subis de 50 % du niveau, 2 fois par tour"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 fois par tour",
+    "translation": "unofficial"
+  },
+  "28862": {
+    "name": "Barrière Mêlée I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Réduit les dommages en mêlée subis de 50 % du niveau, 2 fois par tour"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 fois par tour",
+    "translation": "unofficial"
+  },
+  "28863": {
+    "name": "Barrière Mêlée III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Réduit les dommages en mêlée subis de 50 % du niveau, 2 fois par tour"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 fois par tour",
+    "translation": "unofficial"
+  },
+  "28864": {
+    "name": "Opiniâtreté I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["Après avoir subi une perte de 2 PA : 5 Volonté (3 tours)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 Volonté",
+    "translation": "unofficial"
+  },
+  "28865": {
+    "name": "Opiniâtreté III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["Après avoir subi une perte de 3 PA : 10 Volonté (3 tours)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 Volonté",
+    "translation": "unofficial"
+  },
+  "28866": {
+    "name": "Aisance I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["Après avoir subi une perte de 2 PM : 5 Volonté (3 tours)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 Volonté",
+    "translation": "unofficial"
+  },
+  "28867": {
+    "name": "Parade Berserk I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Quand les PV sont sous 50 % : 5 % Parade"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Parade",
+    "translation": "unofficial"
+  },
+  "28868": {
+    "name": "Parade Berserk III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Quand les PV sont sous 50 % : 5 % Parade"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Parade",
+    "translation": "unofficial"
+  },
+  "28869": {
+    "name": "Puits de Vitalité I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Augmente de 5 % les vols de vie réalisés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Vol de vie",
+    "translation": "unofficial"
+  },
+  "28870": {
+    "name": "Puits de Vitalité III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Augmente de 5 % les vols de vie réalisés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Vol de vie",
+    "translation": "unofficial"
+  },
+  "28871": {
+    "name": "Influence I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["3 % Coup critique"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Coup critique",
+    "translation": "unofficial"
+  },
+  "28872": {
+    "name": "Influence III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["3 % Coup critique"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Coup critique",
+    "translation": "unofficial"
+  },
+  "28873": {
+    "name": "Muraille I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En début de combat : 150 % du niveau en Armure"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +150 % du niveau en Armure",
+    "translation": "unofficial"
+  },
+  "28874": {
+    "name": "Muraille III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En début de combat : 150 % du niveau en Armure"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +150 % du niveau en Armure",
+    "translation": "unofficial"
+  },
+  "28875": {
+    "name": "Cyclothymie I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["Tours pairs : 10 Volonté. Tours impairs : -10 Volonté"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 Volonté les tours pairs, -10 Volonté les tours impairs",
+    "translation": "unofficial"
+  },
+  "28876": {
+    "name": "Prospérité I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["3 % aux bonus de caractéristiques reçus. Concerne tous les bonus de caractéristiques (Maîtrises, Résistances, Armure) reçus en combat et lancés par une autre entité que le porteur. La valeur est toujours arrondie à l'inférieur"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % aux bonus de caractéristiques",
+    "translation": "unofficial"
+  },
+  "28877": {
+    "name": "Prospérité III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["3 % aux bonus de caractéristiques reçus. Concerne tous les bonus de caractéristiques (Maîtrises, Résistances, Armure) reçus en combat et lancés par une autre entité que le porteur. La valeur est toujours arrondie à l'inférieur"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % aux bonus de caractéristiques",
+    "translation": "unofficial"
+  },
+  "28878": {
+    "name": "Longueur I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["2 % Dommages infligés aux cibles alignées situées à 2 cases ou plus du porteur"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages infligés",
+    "translation": "unofficial"
+  },
+  "28879": {
+    "name": "Longueur III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["2 % Dommages infligés aux cibles alignées situées à 2 cases ou plus du porteur"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages infligés",
+    "translation": "unofficial"
+  },
+  "28880": {
+    "name": "Enveloppe rocheuse I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["3 % Armure donnée"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Armure donnée",
+    "translation": "unofficial"
+  },
+  "28881": {
+    "name": "Enveloppe rocheuse III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["3 % Armure donnée"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Armure donnée",
+    "translation": "unofficial"
+  },
+  "28882": {
+    "name": "Influence lente I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["1 % Coup critique par tour (max 30)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +1 % Coup critique par tour",
+    "translation": "unofficial"
+  },
+  "28883": {
+    "name": "Influence lente III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["1 % Coup critique par tour (max 30)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +1 % Coup critique par tour",
+    "translation": "unofficial"
+  },
+  "28884": {
+    "name": "Expert des Coups critiques I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En fin de tour, si un coup critique a été réalisé : soin de 2 % des PV perdus du lanceur"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % des PV perdus",
+    "translation": "unofficial"
+  },
+  "28885": {
+    "name": "Expert des Coups critiques III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En fin de tour, si un coup critique a été réalisé : soin de 2 % des PV perdus du lanceur"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % des PV perdus",
+    "translation": "unofficial"
+  },
+  "28886": {
+    "name": "Stupéfaction I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En début de combat : 5 % Coup critique (1 tour) et 5 % du niveau en Maîtrise Critique (1 tour)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % pour les deux effets",
+    "translation": "unofficial"
+  },
+  "28887": {
+    "name": "Stupéfaction III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En début de combat : 5 % Coup critique (1 tour) et 5 % du niveau en Maîtrise Critique (1 tour)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % pour les deux effets",
+    "translation": "unofficial"
+  },
+  "28888": {
+    "name": "Intégrité I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["En soignant un allié qui a moins de 15 % de PV : soin de 7 % des PV max de la cible"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : soin allié +7 % des PV max de la cible",
+    "translation": "unofficial"
+  },
+  "28889": {
+    "name": "Loup solitaire I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Si aucun allié n'est à 1 à 4 cases du porteur : 2 % Dommages infligés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages",
+    "translation": "unofficial"
+  },
+  "28890": {
+    "name": "Loup solitaire III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Si aucun allié n'est à 1 à 4 cases du porteur : 2 % Dommages infligés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages",
+    "translation": "unofficial"
+  },
+  "28891": {
+    "name": "Tolérance I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["En fin de tour : 50 % des PM non utilisés sont reportés au tour suivant (1 PM max)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +1 PM max",
+    "translation": "unofficial"
+  },
+  "28893": {
+    "name": "Arme solide I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["En infligeant des dommages à un ennemi avec une arme : cet ennemi inflige -5 % de dommages au porteur (1 tour, non cumulable). Le porteur doit avoir un bouclier équipé"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : réduit les dommages de -5 % supplémentaires",
+    "translation": "unofficial"
+  },
+  "28894": {
+    "name": "Puissance brute I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En début de combat : -1 PW max. Pour chaque PW dépensé pendant le tour : 2 % Dommages infligés (1 tour, max 30)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : -1 PW max, +2 % Dommages",
+    "translation": "unofficial"
+  },
+  "28895": {
+    "name": "Puissance brute III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En début de combat : -1 PW max. Pour chaque PW dépensé pendant le tour : 2 % Dommages infligés (1 tour, max 30)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : -1 PW max, +2 % Dommages",
+    "translation": "unofficial"
+  },
+  "28896": {
+    "name": "Retour enflammé I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["Gagne 50 % du niveau en Flamboyant en tuant un ennemi (1 déclenchement par tour)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +50 % du niveau",
+    "translation": "unofficial"
+  },
+  "28897": {
+    "name": "Influence du Wakfu I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["Quand le porteur commence son tour avec tous ses PW (ou tout son SQ) : 10 % Coup critique (1 tour)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 % Coup critique",
+    "translation": "unofficial"
+  },
+  "28898": {
+    "name": "Wakfu Berserk I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Quand le porteur commence son tour avec 50 % ou moins de ses PW (ou de son SQ) : 3 % Dommages critiques infligés (1 tour) et 100 % du niveau en Armure"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Dommages critiques, +100 % du niveau en Armure",
+    "translation": "unofficial"
+  },
+  "28899": {
+    "name": "Wakfu Berserk III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Quand le porteur commence son tour avec 50 % ou moins de ses PW (ou de son SQ) : 3 % Dommages critiques infligés (1 tour) et 100 % du niveau en Armure"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Dommages critiques, +100 % du niveau en Armure",
+    "translation": "unofficial"
+  },
+  "28900": {
+    "name": "Arme empoisonnée I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["-20 % Dommages infligés avec une arme. En infligeant des dommages à un ennemi avec une arme à deux mains : Incurable (niveau : coût en PA de l'arme) sur l'ennemi et le porteur"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Dommages infligés avec une arme",
+    "translation": "unofficial"
+  },
+  "28901": {
+    "name": "Arme empoisonnée III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["-20 % Dommages infligés avec une arme. En infligeant des dommages à un ennemi avec une arme à deux mains : Incurable (niveau : coût en PA de l'arme) sur l'ennemi et le porteur"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Dommages infligés avec une arme",
+    "translation": "unofficial"
+  },
+  "28902": {
+    "name": "Vol de Tacle I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["-10 % Dommages infligés avec une arme. En infligeant des dommages à un ennemi avec une arme à deux mains : vole 15 % du niveau en Tacle (1 tour, non cumulable)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : vole +15 % du niveau en Tacle",
+    "translation": "unofficial"
+  },
+  "28903": {
+    "name": "Vol de Tacle III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["-10 % Dommages infligés avec une arme. En infligeant des dommages à un ennemi avec une arme à deux mains : vole 15 % du niveau en Tacle (1 tour, non cumulable)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : vole +15 % du niveau en Tacle",
+    "translation": "unofficial"
+  },
+  "28904": {
+    "name": "Vol d'Esquive I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["-10 % Dommages infligés avec une arme. En infligeant des dommages à un ennemi avec une arme à deux mains : vole 15 % du niveau en Esquive (1 tour, non cumulable)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +15 % du niveau en Esquive",
+    "translation": "unofficial"
+  },
+  "28905": {
+    "name": "Vol d'Esquive III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["-10 % Dommages infligés avec une arme. En infligeant des dommages à un ennemi avec une arme à deux mains : vole 15 % du niveau en Esquive (1 tour, non cumulable)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +15 % du niveau en Esquive",
+    "translation": "unofficial"
+  },
+  "28906": {
+    "name": "Contre-attaque I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Quand le porteur subit des dommages directs au corps à corps (une fois par tour de l'attaquant) : il inflige des dommages Lumière à l'attaquant (10 % du niveau)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 % du niveau en dommages",
+    "translation": "unofficial"
+  },
+  "28907": {
+    "name": "Contre-attaque III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Quand le porteur subit des dommages directs au corps à corps (une fois par tour de l'attaquant) : il inflige des dommages Lumière à l'attaquant (10 % du niveau)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 % du niveau en dommages",
+    "translation": "unofficial"
+  },
+  "28908": {
+    "name": "Expert des armes légères I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Si aucun bouclier, dague ou arme à deux mains n'est équipé en début de combat : 25 % du niveau en Maîtrise Élémentaire et 2 % Dommages infligés sur une cible qui a de l'Armure"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +25 % du niveau en Maîtrise Élémentaire, +2 % Dommages infligés sur une cible avec Armure",
+    "translation": "unofficial"
+  },
+  "28909": {
+    "name": "Expert des armes légères III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Si aucun bouclier, dague ou arme à deux mains n'est équipé en début de combat : 25 % du niveau en Maîtrise Élémentaire et 2 % Dommages infligés sur une cible qui a de l'Armure"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +25 % du niveau en Maîtrise Élémentaire, +2 % Dommages infligés sur une cible avec Armure",
+    "translation": "unofficial"
+  },
+  "28910": {
+    "name": "Arcanes I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Si le porteur de l'état ne possède pas d'armure en fin de tour :", "50 % du niveau en Armure", "115 Armure"]
+  },
+  "28911": {
+    "name": "Arcanes III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Si le porteur de l'état ne possède pas d'armure en fin de tour :", "150 % du niveau en Armure", "345 Armure"]
+  },
+  "28912": {
+    "name": "Relations sociales I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["2 % Dommages de dos les tours pairs, 2 % Dommages de face les tours impairs"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % sur les deux effets",
+    "translation": "unofficial"
+  },
+  "28913": {
+    "name": "Relations sociales III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["2 % Dommages de dos les tours pairs, 2 % Dommages de face les tours impairs"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % sur les deux effets",
+    "translation": "unofficial"
+  },
+  "28914": {
+    "name": "Retour vital I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["Soin : 10 % des PV perdus du lanceur en tuant un ennemi (2 déclenchements par tour)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 % PV",
+    "translation": "unofficial"
+  },
+  "28915": {
+    "name": "Destruction I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["3 % Dommages de dos, -2 % Dommages de face et de côté"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Dommages de dos, -2 % Dommages de face/côté",
+    "translation": "unofficial"
+  },
+  "28916": {
+    "name": "Destruction III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["3 % Dommages de dos, -2 % Dommages de face et de côté"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Dommages de dos, -2 % Dommages de face/côté",
+    "translation": "unofficial"
+  },
+  "28917": {
+    "name": "Être sensible I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["S'il y a deux alliés ou plus à 1 à 4 cases du porteur : 2 % Dommages infligés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages",
+    "translation": "unofficial"
+  },
+  "28918": {
+    "name": "Être sensible III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["S'il y a deux alliés ou plus à 1 à 4 cases du porteur : 2 % Dommages infligés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages",
+    "translation": "unofficial"
+  },
+  "28919": {
+    "name": "Longueur d'armure I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["4 % Armure donnée sur un allié en ligne et à distance"]
+  },
+  "28920": {
+    "name": "Longueur d'armure III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["12 % Armure donnée sur un allié en ligne et à distance"]
+  },
+  "28921": {
+    "name": "Altruisme I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["2 % Soins réalisés sur un allié en ligne et à distance"]
+  },
+  "28922": {
+    "name": "Altruisme III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["6 % Soins réalisés sur un allié en ligne et à distance"]
+  },
+  "28923": {
+    "name": "Manie I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Les dommages en mêlée retirent 50 % du niveau en Armure à la cible, -3 % Armure reçue"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +50 % du niveau en Armure retirée, -3 % Armure reçue",
+    "translation": "unofficial"
+  },
+  "28924": {
+    "name": "Manie III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Les dommages en mêlée retirent 50 % du niveau en Armure à la cible, -3 % Armure reçue"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +50 % du niveau en Armure retirée, -3 % Armure reçue",
+    "translation": "unofficial"
+  },
+  "28925": {
+    "name": "Nature I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["2 % Soins réalisés sur un allié adjacent à un autre allié"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Soins",
+    "translation": "unofficial"
+  },
+  "28926": {
+    "name": "Nature III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["2 % Soins réalisés sur un allié adjacent à un autre allié"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Soins",
+    "translation": "unofficial"
+  },
+  "28927": {
+    "name": "Dernier souffle I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Quand le porteur commence son tour sous 20 % de PV : 3 % Dommages infligés (1 tour) et 50 % du niveau en Armure"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Dommages infligés, +50 % du niveau en Armure",
+    "translation": "unofficial"
+  },
+  "28928": {
+    "name": "Dernier souffle III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Quand le porteur commence son tour sous 20 % de PV : 3 % Dommages infligés (1 tour) et 50 % du niveau en Armure"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Dommages infligés, +50 % du niveau en Armure",
+    "translation": "unofficial"
+  },
+  "28929": {
+    "name": "Main forte I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Finir son tour au contact d'un ennemi lui applique -5 % Armure reçue (1 tour)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : -5 % Armure reçue",
+    "translation": "unofficial"
+  },
+  "28930": {
+    "name": "Main forte III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Finir son tour au contact d'un ennemi lui applique -5 % Armure reçue (1 tour)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : -5 % Armure reçue",
+    "translation": "unofficial"
+  },
+  "28931": {
+    "name": "Pied ferme I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Finir son tour au contact d'un ennemi lui applique -5 % Soins réalisés (1 tour)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : -5 % Soins",
+    "translation": "unofficial"
+  },
+  "28932": {
+    "name": "Pied ferme III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Finir son tour au contact d'un ennemi lui applique -5 % Soins réalisés (1 tour)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : -5 % Soins",
+    "translation": "unofficial"
+  },
+  "28933": {
+    "name": "Volte-face II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["Lorsque le porteur de l'état subit des dommages directs au contact, une fois par tour de l'attaquant :", "Le porteur de l'état se tourne vers lui"]
+  },
+  "28942": {
+    "name": "Courage I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["2 % Dommages et soins non critiques infligés, -2 % Dommages et soins critiques infligés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % dommages/soins non critiques, -2 % dommages/soins critiques",
+    "translation": "unofficial"
+  },
+  "28943": {
+    "name": "Courage II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["2 % Dommages et soins non critiques infligés, -2 % Dommages et soins critiques infligés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % dommages/soins non critiques, -2 % dommages/soins critiques",
+    "translation": "unofficial"
+  },
+  "28944": {
+    "name": "Courage III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["2 % Dommages et soins non critiques infligés, -2 % Dommages et soins critiques infligés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % dommages/soins non critiques, -2 % dommages/soins critiques",
+    "translation": "unofficial"
+  },
+  "28988": {
+    "name": "Revigoration I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["-10 % Soins réalisés. Le porteur est soigné de 4 % des soins réalisés sur ses alliés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % soignés",
+    "translation": "unofficial"
+  },
+  "28989": {
+    "name": "Revigoration II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["-10 % Soins réalisés. Le porteur est soigné de 4 % des soins réalisés sur ses alliés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % soignés",
+    "translation": "unofficial"
+  },
+  "28990": {
+    "name": "Revigoration III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["-10 % Soins réalisés. Le porteur est soigné de 4 % des soins réalisés sur ses alliés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % soignés",
+    "translation": "unofficial"
+  },
+  "28991": {
+    "name": "Précaution I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En finissant son tour avec moins de 50 % de PV : soin de 5 % des PV manquants"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % des PV manquants",
+    "translation": "unofficial"
+  },
+  "28992": {
+    "name": "Précaution II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En finissant son tour avec moins de 50 % de PV : soin de 5 % des PV manquants"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % des PV manquants",
+    "translation": "unofficial"
+  },
+  "28993": {
+    "name": "Précaution III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En finissant son tour avec moins de 50 % de PV : soin de 5 % des PV manquants"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % des PV manquants",
+    "translation": "unofficial"
+  },
+  "28994": {
+    "name": "Critique technique I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["Le premier coup critique du tour inflige 6 % de dommages supplémentaires ; les suivants infligent -3 % de dommages"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +6 % de dommages supplémentaires, -3 % de dommages",
+    "translation": "unofficial"
+  },
+  "28995": {
+    "name": "Critique technique II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["Le premier coup critique du tour inflige 6 % de dommages supplémentaires ; les suivants infligent -3 % de dommages"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +6 % de dommages supplémentaires, -3 % de dommages",
+    "translation": "unofficial"
+  },
+  "28996": {
+    "name": "Parade offensive I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["En réalisant une Parade sur une attaque ennemie directe : 2 % Dommages infligés (1 tour), -10 % Parade"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages",
+    "translation": "unofficial"
+  },
+  "28997": {
+    "name": "Parade offensive II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["En réalisant une Parade sur une attaque ennemie directe : 2 % Dommages infligés (1 tour), -10 % Parade"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages",
+    "translation": "unofficial"
+  },
+  "28998": {
+    "name": "Critique tactique I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["3 % Dommages critiques infligés si la cible a plus de 50 % de PV, -3 % si elle a 50 % de PV ou moins"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Dommages critiques si PV > 50 %, -3 % si PV <= 50 %",
+    "translation": "unofficial"
+  },
+  "28999": {
+    "name": "Critique tactique II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["3 % Dommages critiques infligés si la cible a plus de 50 % de PV, -3 % si elle a 50 % de PV ou moins"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Dommages critiques si PV > 50 %, -3 % si PV <= 50 %",
+    "translation": "unofficial"
+  },
+  "29000": {
+    "name": "Critique tactique III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["3 % Dommages critiques infligés si la cible a plus de 50 % de PV, -3 % si elle a 50 % de PV ou moins"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Dommages critiques si PV > 50 %, -3 % si PV <= 50 %",
+    "translation": "unofficial"
+  },
+  "29001": {
+    "name": "Neutralité I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Au début du premier tour, si les maîtrises secondaires sont <= 0 : 8 % Dommages infligés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +8 % Dommages",
+    "translation": "unofficial"
+  },
+  "29002": {
+    "name": "Neutralité II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Au début du premier tour, si les maîtrises secondaires sont <= 0 : 8 % Dommages infligés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +8 % Dommages",
+    "translation": "unofficial"
+  },
+  "29003": {
+    "name": "Neutralité III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Au début du premier tour, si les maîtrises secondaires sont <= 0 : 8 % Dommages infligés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +8 % Dommages",
+    "translation": "unofficial"
+  },
+  "29005": {
+    "name": "Abandon II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Au début du premier tour, si les maîtrises secondaires sont <= 0 :", "1 PW max et 1 Portée", "-10 % Armure donnée et reçue"]
+  },
+  "29007": {
+    "name": "Prétention I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Au début du premier tour, si les maîtrises secondaires sont <= 0 : 5 % Parade"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Parade",
+    "translation": "unofficial"
+  },
+  "29008": {
+    "name": "Prétention II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Au début du premier tour, si les maîtrises secondaires sont <= 0 : 5 % Parade"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Parade",
+    "translation": "unofficial"
+  },
+  "29009": {
+    "name": "Prétention III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Au début du premier tour, si les maîtrises secondaires sont <= 0 : 5 % Parade"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Parade",
+    "translation": "unofficial"
+  },
+  "29495": {
+    "name": "Armure lourde I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["-1 PM max, 5 % Dommages infligés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Dommages",
+    "translation": "unofficial"
+  },
+  "29496": {
+    "name": "Armure lourde II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["-1 PM max, 5 % Dommages infligés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Dommages",
+    "translation": "unofficial"
+  },
+  "29497": {
+    "name": "Carapace I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["-2 PA max, 75 Résistance Élémentaire"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +1 PA",
+    "translation": "unofficial"
+  },
+  "29498": {
+    "name": "Carapace II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["-2 PA max, 75 Résistance Élémentaire"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +1 PA",
+    "translation": "unofficial"
+  },
+  "29499": {
+    "name": "Combat rapproché I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["-1 Portée, +50 % du niveau en Tacle et Esquive"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +50 % du niveau en Tacle et Esquive",
+    "translation": "unofficial"
+  },
+  "29500": {
+    "name": "Combat rapproché II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["-1 Portée, +50 % du niveau en Tacle et Esquive"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +50 % du niveau en Tacle et Esquive",
+    "translation": "unofficial"
+  },
+  "29504": {
+    "name": "Préparation critique I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["À chaque coup critique réalisé (5 déclenchements par tour) : Préparation (+2 niv.)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 niv. de Préparation",
+    "translation": "unofficial"
+  },
+  "29505": {
+    "name": "Préparation critique II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["À chaque coup critique réalisé (5 déclenchements par tour) : Préparation (+2 niv.)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 niv. de Préparation",
+    "translation": "unofficial"
+  },
+  "29506": {
+    "name": "Préparation critique III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["À chaque coup critique réalisé (5 déclenchements par tour) : Préparation (+2 niv.)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 niv. de Préparation",
+    "translation": "unofficial"
+  },
+  "29507": {
+    "name": "Temporisation I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En début de tour, si aucun PW n'a été utilisé au tour précédent : 4 % Dommages infligés et 4 % Soins réalisés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % Dommages, +4 % Soins",
+    "translation": "unofficial"
+  },
+  "29508": {
+    "name": "Temporisation II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En début de tour, si aucun PW n'a été utilisé au tour précédent : 4 % Dommages infligés et 4 % Soins réalisés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % Dommages, +4 % Soins",
+    "translation": "unofficial"
+  },
+  "29509": {
+    "name": "Temporisation III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En début de tour, si aucun PW n'a été utilisé au tour précédent : 4 % Dommages infligés et 4 % Soins réalisés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % Dommages, +4 % Soins",
+    "translation": "unofficial"
+  },
+  "29510": {
+    "name": "Verrouillage I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["4 % Dommages infligés sur les cibles hors ligne de vue situées à 3 cases ou plus du porteur"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % Dommages",
+    "translation": "unofficial"
+  },
+  "29511": {
+    "name": "Verrouillage II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["4 % Dommages infligés sur les cibles hors ligne de vue situées à 3 cases ou plus du porteur"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % Dommages",
+    "translation": "unofficial"
+  },
+  "29512": {
+    "name": "Verrouillage III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["4 % Dommages infligés sur les cibles hors ligne de vue situées à 3 cases ou plus du porteur"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % Dommages",
+    "translation": "unofficial"
+  },
+  "29513": {
+    "name": "Poids Plume I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En début de combat, par PM au-delà de 4 : 2 % Dommages infligés (maximum 24)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages infligés par PM",
+    "translation": "unofficial"
+  },
+  "29514": {
+    "name": "Poids Plume II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En début de combat, par PM au-delà de 4 : 2 % Dommages infligés (maximum 24)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages infligés par PM",
+    "translation": "unofficial"
+  },
+  "29515": {
+    "name": "Poids Plume III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En début de combat, par PM au-delà de 4 : 2 % Dommages infligés (maximum 24)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages infligés par PM",
+    "translation": "unofficial"
+  },
+  "29591": {
+    "name": "Ambition I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Au début du premier tour, si les maîtrises secondaires sont <= 0 :", "5 % Coup critique"]
+  },
+  "29592": {
+    "name": "Ambition II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Au début du premier tour, si les maîtrises secondaires sont <= 0 :", "10 % Coup critique"]
+  },
+  "29593": {
+    "name": "Ambition III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Au début du premier tour, si les maîtrises secondaires sont <= 0 :", "15 % Coup critique"]
+  },
+  "29871": {
+    "name": "Excès II",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "29872": {
+    "name": "Lunatique",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "29873": {
+    "name": "Contrôle de l'espace II",
+    "description": "Cette sublimation s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "29874": {
+    "name": "Inflexibilité II",
+    "description": "Cette sublimation s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "29875": {
+    "name": "Sentinelle",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "29876": {
+    "name": "Assimilation",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur.",
+    "effects": ["-50 Résistance élémentaire", "Si le porteur de l'état subit des dommages d'un ennemi :", "100 Résistance dans l'élément subi (1 tour)"]
+  },
+  "30737": {
+    "name": "Art du cachement I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["-6 % Dommages reçus lorsque le porteur est hors ligne de vue", "3 % Dommages reçus lorsque le porteur est en ligne de vue"]
+  },
+  "30738": {
+    "name": "Art du cachement II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["-12 % Dommages reçus lorsque le porteur est hors ligne de vue", "6 % Dommages reçus lorsque le porteur est en ligne de vue"]
+  },
+  "30739": {
+    "name": "Art du cachement III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["-18 % Dommages reçus lorsque le porteur est hors ligne de vue", "9 % Dommages reçus lorsque le porteur est en ligne de vue"]
+  },
+  "30740": {
+    "name": "Folie I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["6 % Dommages infligés en diagonale"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +6 % Dommages",
+    "translation": "unofficial"
+  },
+  "30741": {
+    "name": "Folie II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["6 % Dommages infligés en diagonale"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +6 % Dommages",
+    "translation": "unofficial"
+  },
+  "30742": {
+    "name": "Folie III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["6 % Dommages infligés en diagonale"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +6 % Dommages",
+    "translation": "unofficial"
+  },
+  "30743": {
+    "name": "Tabass'Carapace I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["6 % Dommages infligés sur une cible qui a de l'Armure"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +6 % Dommages",
+    "translation": "unofficial"
+  },
+  "30744": {
+    "name": "Tabass'Carapace II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["6 % Dommages infligés sur une cible qui a de l'Armure"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +6 % Dommages",
+    "translation": "unofficial"
+  },
+  "30745": {
+    "name": "Tabass'Carapace III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["6 % Dommages infligés sur une cible qui a de l'Armure"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +6 % Dommages",
+    "translation": "unofficial"
+  },
+  "30746": {
+    "name": "Témérité I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Quand le porteur retire toute l'Armure d'une cible : 3 % Dommages infligés jusqu'à la fin du tour (30 % maximum)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Dommages",
+    "translation": "unofficial"
+  },
+  "30747": {
+    "name": "Témérité II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Quand le porteur retire toute l'Armure d'une cible : 3 % Dommages infligés jusqu'à la fin du tour (30 % maximum)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Dommages",
+    "translation": "unofficial"
+  },
+  "30748": {
+    "name": "Témérité III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Quand le porteur retire toute l'Armure d'une cible : 3 % Dommages infligés jusqu'à la fin du tour (30 % maximum)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Dommages",
+    "translation": "unofficial"
+  },
+  "30749": {
+    "name": "Folie Vampirique I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["-4 % Soins reçus. Quand le porteur inflige des dommages en diagonale : vole 4 % des dommages infligés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % des dommages volés",
+    "translation": "unofficial"
+  },
+  "30750": {
+    "name": "Folie Vampirique II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["-4 % Soins reçus. Quand le porteur inflige des dommages en diagonale : vole 4 % des dommages infligés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % des dommages volés",
+    "translation": "unofficial"
+  },
+  "30751": {
+    "name": "Folie Vampirique III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["-4 % Soins reçus. Quand le porteur inflige des dommages en diagonale : vole 4 % des dommages infligés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % des dommages volés",
+    "translation": "unofficial"
+  },
+  "30752": {
+    "name": "Accumulation I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["-20 % Soins réalisés", "Chaque tour passé sans soigner :", "5 % Soins réalisés", "Cumulable jusqu'à 40 %"]
+  },
+  "30753": {
+    "name": "Accumulation II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["-20 % Soins réalisés", "Chaque tour passé sans soigner :", "10 % Soins réalisés", "Cumulable jusqu'à 40 %"]
+  },
+  "30754": {
+    "name": "Accumulation III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["-20 % Soins réalisés", "Chaque tour passé sans soigner :", "15 % Soins réalisés", "Cumulable jusqu'à 40 %"]
+  },
+  "30763": {
+    "name": "Conservation I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Quand les PV sont au-dessus de 90 % : 10 % Parade"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 % Parade",
+    "translation": "unofficial"
+  },
+  "30764": {
+    "name": "Conservation II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Quand les PV sont au-dessus de 90 % : 10 % Parade"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 % Parade",
+    "translation": "unofficial"
+  },
+  "30765": {
+    "name": "Conservation III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Quand les PV sont au-dessus de 90 % : 10 % Parade"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 % Parade",
+    "translation": "unofficial"
+  },
+  "30946": {
+    "name": "Carapace sanguine I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["En début de tour : convertit 10 % des PV actuels en Armure"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 % des PV actuels convertis",
+    "translation": "unofficial"
+  },
+  "30947": {
+    "name": "Carapace sanguine II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["En début de tour : convertit 10 % des PV actuels en Armure"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 % des PV actuels convertis",
+    "translation": "unofficial"
+  },
+  "30948": {
+    "name": "Carapace sanguine III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["En début de tour : convertit 10 % des PV actuels en Armure"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 % des PV actuels convertis",
+    "translation": "unofficial"
+  },
+  "30949": {
+    "name": "Profit I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Récupère 1 PA en retirant 1 PA ou 1 PM à un ennemi (1 max par tour)"],
+    "effectsAtLevel": 2,
+    "perLevel": "Par niveau supplémentaire : +1 max par tour",
+    "translation": "unofficial"
+  },
+  "30950": {
+    "name": "Profit II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Récupère 1 PA en retirant 1 PA ou 1 PM à un ennemi (1 max par tour)"],
+    "effectsAtLevel": 2,
+    "perLevel": "Par niveau supplémentaire : +1 max par tour",
+    "translation": "unofficial"
+  },
+  "30951": {
+    "name": "Profit III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Récupère 1 PA en retirant 1 PA ou 1 PM à un ennemi (1 max par tour)"],
+    "effectsAtLevel": 2,
+    "perLevel": "Par niveau supplémentaire : +1 max par tour",
+    "translation": "unofficial"
+  },
+  "30952": {
+    "name": "Retour d'Armure II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Regagne 5 % des PV max en Armure en tuant un ennemi (2 activations par tour)", "2 Armure"]
+  },
+  "30953": {
+    "name": "Force légère I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Tant que le porteur n'a pas d'Armure : 3 % Dommages infligés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Dommages",
+    "translation": "unofficial"
+  },
+  "30954": {
+    "name": "Force légère II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Tant que le porteur n'a pas d'Armure : 3 % Dommages infligés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Dommages",
+    "translation": "unofficial"
+  },
+  "30955": {
+    "name": "Force légère III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Tant que le porteur n'a pas d'Armure : 3 % Dommages infligés"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Dommages",
+    "translation": "unofficial"
+  },
+  "30956": {
+    "name": "Agilité vitale II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["En début de tour, si les PV sont au-dessus de 90 % : 1 PM"],
+    "effectsAtLevel": 2,
+    "translation": "unofficial"
+  },
+  "30957": {
+    "name": "Influence vitale I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Quand les PV sont au-dessus de 90 % : 4 % Coup critique"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % Coup critique",
+    "translation": "unofficial"
+  },
+  "30958": {
+    "name": "Influence vitale II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Quand les PV sont au-dessus de 90 % : 4 % Coup critique"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % Coup critique",
+    "translation": "unofficial"
+  },
+  "30959": {
+    "name": "Influence vitale III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Quand les PV sont au-dessus de 90 % : 4 % Coup critique"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % Coup critique",
+    "translation": "unofficial"
+  },
+  "30960": {
+    "name": "Force vitale II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["En début de tour, si les PV sont au-dessus de 90 % : 1 PA"],
+    "effectsAtLevel": 2,
+    "translation": "unofficial"
+  },
+  "30961": {
+    "name": "Evasion I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["En début de combat : 50 % du niveau en Esquive"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +50 % du niveau en Esquive",
+    "translation": "unofficial"
+  },
+  "30962": {
+    "name": "Evasion II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["En début de combat : 50 % du niveau en Esquive"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +50 % du niveau en Esquive",
+    "translation": "unofficial"
+  },
+  "30963": {
+    "name": "Evasion III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["En début de combat : 50 % du niveau en Esquive"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +50 % du niveau en Esquive",
+    "translation": "unofficial"
+  },
+  "30964": {
+    "name": "Fuite I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "30965": {
+    "name": "Fuite II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "30966": {
+    "name": "Fuite III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "30967": {
+    "name": "Interception I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["En début de combat : 50 % du niveau en Tacle"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +50 % du niveau en Tacle",
+    "translation": "unofficial"
+  },
+  "30968": {
+    "name": "Interception II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["En début de combat : 50 % du niveau en Tacle"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +50 % du niveau en Tacle",
+    "translation": "unofficial"
+  },
+  "30969": {
+    "name": "Interception III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["En début de combat : 50 % du niveau en Tacle"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +50 % du niveau en Tacle",
+    "translation": "unofficial"
+  },
+  "30970": {
+    "name": "Interposition I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "30971": {
+    "name": "Interposition II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "30972": {
+    "name": "Interposition III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "30973": {
+    "name": "Influence paradoxale I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Si un coup non critique est réalisé avec un sort élémentaire : 5 % Coup critique au tour suivant"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Coup critique",
+    "translation": "unofficial"
+  },
+  "30974": {
+    "name": "Influence paradoxale II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Si un coup non critique est réalisé avec un sort élémentaire : 5 % Coup critique au tour suivant"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Coup critique",
+    "translation": "unofficial"
+  },
+  "30975": {
+    "name": "Influence paradoxale III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Si un coup non critique est réalisé avec un sort élémentaire : 5 % Coup critique au tour suivant"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % Coup critique",
+    "translation": "unofficial"
+  },
+  "30993": {
+    "name": "Constance II",
+    "description": "Cette sublimation s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "30994": {
+    "name": "Elémentalisme",
+    "description": "Cette sublimation s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "30995": {
+    "name": "Chaos",
+    "description": "Cette sublimation s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "30996": {
+    "name": "Abnégation",
+    "description": "Cette sublimation s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur.",
+    "effects": ["Au lancement du combat, convertit 50 % de la Maîtrise Élémentaire en Maîtrise Soin (à taux de 1 vers 1.3)", "Au lancement du combat, si la Maîtrise élémentaire la plus haute est supérieure à la Maîtrise soin :", "-15 % Dommages infligés", "30 % Soins réalisés"]
+  },
+  "30997": {
+    "name": "Engagement",
+    "description": "Cette sublimation s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "30998": {
+    "name": "Volonté de fer",
+    "description": "Cette sublimation s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "30999": {
+    "name": "Démesuré",
+    "description": "Cette sublimation s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "31000": {
+    "name": "Pétillance",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "31001": {
+    "name": "Contact",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "31002": {
+    "name": "Face-à-face",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "31003": {
+    "name": "Hypermétrope",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "31004": {
+    "name": "Distribution",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "31369": {
+    "name": "Allocentrisme I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["5 % Armure donnée", "Désenvoûte les effets de la cible"]
+  },
+  "31370": {
+    "name": "Allocentrisme II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["10 % Armure donnée", "Désenvoûte les effets de la cible"]
+  },
+  "31371": {
+    "name": "Apprêt I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["En fin de tour, par ennemi au contact : 1 % Dommages infligés pour le tour suivant"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +1 % Dommages",
+    "translation": "unofficial"
+  },
+  "31372": {
+    "name": "Apprêt II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["En fin de tour, par ennemi au contact : 1 % Dommages infligés pour le tour suivant"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +1 % Dommages",
+    "translation": "unofficial"
+  },
+  "31373": {
+    "name": "Apprêt III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["En fin de tour, par ennemi au contact : 1 % Dommages infligés pour le tour suivant"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +1 % Dommages",
+    "translation": "unofficial"
+  },
+  "31600": {
+    "name": "Dernier instant",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "31601": {
+    "name": "Arrogance",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur.",
+    "effects": ["-100 Résistance Élémentaire", "Lorsque le porteur inflige des dommages en mêlée :", "Vole 25 % des dommages infligés"]
+  },
+  "31602": {
+    "name": "Modularité",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "31603": {
+    "name": "Calibrage",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "31604": {
+    "name": "Véhémence",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "31605": {
+    "name": "Par-delà la barrière",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "31606": {
+    "name": "Cuirasse singulière",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "31607": {
+    "name": "Calibrage II",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "31608": {
+    "name": "Lunatique II",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "31609": {
+    "name": "Aplomb naturel",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "31610": {
+    "name": "Pétulance",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "31611": {
+    "name": "Empressement",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "31612": {
+    "name": "Lourdeur involontaire",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "31613": {
+    "name": "Pilier II",
+    "description": "Cette rune s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "31614": {
+    "name": "Mesure II",
+    "description": "Cette rune s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "31615": {
+    "name": "Volonté directe I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Hors de votre tour : -4 Volonté. Pendant votre tour : 3 Volonté"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : -4 Volonté hors du tour, +3 Volonté pendant le tour",
+    "translation": "unofficial"
+  },
+  "31616": {
+    "name": "Volonté directe II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Hors de votre tour : -4 Volonté. Pendant votre tour : 3 Volonté"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : -4 Volonté hors du tour, +3 Volonté pendant le tour",
+    "translation": "unofficial"
+  },
+  "31617": {
+    "name": "Volonté directe III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Hors de votre tour : -4 Volonté. Pendant votre tour : 3 Volonté"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : -4 Volonté hors du tour, +3 Volonté pendant le tour",
+    "translation": "unofficial"
+  },
+  "31618": {
+    "name": "Volonté indirecte I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Hors de votre tour : 3 Volonté. Pendant votre tour : -4 Volonté"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 Volonté hors du tour, -4 Volonté pendant le tour",
+    "translation": "unofficial"
+  },
+  "31619": {
+    "name": "Volonté indirecte II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Hors de votre tour : 3 Volonté. Pendant votre tour : -4 Volonté"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 Volonté hors du tour, -4 Volonté pendant le tour",
+    "translation": "unofficial"
+  },
+  "31620": {
+    "name": "Volonté indirecte III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Hors de votre tour : 3 Volonté. Pendant votre tour : -4 Volonté"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 Volonté hors du tour, -4 Volonté pendant le tour",
+    "translation": "unofficial"
+  },
+  "31621": {
+    "name": "Acribie I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["2 % Dommages infligés sur les cibles à 5 cases ou plus"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages",
+    "translation": "unofficial"
+  },
+  "31622": {
+    "name": "Acribie II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["2 % Dommages infligés sur les cibles à 5 cases ou plus"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages",
+    "translation": "unofficial"
+  },
+  "31623": {
+    "name": "Acribie III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["2 % Dommages infligés sur les cibles à 5 cases ou plus"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages",
+    "translation": "unofficial"
+  },
+  "31624": {
+    "name": "Vision intermédiaire I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["3 % Dommages infligés sur les cibles situées à exactement 3 cases"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Dommages",
+    "translation": "unofficial"
+  },
+  "31625": {
+    "name": "Vision intermédiaire II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["3 % Dommages infligés sur les cibles situées à exactement 3 cases"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Dommages",
+    "translation": "unofficial"
+  },
+  "31626": {
+    "name": "Vision intermédiaire III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["3 % Dommages infligés sur les cibles situées à exactement 3 cases"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Dommages",
+    "translation": "unofficial"
+  },
+  "31627": {
+    "name": "Dérobade continue I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["3 % Parade"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Parade",
+    "translation": "unofficial"
+  },
+  "31628": {
+    "name": "Dérobade continue II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["3 % Parade"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Parade",
+    "translation": "unofficial"
+  },
+  "31629": {
+    "name": "Dérobade continue III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["3 % Parade"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +3 % Parade",
+    "translation": "unofficial"
+  },
+  "31630": {
+    "name": "Bouclier critique I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["5 Résistance Critique"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 Résistance Critique",
+    "translation": "unofficial"
+  },
+  "31631": {
+    "name": "Bouclier critique II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["5 Résistance Critique"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 Résistance Critique",
+    "translation": "unofficial"
+  },
+  "31632": {
+    "name": "Bouclier critique III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["5 Résistance Critique"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 Résistance Critique",
+    "translation": "unofficial"
+  },
+  "31633": {
+    "name": "Bouclier dorsal I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["5 Résistance Dos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 Résistance Dos",
+    "translation": "unofficial"
+  },
+  "31634": {
+    "name": "Bouclier dorsal II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["5 Résistance Dos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 Résistance Dos",
+    "translation": "unofficial"
+  },
+  "31635": {
+    "name": "Bouclier dorsal III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["5 Résistance Dos"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 Résistance Dos",
+    "translation": "unofficial"
+  },
+  "31636": {
+    "name": "Sauvegarde du Wakfu II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 2.",
+    "effects": ["-1 PW max. +1 PW en fin de tour si aucun PW n'a été dépensé pendant le tour"],
+    "effectsAtLevel": 2,
+    "translation": "unofficial"
+  },
+  "31637": {
+    "name": "Propagation I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En infligeant des dommages directs, une fois par tour : inflige 10 % du niveau en dommages Lumière aux ennemis alignés avec la cible"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 % du niveau en dommages",
+    "translation": "unofficial"
+  },
+  "31638": {
+    "name": "Propagation II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En infligeant des dommages directs, une fois par tour : inflige 10 % du niveau en dommages Lumière aux ennemis alignés avec la cible"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 % du niveau en dommages",
+    "translation": "unofficial"
+  },
+  "31639": {
+    "name": "Valeur ajoutée I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["À chaque dommage indirect effectué :", "-2 % Dommages direct", "2 % Dommages indirect", "40 % max, le bonus est perdu en début de tour"]
+  },
+  "31640": {
+    "name": "Valeur ajoutée II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["À chaque dommage indirect effectué :", "-4 % Dommages direct", "4 % Dommages indirect", "40 % max, le bonus est perdu en début de tour"]
+  },
+  "31641": {
+    "name": "Valeur ajoutée III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["À chaque dommage indirect effectué :", "-6 % Dommages direct", "6 % Dommages indirect", "40 % max, le bonus est perdu en début de tour"]
+  },
+  "31642": {
+    "name": "Sanguinolence I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Pour chaque malus ou perte appliqué à un ennemi : Taches de sang +2 niv. (Taches de sang : 1 % de dommages reçus du lanceur, max 40 %)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 niv. de Taches de sang",
+    "translation": "unofficial"
+  },
+  "31643": {
+    "name": "Sanguinolence II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Pour chaque malus ou perte appliqué à un ennemi : Taches de sang +2 niv. (Taches de sang : 1 % de dommages reçus du lanceur, max 40 %)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 niv. de Taches de sang",
+    "translation": "unofficial"
+  },
+  "31644": {
+    "name": "Sanguinolence III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Pour chaque malus ou perte appliqué à un ennemi : Taches de sang +2 niv. (Taches de sang : 1 % de dommages reçus du lanceur, max 40 %)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 niv. de Taches de sang",
+    "translation": "unofficial"
+  },
+  "31645": {
+    "name": "Brûlure I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["4 % Dommages Feu"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % Dommages Feu",
+    "translation": "unofficial"
+  },
+  "31646": {
+    "name": "Brûlure II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["4 % Dommages Feu"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % Dommages Feu",
+    "translation": "unofficial"
+  },
+  "31647": {
+    "name": "Brûlure III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["4 % Dommages Feu"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % Dommages Feu",
+    "translation": "unofficial"
+  },
+  "31648": {
+    "name": "Gel I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["4 % Dommages Eau"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % Dommages Eau",
+    "translation": "unofficial"
+  },
+  "31649": {
+    "name": "Gel II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["4 % Dommages Eau"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % Dommages Eau",
+    "translation": "unofficial"
+  },
+  "31650": {
+    "name": "Gel III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["4 % Dommages Eau"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % Dommages Eau",
+    "translation": "unofficial"
+  },
+  "31651": {
+    "name": "Tellurisme I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["4 % Dommages Terre"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % Dommages Terre",
+    "translation": "unofficial"
+  },
+  "31652": {
+    "name": "Tellurisme II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["4 % Dommages Terre"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % Dommages Terre",
+    "translation": "unofficial"
+  },
+  "31653": {
+    "name": "Tellurisme III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["4 % Dommages Terre"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % Dommages Terre",
+    "translation": "unofficial"
+  },
+  "31654": {
+    "name": "Ventilation I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["4 % Dommages Air"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % Dommages Air",
+    "translation": "unofficial"
+  },
+  "31655": {
+    "name": "Ventilation II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["4 % Dommages Air"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % Dommages Air",
+    "translation": "unofficial"
+  },
+  "31656": {
+    "name": "Ventilation III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["4 % Dommages Air"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +4 % Dommages Air",
+    "translation": "unofficial"
+  },
+  "31657": {
+    "name": "Représailles I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En subissant des dommages directs à distance : 6 % Dommages infligés supplémentaires sur l'attaquant (1 tour, non cumulable)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +6 % Dommages",
+    "translation": "unofficial"
+  },
+  "31658": {
+    "name": "Représailles II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En subissant des dommages directs à distance : 6 % Dommages infligés supplémentaires sur l'attaquant (1 tour, non cumulable)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +6 % Dommages",
+    "translation": "unofficial"
+  },
+  "31659": {
+    "name": "Représailles III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En subissant des dommages directs à distance : 6 % Dommages infligés supplémentaires sur l'attaquant (1 tour, non cumulable)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +6 % Dommages",
+    "translation": "unofficial"
+  },
+  "31660": {
+    "name": "Coque I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "31661": {
+    "name": "Coque II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "31662": {
+    "name": "Coque III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "31663": {
+    "name": "Rupture violente I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Quand vous faites perdre de l'Armure à un ennemi : inflige 10 % du niveau en dommages à la cible (2 déclenchements par tour)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 % de dommages",
+    "translation": "unofficial"
+  },
+  "31664": {
+    "name": "Rupture violente II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["Quand vous faites perdre de l'Armure à un ennemi : inflige 10 % du niveau en dommages à la cible (2 déclenchements par tour)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 % de dommages",
+    "translation": "unofficial"
+  },
+  "31665": {
+    "name": "Rupture PA II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Lorsque le porteur de l'état fait perdre son Armure à un ennemi :", "Le porteur de l'état regagne 1 PA", "1 activation par tour"]
+  },
+  "31706": {
+    "name": "Allocentrisme III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["15 % Armure donnée", "Désenvoûte les effets de la cible"]
+  },
+  "31709": {
+    "name": "Propagation III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["En infligeant des dommages directs, une fois par tour : inflige 10 % du niveau en dommages Lumière aux ennemis alignés avec la cible"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +10 % du niveau en dommages",
+    "translation": "unofficial"
+  },
+  "31710": {
+    "name": "Balance critique I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["À chaque sort lancé sans coup critique : 2 % Coup critique. Le bonus est perdu au prochain sort critique"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Coup critique",
+    "translation": "unofficial"
+  },
+  "31711": {
+    "name": "Balance critique II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["À chaque sort lancé sans coup critique : 2 % Coup critique. Le bonus est perdu au prochain sort critique"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Coup critique",
+    "translation": "unofficial"
+  },
+  "31712": {
+    "name": "Balance critique III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["À chaque sort lancé sans coup critique : 2 % Coup critique. Le bonus est perdu au prochain sort critique"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Coup critique",
+    "translation": "unofficial"
+  },
+  "31713": {
+    "name": "Consolation critique I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["À chaque sort lancé sans coup critique : +6 % Dommages critiques (cumulable jusqu'à 40 %). Le bonus est perdu au prochain sort critique"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +6 % Dommages critiques",
+    "translation": "unofficial"
+  },
+  "31714": {
+    "name": "Consolation critique II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["À chaque sort lancé sans coup critique : +6 % Dommages critiques (cumulable jusqu'à 40 %). Le bonus est perdu au prochain sort critique"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +6 % Dommages critiques",
+    "translation": "unofficial"
+  },
+  "31715": {
+    "name": "Consolation critique III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["À chaque sort lancé sans coup critique : +6 % Dommages critiques (cumulable jusqu'à 40 %). Le bonus est perdu au prochain sort critique"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +6 % Dommages critiques",
+    "translation": "unofficial"
+  },
+  "31716": {
+    "name": "Dernière armure I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Reçoit 5 % des PV max en Armure en passant sous 20 % des PV max (une fois par combat)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % des PV max en Armure",
+    "translation": "unofficial"
+  },
+  "31717": {
+    "name": "Dernière armure II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Reçoit 5 % des PV max en Armure en passant sous 20 % des PV max (une fois par combat)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % des PV max en Armure",
+    "translation": "unofficial"
+  },
+  "31718": {
+    "name": "Dernière armure III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Reçoit 5 % des PV max en Armure en passant sous 20 % des PV max (une fois par combat)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +5 % des PV max en Armure",
+    "translation": "unofficial"
+  },
+  "31719": {
+    "name": "Dernier soin I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Soigne 5 % des PV max en passant sous 20 % des PV max (une fois par combat)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : soin +5 % des PV max",
+    "translation": "unofficial"
+  },
+  "31720": {
+    "name": "Dernier soin II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Soigne 5 % des PV max en passant sous 20 % des PV max (une fois par combat)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : soin +5 % des PV max",
+    "translation": "unofficial"
+  },
+  "31721": {
+    "name": "Dernier soin III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Soigne 5 % des PV max en passant sous 20 % des PV max (une fois par combat)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : soin +5 % des PV max",
+    "translation": "unofficial"
+  },
+  "31722": {
+    "name": "Dernières résistances I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Reçoit 20 Résistances en passant sous 20 % des PV max (une fois par combat)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +20 Résistances",
+    "translation": "unofficial"
+  },
+  "31723": {
+    "name": "Dernières résistances II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Reçoit 20 Résistances en passant sous 20 % des PV max (une fois par combat)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +20 Résistances",
+    "translation": "unofficial"
+  },
+  "31724": {
+    "name": "Dernières résistances III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6.",
+    "effects": ["Reçoit 20 Résistances en passant sous 20 % des PV max (une fois par combat)"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +20 Résistances",
+    "translation": "unofficial"
+  },
+  "31725": {
+    "name": "Brûlure secondaire I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["+2 % Dommages Feu en lançant un sort Eau, Air ou Terre. Cumulable jusqu'à 30 %. Consommé au prochain dommage Feu direct"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages Feu",
+    "translation": "unofficial"
+  },
+  "31726": {
+    "name": "Brûlure secondaire II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["+2 % Dommages Feu en lançant un sort Eau, Air ou Terre. Cumulable jusqu'à 30 %. Consommé au prochain dommage Feu direct"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages Feu",
+    "translation": "unofficial"
+  },
+  "31727": {
+    "name": "Brûlure secondaire III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["+2 % Dommages Feu en lançant un sort Eau, Air ou Terre. Cumulable jusqu'à 30 %. Consommé au prochain dommage Feu direct"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages Feu",
+    "translation": "unofficial"
+  },
+  "31728": {
+    "name": "Gel secondaire I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["+2 % Dommages Eau en lançant un sort Feu, Air ou Terre. Cumulable jusqu'à 30 %. Consommé au prochain dommage Eau direct"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages Eau",
+    "translation": "unofficial"
+  },
+  "31729": {
+    "name": "Gel secondaire II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["+2 % Dommages Eau en lançant un sort Feu, Air ou Terre. Cumulable jusqu'à 30 %. Consommé au prochain dommage Eau direct"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages Eau",
+    "translation": "unofficial"
+  },
+  "31730": {
+    "name": "Gel secondaire III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["+2 % Dommages Eau en lançant un sort Feu, Air ou Terre. Cumulable jusqu'à 30 %. Consommé au prochain dommage Eau direct"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages Eau",
+    "translation": "unofficial"
+  },
+  "31731": {
+    "name": "Tellurisme secondaire I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["+2 % Dommages Terre en lançant un sort Feu, Air ou Eau. Cumulable jusqu'à 30 %. Consommé au prochain dommage Terre direct"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages Terre",
+    "translation": "unofficial"
+  },
+  "31732": {
+    "name": "Tellurisme secondaire II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["+2 % Dommages Terre en lançant un sort Feu, Air ou Eau. Cumulable jusqu'à 30 %. Consommé au prochain dommage Terre direct"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages Terre",
+    "translation": "unofficial"
+  },
+  "31733": {
+    "name": "Tellurisme secondaire III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["+2 % Dommages Terre en lançant un sort Feu, Air ou Eau. Cumulable jusqu'à 30 %. Consommé au prochain dommage Terre direct"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages Terre",
+    "translation": "unofficial"
+  },
+  "31734": {
+    "name": "Ventilation secondaire I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["+2 % Dommages Air en lançant un sort Feu, Eau ou Terre. Cumulable jusqu'à 30 %. Consommé au prochain dommage Air direct"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages Air",
+    "translation": "unofficial"
+  },
+  "31735": {
+    "name": "Ventilation secondaire II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["+2 % Dommages Air en lançant un sort Feu, Eau ou Terre. Cumulable jusqu'à 30 %. Consommé au prochain dommage Air direct"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages Air",
+    "translation": "unofficial"
+  },
+  "31736": {
+    "name": "Ventilation secondaire III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 4.",
+    "effects": ["+2 % Dommages Air en lançant un sort Feu, Eau ou Terre. Cumulable jusqu'à 30 %. Consommé au prochain dommage Air direct"],
+    "effectsAtLevel": 1,
+    "perLevel": "Par niveau supplémentaire : +2 % Dommages Air",
+    "translation": "unofficial"
+  },
+  "31737": {
+    "name": "Cuirasse singulière II",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "31738": {
+    "name": "Contrôle du temps",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "31739": {
+    "name": "Mesure III",
+    "description": "Cette rune s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "32627": {
+    "name": "Apprêt secondaire I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "32628": {
+    "name": "Apprêt secondaire II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "32629": {
+    "name": "Apprêt secondaire III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "32630": {
+    "name": "Élan I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "32631": {
+    "name": "Élan II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "32632": {
+    "name": "Élan III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "32633": {
+    "name": "Jugement I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "32634": {
+    "name": "Jugement II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "32635": {
+    "name": "Jugement III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "32636": {
+    "name": "Diagnostic I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "32637": {
+    "name": "Diagnostic II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "32638": {
+    "name": "Diagnostic III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "32639": {
+    "name": "Sauvegarde critique II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "32640": {
+    "name": "Sceau de Wakfu",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "32641": {
+    "name": "Parade unique",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "32642": {
+    "name": "Absolution",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur.",
+    "effects": ["En début de tour, si au moins 2 alliés sont en mêlée :", "1 PA (1 tour)", "1 PM (1 tour)"]
+  },
+  "32643": {
+    "name": "Châtiment",
+    "description": "Cette sublimation s'enchâsse dans un objet relique pour augmenter les caractéristiques de son porteur."
+  },
+  "32644": {
+    "name": "Secret critique",
+    "description": "Cette rune s'enchâsse dans un objet épique pour augmenter les caractéristiques de son porteur."
+  },
+  "33399": {
+    "name": "Force pourpre III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "33400": {
+    "name": "Force pourpre II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "33401": {
+    "name": "Force pourpre I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "33402": {
+    "name": "Influence pourpre I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "33403": {
+    "name": "Influence pourpre II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "33404": {
+    "name": "Influence pourpre III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "33405": {
+    "name": "Fureur pourpre I",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "33406": {
+    "name": "Fureur pourpre II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "33407": {
+    "name": "Fureur pourpre III",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  },
+  "33409": {
+    "name": "Tout feu tout flamme II",
+    "description": "Ce parchemin peut être appliqué à une combinaison de châsses spécifique pour ajouter un effet unique sur l'objet. Cet effet peut être cumulé jusqu'à un niveau de 6."
+  }
+}

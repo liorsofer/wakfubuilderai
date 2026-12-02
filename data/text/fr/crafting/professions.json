@@ -1,0 +1,44 @@
+{
+  "40": {
+    "name": "Boulanger"
+  },
+  "64": {
+    "name": "Paysan"
+  },
+  "71": {
+    "name": "Forestier"
+  },
+  "72": {
+    "name": "Herboriste"
+  },
+  "73": {
+    "name": "Mineur"
+  },
+  "74": {
+    "name": "Trappeur"
+  },
+  "75": {
+    "name": "Pêcheur"
+  },
+  "76": {
+    "name": "Cuisinier"
+  },
+  "77": {
+    "name": "Armurier"
+  },
+  "78": {
+    "name": "Bijoutier"
+  },
+  "79": {
+    "name": "Tailleur"
+  },
+  "80": {
+    "name": "Maroquinier"
+  },
+  "81": {
+    "name": "Ébéniste"
+  },
+  "83": {
+    "name": "Maitre d'Armes"
+  }
+}

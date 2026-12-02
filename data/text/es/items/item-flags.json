@@ -1,0 +1,32 @@
+{
+  "1": {
+    "description": "Objeto tesoro (interfaz especial)"
+  },
+  "7": {
+    "description": "Objeto de tienda (solo disponible en la tienda)"
+  },
+  "8": {
+    "description": "Reliquia: solo se puede equipar un objeto reliquia a la vez"
+  },
+  "12": {
+    "description": "Épico: solo se puede equipar un objeto épico a la vez"
+  },
+  "13": {
+    "description": "No reciclable (no se puede triturar)"
+  },
+  "19": {
+    "description": "Tiene una ranura de sublimación épica"
+  },
+  "20": {
+    "description": "Tiene una ranura de sublimación reliquia"
+  },
+  "21": {
+    "description": "Objeto de misión vinculado a la cuenta"
+  },
+  "23": {
+    "description": "Excluido de las listas de objetos (autocompletado, ofertas de compra)"
+  },
+  "24": {
+    "description": "Excluido de la enciclopedia del juego"
+  }
+}

@@ -1,0 +1,424 @@
+{
+  "epic": [
+    {
+      "id": 25796,
+      "name": "Brutality"
+    },
+    {
+      "id": 30995,
+      "name": "Chaos"
+    },
+    {
+      "id": 30999,
+      "name": "Colossal"
+    },
+    {
+      "id": 28386,
+      "name": "Controlling Space"
+    },
+    {
+      "id": 29873,
+      "name": "Controlling Space II"
+    },
+    {
+      "id": 32644,
+      "name": "Critical Secret"
+    },
+    {
+      "id": 27190,
+      "name": "Elemental Concentration"
+    },
+    {
+      "id": 30994,
+      "name": "Elementalism"
+    },
+    {
+      "id": 30997,
+      "name": "Engagement"
+    },
+    {
+      "id": 25797,
+      "name": "Herculean Strength"
+    },
+    {
+      "id": 24130,
+      "name": "Inflexibility"
+    },
+    {
+      "id": 29874,
+      "name": "Inflexibility II"
+    },
+    {
+      "id": 30998,
+      "name": "Iron Will"
+    },
+    {
+      "id": 24134,
+      "name": "Measure"
+    },
+    {
+      "id": 31614,
+      "name": "Measure II"
+    },
+    {
+      "id": 31739,
+      "name": "Measure III"
+    },
+    {
+      "id": 28383,
+      "name": "Outrage"
+    },
+    {
+      "id": 28384,
+      "name": "Outrage II"
+    },
+    {
+      "id": 28385,
+      "name": "Pillar"
+    },
+    {
+      "id": 31613,
+      "name": "Pillar II"
+    },
+    {
+      "id": 25794,
+      "name": "Positioning Knowledge"
+    },
+    {
+      "id": 25793,
+      "name": "Robust Health"
+    },
+    {
+      "id": 24131,
+      "name": "Steadfast"
+    },
+    {
+      "id": 30993,
+      "name": "Steadfast II"
+    },
+    {
+      "id": 24133,
+      "name": "Surgical Precision"
+    },
+    {
+      "id": 24132,
+      "name": "Unraveling"
+    },
+    {
+      "id": 27189,
+      "name": "Wakfu Pact"
+    },
+    {
+      "id": 27187,
+      "name": "Wield type: Dagger"
+    },
+    {
+      "id": 27188,
+      "name": "Wield type: Shield"
+    },
+    {
+      "id": 27186,
+      "name": "Wield type: Two-handed"
+    }
+  ],
+  "relic": [
+    {
+      "id": 31605,
+      "name": "Beyond the Barrier"
+    },
+    {
+      "id": 24138,
+      "name": "Brazier"
+    },
+    {
+      "id": 27191,
+      "name": "Breeze"
+    },
+    {
+      "id": 31603,
+      "name": "Calibration"
+    },
+    {
+      "id": 31607,
+      "name": "Calibration II"
+    },
+    {
+      "id": 31001,
+      "name": "Contact"
+    },
+    {
+      "id": 27192,
+      "name": "Directives"
+    },
+    {
+      "id": 31004,
+      "name": "Distribution"
+    },
+    {
+      "id": 31610,
+      "name": "Ebullience"
+    },
+    {
+      "id": 25799,
+      "name": "Excess"
+    },
+    {
+      "id": 29871,
+      "name": "Excess II"
+    },
+    {
+      "id": 31002,
+      "name": "Face-to-Face"
+    },
+    {
+      "id": 31003,
+      "name": "Farsighted"
+    },
+    {
+      "id": 25802,
+      "name": "Flame Aura"
+    },
+    {
+      "id": 25801,
+      "name": "Guard Up"
+    },
+    {
+      "id": 31611,
+      "name": "Gusto"
+    },
+    {
+      "id": 25800,
+      "name": "Heartbreaking Blood"
+    },
+    {
+      "id": 31612,
+      "name": "Involuntary Heaviness"
+    },
+    {
+      "id": 31600,
+      "name": "Last Moment"
+    },
+    {
+      "id": 27195,
+      "name": "Light Weapon"
+    },
+    {
+      "id": 28387,
+      "name": "Longevity"
+    },
+    {
+      "id": 29872,
+      "name": "Lunatic"
+    },
+    {
+      "id": 31608,
+      "name": "Lunatic II"
+    },
+    {
+      "id": 31602,
+      "name": "Modularity"
+    },
+    {
+      "id": 31609,
+      "name": "Natural Poise"
+    },
+    {
+      "id": 28390,
+      "name": "Peaceful"
+    },
+    {
+      "id": 32643,
+      "name": "Punishment"
+    },
+    {
+      "id": 28389,
+      "name": "Rebirth"
+    },
+    {
+      "id": 14186,
+      "name": "Robust"
+    },
+    {
+      "id": 29875,
+      "name": "Sentinel"
+    },
+    {
+      "id": 32641,
+      "name": "Single Block"
+    },
+    {
+      "id": 31606,
+      "name": "Single Shared Armor"
+    },
+    {
+      "id": 31737,
+      "name": "Single Shared Armor II"
+    },
+    {
+      "id": 24135,
+      "name": "Smashell"
+    },
+    {
+      "id": 31000,
+      "name": "Sparkle"
+    },
+    {
+      "id": 27194,
+      "name": "Stasification"
+    },
+    {
+      "id": 31738,
+      "name": "Time Control"
+    },
+    {
+      "id": 24137,
+      "name": "Trust"
+    },
+    {
+      "id": 31604,
+      "name": "Vehemence"
+    },
+    {
+      "id": 32640,
+      "name": "Wakfu Seal"
+    },
+    {
+      "id": 27193,
+      "name": "Yeah"
+    }
+  ],
+  "normal": [
+    {
+      "id": 33405,
+      "name": "Crimson Fury I"
+    },
+    {
+      "id": 33406,
+      "name": "Crimson Fury II"
+    },
+    {
+      "id": 33407,
+      "name": "Crimson Fury III"
+    },
+    {
+      "id": 33402,
+      "name": "Crimson Influence I"
+    },
+    {
+      "id": 33403,
+      "name": "Crimson Influence II"
+    },
+    {
+      "id": 33404,
+      "name": "Crimson Influence III"
+    },
+    {
+      "id": 33401,
+      "name": "Crimson Strength I"
+    },
+    {
+      "id": 33400,
+      "name": "Crimson Strength II"
+    },
+    {
+      "id": 33399,
+      "name": "Crimson Strength III"
+    },
+    {
+      "id": 32639,
+      "name": "Critical Save II"
+    },
+    {
+      "id": 32636,
+      "name": "Diagnosis I"
+    },
+    {
+      "id": 32637,
+      "name": "Diagnosis II"
+    },
+    {
+      "id": 32638,
+      "name": "Diagnosis III"
+    },
+    {
+      "id": 33409,
+      "name": "Fire and Flame II"
+    },
+    {
+      "id": 30964,
+      "name": "Flee I"
+    },
+    {
+      "id": 30965,
+      "name": "Flee II"
+    },
+    {
+      "id": 30966,
+      "name": "Flee III"
+    },
+    {
+      "id": 27134,
+      "name": "Good Deed"
+    },
+    {
+      "id": 30970,
+      "name": "Interposition I"
+    },
+    {
+      "id": 30971,
+      "name": "Interposition II"
+    },
+    {
+      "id": 30972,
+      "name": "Interposition III"
+    },
+    {
+      "id": 32633,
+      "name": "Judgment I"
+    },
+    {
+      "id": 32634,
+      "name": "Judgment II"
+    },
+    {
+      "id": 32635,
+      "name": "Judgment III"
+    },
+    {
+      "id": 32627,
+      "name": "Secondary Embellishment I"
+    },
+    {
+      "id": 32628,
+      "name": "Secondary Embellishment II"
+    },
+    {
+      "id": 32629,
+      "name": "Secondary Embellishment III"
+    },
+    {
+      "id": 31660,
+      "name": "Shell I"
+    },
+    {
+      "id": 31661,
+      "name": "Shell II"
+    },
+    {
+      "id": 31662,
+      "name": "Shell III"
+    },
+    {
+      "id": 32630,
+      "name": "Surge I"
+    },
+    {
+      "id": 32631,
+      "name": "Surge II"
+    },
+    {
+      "id": 32632,
+      "name": "Surge III"
+    }
+  ]
+}

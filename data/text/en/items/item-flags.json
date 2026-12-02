@@ -1,0 +1,32 @@
+{
+  "1": {
+    "description": "Treasure item (special interface)"
+  },
+  "7": {
+    "description": "Shop item (only available in the shop)"
+  },
+  "8": {
+    "description": "Relic: only one relic item can be equipped at a time"
+  },
+  "12": {
+    "description": "Epic: only one epic item can be equipped at a time"
+  },
+  "13": {
+    "description": "Cannot be recycled (cannot be put in a crusher)"
+  },
+  "19": {
+    "description": "Has an epic sublimation slot"
+  },
+  "20": {
+    "description": "Has a relic sublimation slot"
+  },
+  "21": {
+    "description": "Account-bound quest item"
+  },
+  "23": {
+    "description": "Hidden from item lists (auto-completion, buy offers)"
+  },
+  "24": {
+    "description": "Hidden from the in-game encyclopedia"
+  }
+}

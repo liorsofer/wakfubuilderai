@@ -1,0 +1,273 @@
+{
+  "class": "Foggernaut",
+  "wiki": "https://wakfu.wiki.gg/wiki/Foggernaut",
+  "pageLastEdited": "3 October 2026",
+  "latestVersionOnPage": "1.92",
+  "source": "wakfu.wiki.gg, read 29 Nov 2026. Damage values are min-max (level 1 - max spell level). Not checked in game.",
+  "checkedInGame": false,
+  "spells": [
+    {
+      "name": "Fire Thrower",
+      "element": "fire",
+      "level": null,
+      "cost": "4 AP",
+      "effect": "Damage: 4-131, -2 Range (1 turn). On turret: larger area"
+    },
+    {
+      "name": "Blazing Fire",
+      "element": "fire",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Damage: 2-55, size 1. On turret: cross area (2)"
+    },
+    {
+      "name": "Charring",
+      "element": "fire",
+      "level": 9,
+      "cost": "4 AP",
+      "effect": "Damage: 5-164, only outside line of sight. On turret: square area"
+    },
+    {
+      "name": "Flambé",
+      "element": "fire",
+      "level": 15,
+      "cost": "3 AP",
+      "effect": "Damage: 3-91. On turret: Flambé glyph, 4-102 Fire at start/end of turn"
+    },
+    {
+      "name": "Scuttle",
+      "element": "fire",
+      "level": 21,
+      "cost": "5 AP",
+      "effect": "Damage: 5-164. Turret adjacent to target: +1-32 per Turret level"
+    },
+    {
+      "name": "Current",
+      "element": "water",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Damage: 2-55, push 1 (collision 2-55). +1 High Pressure. At HP 2: push 4"
+    },
+    {
+      "name": "Evaporation",
+      "element": "water",
+      "level": 7,
+      "cost": "4 AP",
+      "effect": "Damage: 4-111, teleports to the cell. +1 High Pressure. At HP 2: +4 Range, damages enemies passed"
+    },
+    {
+      "name": "Froth",
+      "element": "water",
+      "level": 13,
+      "cost": "3 AP",
+      "effect": "Damage: 3-98. +1 High Pressure. At HP 2: regains 3 AP, area damage"
+    },
+    {
+      "name": "Pilfer",
+      "element": "water",
+      "level": 19,
+      "cost": "3 AP",
+      "effect": "Damage: 3-98. +1 High Pressure. At HP 2: -30% Critical Hit and Block (2 turns), no line of sight"
+    },
+    {
+      "name": "Dissolution",
+      "element": "water",
+      "level": 25,
+      "cost": "4 AP",
+      "effect": "Damage: 4-141. +1 High Pressure. At HP 2: Dissolution (Lvl 4-141, 2 turns)"
+    },
+    {
+      "name": "Pummel",
+      "element": "earth",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Enemy: Damage: 3-98. Ally: 3-1,438 Armor for ally and caster"
+    },
+    {
+      "name": "Trampling",
+      "element": "earth",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Ally: Stabilized, -2 max MP (1 turn). Enemy: Damage: 3-83, -4 MP"
+    },
+    {
+      "name": "Bombardment",
+      "element": "earth",
+      "level": 11,
+      "cost": "2 AP",
+      "effect": "Damage: 2-55, cross. +1-27 Earth per cast this turn"
+    },
+    {
+      "name": "Hammer Claw",
+      "element": "earth",
+      "level": 17,
+      "cost": "4 AP",
+      "effect": "Ally: attract 2, Armor 6% of caster's max HP. Enemy: Damage: 4-111, attract 2, 1 Lock on caster"
+    },
+    {
+      "name": "Shebang",
+      "element": "earth",
+      "level": 23,
+      "cost": "6 AP",
+      "effect": "Damage: 6-211. +5% per current SP (max 50%)"
+    },
+    {
+      "name": "Microbot",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 AP, 1 WP",
+      "effect": "Places a Microbot (6 per team); aligned Microbots within 6 cells form rails"
+    },
+    {
+      "name": "Gunner",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Toggles Gunner; requires a Microbot Rail"
+    },
+    {
+      "name": "Turret",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Summons/upgrades a Turret (2 per team), +2 AP once per turn; it casts at end of turn by last element"
+    },
+    {
+      "name": "Armor Plating",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 WP",
+      "effect": "Ally: 10% of caster's max HP as Armor (+100% on mechanisms). Enemy: steals that much Armor"
+    },
+    {
+      "name": "Hypertension",
+      "element": "light",
+      "level": 15,
+      "cost": "3 AP, 2 SP",
+      "effect": "On turret: destroys it, 2 WP per level. On enemy: Light Damage: 6-153 and Hypertension"
+    },
+    {
+      "name": "Ambush",
+      "element": "neutral",
+      "level": 45,
+      "cost": "3 AP, 1 SP",
+      "effect": "Turret teleports to the cell next turn and activates, or swaps with a fighter (7 cells)"
+    },
+    {
+      "name": "Transition",
+      "element": "neutral",
+      "level": 60,
+      "cost": "1 AP, 1 WP",
+      "effect": "Sends target to the closest Microbot (4 cells), or teleports the Turret onto a Microbot (8 cells)"
+    },
+    {
+      "name": "Stasis Flux",
+      "element": "neutral",
+      "level": 90,
+      "cost": "2 AP, 3 SP",
+      "effect": "Ally: +2 Range, 30% ranged damage (2 turns). Enemy: -150 Elemental Resistance (2 turns)"
+    }
+  ],
+  "passives": [
+    {
+      "name": "Winding Roads",
+      "level": 10,
+      "effect": "Microbot max 4 uses per turn; -2 rail size"
+    },
+    {
+      "name": "Energy Moderator",
+      "level": 10,
+      "effect": "Full WP at start of turn: +1 MP, 30% more Armor given, +2 min/max Range (1 turn)"
+    },
+    {
+      "name": "Versatility",
+      "level": 15,
+      "effect": "End of turn near an enemy (3 cells): +50 Resistance, 18 Lock, -10% damage. Otherwise +1 Range, 18 Dodge, -50 Elemental Resistance (1 turn)"
+    },
+    {
+      "name": "Reinforced Armor Plating",
+      "level": 20,
+      "effect": "Turret +50% HP; non-modifiable Range 3"
+    },
+    {
+      "name": "Robotic Strategy",
+      "level": 25,
+      "effect": "Heals 30% of Turret damage; -20% indirect damage"
+    },
+    {
+      "name": "Transportation Technology",
+      "level": 30,
+      "effect": "Microbot costs 1 AP less; max Range 3"
+    },
+    {
+      "name": "Earthy Assistance",
+      "level": 35,
+      "effect": "Earth spell on an empty cell places a block (3% max HP per AP, max 3); -30% Armor received"
+    },
+    {
+      "name": "Mechanical Substitution",
+      "level": 40,
+      "effect": "Water on turret: swap; Earth: attract. First trigger per turn +2 AP; Turret costs 1 WP"
+    },
+    {
+      "name": "Patience",
+      "level": 45,
+      "effect": "At max SP: +2 non-regenerable max SP. Fight start: -2 max WP"
+    },
+    {
+      "name": "Light Alloy",
+      "level": 50,
+      "effect": "+2 Microbots; -1 max MP"
+    },
+    {
+      "name": "Energy Inversion",
+      "level": 55,
+      "effect": "1 SP at end of turn; 1 WP per Turret hit; excess WP becomes SP"
+    },
+    {
+      "name": "Heavy Duty Covering",
+      "level": 60,
+      "effect": "+600% of level max HP; Fogginator removes 25% current HP at end of turn"
+    },
+    {
+      "name": "Activation",
+      "level": 65,
+      "effect": "Turret spell can target others (Fire damage, Water swap, Earth 5% max HP Armor); Turret max level 2"
+    },
+    {
+      "name": "Immediate Execution",
+      "level": 70,
+      "effect": "Turret activates when the Turret spell is cast on it, not at end of turn"
+    },
+    {
+      "name": "Stasified Protection",
+      "level": 75,
+      "effect": "Turret regenerates only 1 SP; extra SP becomes 5% max HP Armor per level"
+    },
+    {
+      "name": "Hot Wheels",
+      "level": 80,
+      "effect": "Light Damage 4-121 to enemies starting/ending their turn on rails; Microbot costs 1 extra SP"
+    },
+    {
+      "name": "Serene Conquest",
+      "level": 85,
+      "effect": "Fight start: -2 max SP. 50% Block outside Gunner"
+    },
+    {
+      "name": "Tinkering",
+      "level": 90,
+      "effect": "-50% Turret damage; Turret applies Incurable / pushes / gives Armor by element"
+    },
+    {
+      "name": "Advanced Mechanics",
+      "level": 95,
+      "effect": "Controls 2 turrets; -30% direct damage inflicted"
+    },
+    {
+      "name": "Tactical Deployment",
+      "level": 100,
+      "effect": "Turret needs no line of sight; straight line only"
+    }
+  ]
+}

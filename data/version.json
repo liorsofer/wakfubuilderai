@@ -1,0 +1,24 @@
+{
+  "gameVersion": "1.94.3.64",
+  "languages": ["en", "fr", "es"],
+  "defaultLanguage": "en",
+  "builtAt": "2026-11-29T21:20:07+00:00",
+  "counts": {
+    "items/items": 8537,
+    "crafting/crafting-materials": 8415,
+    "items/item-categories": 80,
+    "items/equipment-types": 32,
+    "items/states": 295,
+    "crafting/professions": 14,
+    "harvesting/resources": 168,
+    "harvesting/resource-types": 7,
+    "items/item-flags": 10,
+    "crafting/blueprints": 109,
+    "harvesting/harvest-actions": 662,
+    "harvesting/harvest-drops": 662,
+    "crafting/recipe-ingredients": 34126,
+    "crafting/recipe-results": 5453,
+    "crafting/recipes": 5453,
+    "items/effect-types": 74
+  }
+}

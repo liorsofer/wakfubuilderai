@@ -1,0 +1,126 @@
+{
+  "101": {
+    "name": "Hacha (Dos manos)",
+    "namePlural": "Hachas (Dos manos)"
+  },
+  "103": {
+    "name": "Anillo",
+    "namePlural": "Anillos"
+  },
+  "108": {
+    "name": "Varita (Una mano)",
+    "namePlural": "Varitas (Una mano)"
+  },
+  "110": {
+    "name": "Espada (Una mano)",
+    "namePlural": "Espadas (Una mano)"
+  },
+  "111": {
+    "name": "Pala (Dos manos)",
+    "namePlural": "Palas (Dos manos)"
+  },
+  "112": {
+    "name": "Daga (Segunda mano)",
+    "namePlural": "Dagas (Segunda mano)"
+  },
+  "113": {
+    "name": "Bastón (Una mano)",
+    "namePlural": "Bastones (Una mano)"
+  },
+  "114": {
+    "name": "Martillo (Dos manos)",
+    "namePlural": "Martillos (Dos manos)"
+  },
+  "115": {
+    "name": "Aguja (Una mano)",
+    "namePlural": "Agujas (Una mano)"
+  },
+  "117": {
+    "name": "Arco (Dos manos)",
+    "namePlural": "Arcos (Dos manos)"
+  },
+  "119": {
+    "name": "Botas"
+  },
+  "120": {
+    "name": "Amuleto",
+    "namePlural": "Amuletos"
+  },
+  "132": {
+    "name": "Capa",
+    "namePlural": "Capas"
+  },
+  "133": {
+    "name": "Cinturón",
+    "namePlural": "Cinturones"
+  },
+  "134": {
+    "name": "Casco",
+    "namePlural": "Cascos"
+  },
+  "136": {
+    "name": "Coraza",
+    "namePlural": "Corazas"
+  },
+  "138": {
+    "name": "Hombreras"
+  },
+  "189": {
+    "name": "Escudo (Segunda mano)",
+    "namePlural": "Escudos (Segunda mano)"
+  },
+  "219": {
+    "name": "Puño"
+  },
+  "223": {
+    "name": "Espada (Dos manos)",
+    "namePlural": "Espadas (Dos manos)"
+  },
+  "253": {
+    "name": "Bastón (Dos manos)",
+    "namePlural": "Bastones (Dos manos)"
+  },
+  "254": {
+    "name": "Carta (Una mano)",
+    "namePlural": "Cartas (Una mano)"
+  },
+  "480": {
+    "name": "Antorcha",
+    "namePlural": "Antorchas"
+  },
+  "518": {
+    "name": "Arma a 1 mano",
+    "namePlural": "Armas a 1 mano"
+  },
+  "519": {
+    "name": "Arma a 2 manos",
+    "namePlural": "Armas a 2 manos"
+  },
+  "520": {
+    "name": "Segunda mano"
+  },
+  "537": {
+    "name": "Herramienta",
+    "namePlural": "Herramientas"
+  },
+  "582": {
+    "name": "Mascota",
+    "namePlural": "Mascotas"
+  },
+  "611": {
+    "name": "Montura",
+    "namePlural": "Monturas"
+  },
+  "646": {
+    "name": "Emblema",
+    "namePlural": "Emblemas"
+  },
+  "647": {
+    "name": "Traje",
+    "namePlural": "Trajes"
+  },
+  "849": {
+    "name": "Amuletejo",
+    "namePlural": "Amuletejos"
+  }
+}

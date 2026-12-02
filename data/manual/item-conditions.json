@@ -1,0 +1,636 @@
+{
+  "about": "Equip conditions of single items. Ankama's public data doesn't include them, so they are listed here by hand (most from the Wakfu forum list, 2019-2020; item names checked against the current data). The builder obeys every entry.",
+  "howTo": [
+    "items: English item names; the condition applies to every rarity of that item (fromLevel: only versions at or above that level).",
+    "requiresItem: the build must also contain one of these items.",
+    "onlyOneOf: at most one item of this list in the build.",
+    "statMax / statMin: limits on the character sheet before the fight (equipment + characteristic points, without start-of-combat bonuses such as Sram's +20% crit). Stats: crit, ap, mp, range, wp, block, lock, dodge, fow, distance.",
+    "classOnly: only these classes can wear it.",
+    "playerCondition: depends on your account or character (account rank, citizenship, alignment). The builder leaves these items out unless you lock them.",
+    "ringNotUnique: you can wear two of this ring.",
+    "confirmed: true once checked in game."
+  ],
+  "conditions": [
+    {
+      "items": [
+        "Amakna Sword"
+      ],
+      "requiresItem": [
+        "Amakna Ring"
+      ],
+      "confirmed": true,
+      "source": "item description"
+    },
+    {
+      "items": [
+        "Bonta Sword"
+      ],
+      "requiresItem": [
+        "Bonta Ring"
+      ],
+      "confirmed": true,
+      "source": "item description"
+    },
+    {
+      "items": [
+        "Brakmar Sword"
+      ],
+      "requiresItem": [
+        "Brakmar Ring"
+      ],
+      "confirmed": true,
+      "source": "item description"
+    },
+    {
+      "items": [
+        "Sufokia Sword"
+      ],
+      "requiresItem": [
+        "Sufokia Ring"
+      ],
+      "confirmed": true,
+      "source": "item description"
+    },
+    {
+      "items": [
+        "Mocking Cap"
+      ],
+      "statMax": {
+        "crit": 25
+      },
+      "confirmed": true,
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Timepieth"
+      ],
+      "classOnly": [
+        "xelor"
+      ],
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Trance Belt"
+      ],
+      "classOnly": [
+        "xelor"
+      ],
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Brrr Belt"
+      ],
+      "statMin": {
+        "ap": 13
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Parched Belt"
+      ],
+      "statMin": {
+        "ap": 13
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Bubuckle"
+      ],
+      "statMax": {
+        "ap": 11
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Spicy Belt"
+      ],
+      "statMax": {
+        "ap": 11
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "DigiArv Belt"
+      ],
+      "statMax": {
+        "ap": 11
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Trool Warrior Spikes"
+      ],
+      "statMax": {
+        "ap": 11
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Shadowed Boots"
+      ],
+      "statMax": {
+        "wp": 4
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Tell-Tale Boots"
+      ],
+      "statMin": {
+        "wp": 8
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Laughing Shovel"
+      ],
+      "statMin": {
+        "wp": 8
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Worn to a Shadow"
+      ],
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list",
+      "playerCondition": "exactly 4 Control (no item in the data gives Control, so the builder can't plan it)"
+    },
+    {
+      "items": [
+        "Biddyplate"
+      ],
+      "statMin": {
+        "lock": 500
+      },
+      "statMax": {
+        "lock": 600
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Breastplate of Shadows"
+      ],
+      "statMin": {
+        "lock": 500
+      },
+      "statMax": {
+        "lock": 600
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Dehydrated Breastplate"
+      ],
+      "statMin": {
+        "lock": 500
+      },
+      "statMax": {
+        "lock": 600
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Shademail"
+      ],
+      "statMin": {
+        "lock": 500
+      },
+      "statMax": {
+        "lock": 600
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Amon Amarth Breastplate"
+      ],
+      "statMin": {
+        "lock": 400
+      },
+      "statMax": {
+        "lock": 500
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Jeering Epaulettes"
+      ],
+      "statMin": {
+        "dodge": 500
+      },
+      "statMax": {
+        "dodge": 600
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Hairlarious Cloak"
+      ],
+      "statMin": {
+        "crit": 40
+      },
+      "statMax": {
+        "crit": 50
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Lord Zaens's Cape"
+      ],
+      "statMin": {
+        "crit": 40
+      },
+      "statMax": {
+        "crit": 50
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Excarnus Veil"
+      ],
+      "fromLevel": 200,
+      "statMin": {
+        "crit": 40
+      },
+      "statMax": {
+        "crit": 50
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Cape Hillary"
+      ],
+      "statMax": {
+        "block": 20
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Salty Cape"
+      ],
+      "statMin": {
+        "block": 40
+      },
+      "statMax": {
+        "block": 50
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Hooklettes"
+      ],
+      "statMax": {
+        "mp": 5
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Krock Tails"
+      ],
+      "statMax": {
+        "mp": 5
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Haze'paulettes"
+      ],
+      "statMax": {
+        "mp": 5
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "White Crow Hackle"
+      ],
+      "fromLevel": 200,
+      "statMax": {
+        "mp": 5
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Horned Headgear"
+      ],
+      "statMin": {
+        "distance": 400
+      },
+      "statMax": {
+        "distance": 500
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Hagen Daz's Helmet"
+      ],
+      "fromLevel": 200,
+      "statMin": {
+        "distance": 400
+      },
+      "statMax": {
+        "distance": 500
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Ax of Reason"
+      ],
+      "statMin": {
+        "range": 2
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Art'And Cards"
+      ],
+      "statMax": {
+        "range": 3
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Hairpin"
+      ],
+      "statMax": {
+        "range": 3
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "World Maps"
+      ],
+      "statMax": {
+        "range": 3
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Eternal Sword"
+      ],
+      "statMax": {
+        "fow": 20
+      },
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Clawed Paws",
+        "Fanged Breastplate"
+      ],
+      "playerCondition": "account rank 4 or more",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Iron-Plated Claws",
+        "Emawlettes",
+        "Scarecut"
+      ],
+      "playerCondition": "account rank 6 or more",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Pack Leader Boots",
+        "Pack Leader Breastplate",
+        "Pack Leader Cloak",
+        "Pack Leader Helm"
+      ],
+      "playerCondition": "account rank 9 or more",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Shoulder Fangs"
+      ],
+      "playerCondition": "account rank 2 or more",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Justice Breastplate",
+        "Justice Epaulettes"
+      ],
+      "playerCondition": "500 citizenship points or more",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Breastplate of Righteousness"
+      ],
+      "playerCondition": "more than 40% Wakfu alignment",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Hifipod Shovel"
+      ],
+      "playerCondition": "more than 55% Wakfu alignment",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Skyslicer"
+      ],
+      "playerCondition": "more than 50% Wakfu alignment",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Smash Hammer"
+      ],
+      "playerCondition": "more than 50% Wakfu alignment",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Hohoglion Blade"
+      ],
+      "playerCondition": "more than 45% Wakfu alignment",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Bifmaro Bow"
+      ],
+      "playerCondition": "more than 35% Wakfu alignment",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Corpse Club"
+      ],
+      "playerCondition": "more than 35% Wakfu alignment",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Wand of Courage"
+      ],
+      "playerCondition": "more than 30% Wakfu alignment",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Shield of Denial"
+      ],
+      "playerCondition": "more than 45% Wakfu alignment",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Karne Epaulettes"
+      ],
+      "playerCondition": "more than 35% Stasis alignment",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Hoglian Sword"
+      ],
+      "playerCondition": "more than 45% Stasis alignment",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Crackdweller Staff"
+      ],
+      "playerCondition": "more than 40% Stasis alignment",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Katastro Cards"
+      ],
+      "playerCondition": "more than 40% Stasis alignment",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Necrogrine Hand"
+      ],
+      "playerCondition": "more than 30% Stasis alignment",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Cutting Edgies"
+      ],
+      "playerCondition": "more than 55% Stasis alignment",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Necrofahrt Shield"
+      ],
+      "playerCondition": "more than 30% Stasis alignment",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Incarknife"
+      ],
+      "playerCondition": "has a condition in Ankama's data; unclear what (players say it works outside Incarnam)",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Milkar Paw"
+      ],
+      "ringNotUnique": true,
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Beechnuuut",
+        "Fuop",
+        "Feldspar"
+      ],
+      "onlyOneOf": true,
+      "note": "PvP rings: only one ring of this group",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Foremast",
+        "Zerd",
+        "Promisring"
+      ],
+      "onlyOneOf": true,
+      "note": "PvP rings: only one ring of this group",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Gnaw",
+        "Mirt",
+        "Lieute"
+      ],
+      "onlyOneOf": true,
+      "note": "PvP rings: only one ring of this group",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Commanche",
+        "Felin",
+        "Falot"
+      ],
+      "onlyOneOf": true,
+      "note": "PvP rings: only one ring of this group",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    },
+    {
+      "items": [
+        "Laroproc",
+        "Zlug",
+        "Ecnal Laroproc"
+      ],
+      "onlyOneOf": true,
+      "note": "PvP rings: only one ring of this group",
+      "source": "Wakfu forum, Items condition(s) list (2019-2020): https://www.wakfu.com/en/forum/537-general-discussions/238317-items-condition-list"
+    }
+  ],
+  "general": [
+    {
+      "id": "negative-crit-floor",
+      "text": "Items with negative % Critical Hit need at least -9% Critical Hit on the character sheet.",
+      "statMin": {
+        "crit": -9
+      },
+      "source": "MethodWakfu, General information: https://methodwakfu.com/en/getting-started/general-information/ (the 2019 forum list says -10%; MethodWakfu is newer)"
+    }
+  ]
+}

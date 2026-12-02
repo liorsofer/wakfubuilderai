@@ -1,0 +1,280 @@
+{
+  "class": "Eliotrope",
+  "wiki": "https://wakfu.wiki.gg/wiki/Eliotrope",
+  "pageLastEdited": "3 October 2026",
+  "latestVersionOnPage": "1.93",
+  "source": "wakfu.wiki.gg, read 29 Nov 2026. Damage values are min-max (level 1 - max spell level). Not checked in game.",
+  "checkedInGame": false,
+  "spells": [
+    {
+      "name": "Wakmeha",
+      "element": "water",
+      "level": null,
+      "cost": "4 AP",
+      "effect": "Calm: Damage: 4-131; +1-32 through a Portal. Exalted: Damage: 4-111 penetrating Armor; target loses the same Armor"
+    },
+    {
+      "name": "Pulsation",
+      "element": "water",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "No Portal within 3 cells: enemy 3-92 / ally heal 6-60. Otherwise: enemy 2-60 / ally heal 4-33"
+    },
+    {
+      "name": "Flood",
+      "element": "water",
+      "level": 9,
+      "cost": "3 AP",
+      "effect": "Calm: switch places. Exalted: teleport symmetrically (2 less Range). Enemy Damage: 3-105 or ally Healing 6-57"
+    },
+    {
+      "name": "Whirlwind",
+      "element": "water",
+      "level": 15,
+      "cost": "2 AP",
+      "effect": "On an allied Portal: size 2, enemies 2-60, allies heal 4-33. Calm pushes 2 cells, Exalted attracts 2"
+    },
+    {
+      "name": "Cataclysm",
+      "element": "water",
+      "level": 21,
+      "cost": "5 AP",
+      "effect": "Calm: places Cataclysm area; next Exaltation teleports there for 7-195 (size 2). Exalted: Damage: 7-247"
+    },
+    {
+      "name": "Ardent Aegis",
+      "element": "earth",
+      "level": null,
+      "cost": "3 AP, 1 WP",
+      "effect": "Damage: 4-111 (Calm: size 1 cross, places farthest Portal on a free cell; Exalted: on the target). Regains 1 WP with Celestial Gift"
+    },
+    {
+      "name": "Deafening Targe",
+      "element": "earth",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Damage: 3-91. Calm: -2 AP; Exalted: -2 MP. Doubled if Celestial Gift is consumed"
+    },
+    {
+      "name": "Earthquake",
+      "element": "earth",
+      "level": 11,
+      "cost": "4 AP",
+      "effect": "Self: Damage: 4-111 in a ring. Enemy: marks it; next Exaltation deals indirect damage (stacks 4x, +4 levels each)"
+    },
+    {
+      "name": "Clash",
+      "element": "earth",
+      "level": 17,
+      "cost": "4 AP",
+      "effect": "Damage: 4-121 (Calm: cross; Exalted: diagonal cross). +1 AP per kill with Celestial Gift"
+    },
+    {
+      "name": "Hiding",
+      "element": "earth",
+      "level": 23,
+      "cost": "3 AP",
+      "effect": "Damage: 3-98. Target on a Portal: Calm steals 100%; Exalted 4-131"
+    },
+    {
+      "name": "Torrential Flux",
+      "element": "air",
+      "level": null,
+      "cost": "4 AP",
+      "effect": "Damage: 4-102 in a size 5 line + Wakfu Trail (lvl 2-63). Through a Portal: 5-164 and destroys the destination Portal"
+    },
+    {
+      "name": "Siphon",
+      "element": "air",
+      "level": 7,
+      "cost": "2 AP",
+      "effect": "Enemy 2-75 or ally heal 4-40. Calm pushes 1; Exalted attracts 1"
+    },
+    {
+      "name": "Ethereal Burst",
+      "element": "air",
+      "level": 13,
+      "cost": "3 AP",
+      "effect": "Damage: 3-105. Calm: Incurable (Lvl 4). Exalted: Crumbly (Lvl 4)"
+    },
+    {
+      "name": "Tempest",
+      "element": "air",
+      "level": 19,
+      "cost": "5 AP",
+      "effect": "Damage: 5-164, size 1 cross. On a Portal: replicated around each Portal, then all Portals destroyed"
+    },
+    {
+      "name": "Unleashed Blade",
+      "element": "air",
+      "level": 25,
+      "cost": "5 AP",
+      "effect": "Adjacent target Damage: 5-176; 7-247 if the target is on a Portal"
+    },
+    {
+      "name": "Portal",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 max WP",
+      "effect": "Places/removes a Portal. Spells through a Portal +25% damage and healing. Max 4 per team"
+    },
+    {
+      "name": "Exaltation",
+      "element": "neutral",
+      "level": null,
+      "cost": null,
+      "effect": "Switches Calm/Exalted. 30% damage inflicted for the current turn"
+    },
+    {
+      "name": "Celestial Portal",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP, 2 WP",
+      "effect": "Self: Celestial Portal (Lvl 1) for 2 turns. Ally: 2 MP (1 turn)"
+    },
+    {
+      "name": "Coalition",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Removes all allied Portals and places one on the cell. +1 AP per Portal removed"
+    },
+    {
+      "name": "Wakfu Imprint",
+      "element": "neutral",
+      "level": 15,
+      "cost": "2 WP",
+      "effect": "Ally: Armor = 5% of caster's max HP. Enemy: removes 10% of caster's max HP in Armor. Doubled through a Portal"
+    },
+    {
+      "name": "Time Breach",
+      "element": "neutral",
+      "level": 30,
+      "cost": "2 AP, 1 WP",
+      "effect": "Calm: teleports to cell. Exalted: teleports the target to the nearest Portal (6 cells max), destroying it"
+    },
+    {
+      "name": "Exodus",
+      "element": "neutral",
+      "level": 45,
+      "cost": "1 AP, 1 WP",
+      "effect": "Empty cell: replaces the nearest Portal. Target: switches with the nearest free Portal (4 cells)"
+    },
+    {
+      "name": "Incandescence",
+      "element": "neutral",
+      "level": 60,
+      "cost": "1 AP",
+      "effect": "Per Portal in size 3 (max 2): Light Damage: 3-91 to enemies and Stabilized (Lvl 1)"
+    },
+    {
+      "name": "Barrier",
+      "element": "neutral",
+      "level": 90,
+      "cost": "2 AP, 1 WP",
+      "effect": "On a Portal, size 2, 1 turn: allies -20% damage received; enemies -3 MP (once per turn)"
+    }
+  ],
+  "passives": [
+    {
+      "name": "Trapster",
+      "level": 10,
+      "effect": "With Celestial Gift: next damage spell 60% damage inflicted from behind. Removes the base 40%"
+    },
+    {
+      "name": "Resilience",
+      "level": 10,
+      "effect": "On gaining Celestial Gift: Armor = 10% max HP. No longer recovers WP"
+    },
+    {
+      "name": "Medium",
+      "level": 15,
+      "effect": "Celestial Portal costs no AP. On gaining Celestial Gift: 2 max MP (1 turn)"
+    },
+    {
+      "name": "Fury",
+      "level": 20,
+      "effect": "Celestial Portal directly grants Celestial Gift. Its AP bonus limited to once per turn"
+    },
+    {
+      "name": "Transitory",
+      "level": 25,
+      "effect": "Using a Portal (once per turn): 2 MP (1 turn). Portals can't be used to move for the rest of the turn"
+    },
+    {
+      "name": "Effervescence",
+      "level": 30,
+      "effect": "After Exaltation: 50% damage inflicted for the next spell. Calm damage bonus lasts 1 turn"
+    },
+    {
+      "name": "Celestial Portal",
+      "level": 35,
+      "effect": "At start of turn, teleports to the nearest Portal"
+    },
+    {
+      "name": "Portal Disciple",
+      "level": 40,
+      "effect": "After Exaltation: unmovable Portal under the caster until end of turn (beyond the limit of 4); can't cast Portal this turn"
+    },
+    {
+      "name": "Reminiscence",
+      "level": 45,
+      "effect": "Exaltation has 4 Range and can target allies. Switches mode at end of turn"
+    },
+    {
+      "name": "Interstellar",
+      "level": 50,
+      "effect": "Portal use beyond 6 cells destroys the starting Portal instead of Long Teleportation. Regains 1 max WP"
+    },
+    {
+      "name": "White Dimension",
+      "level": 55,
+      "effect": "Start of turn, fighters next to a Portal: +40% Critical Hit in Calm, -40% in Exalted (1 turn)"
+    },
+    {
+      "name": "Quietude",
+      "level": 60,
+      "effect": "After Exaltation: regains 3 AP. Exaltation no longer gives damage inflicted"
+    },
+    {
+      "name": "Spacetime",
+      "level": 65,
+      "effect": "All team Portals last 2 turns instead of indefinitely"
+    },
+    {
+      "name": "Porta(i)l",
+      "level": 70,
+      "effect": "Portal +2 Range; through-Portal damage and healing +15% more. Max 2 Portals"
+    },
+    {
+      "name": "Final Shield",
+      "level": 75,
+      "effect": "Using a Portal: heal 10% of the user's max HP (once per turn) and 2 AP. Portals only next to a fighter"
+    },
+    {
+      "name": "Novice Sword",
+      "level": 80,
+      "effect": "-1 Range on all spells. Spells on adjacent targets increase Celestial Portal counter"
+    },
+    {
+      "name": "Healing",
+      "level": 85,
+      "effect": "Ending turn in Calm: heal 15% missing HP for 1 WP (+15% on a Portal)"
+    },
+    {
+      "name": "Concentration",
+      "level": 90,
+      "effect": "Celestial Portal: Range 4 (fixed), 1 WP less, replaces the closest Portal, max 2 per turn"
+    },
+    {
+      "name": "Meditation",
+      "level": 95,
+      "effect": "Start of turn in Calm: 1 MP and 50 Elemental Resistance (2 turns); no damage inflicted gain; Celestial Gift also gives 20% heals"
+    },
+    {
+      "name": "Breath of the Goddess",
+      "level": 100,
+      "effect": "Portal on an ally while on a Portal: switch places instead of placing a Portal"
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+[
+  {
+    "id": 1,
+    "effect": "Dommage : Neutre"
+  },
+  {
+    "id": 20,
+    "effect": "Boost : Point de vie (PV)"
+  },
+  {
+    "id": 21,
+    "effect": "Deboost : Point de vie (PV)"
+  },
+  {
+    "id": 24,
+    "effect": "Soin : Neutre (Vol de vie)"
+  },
+  {
+    "id": 26,
+    "effect": "Gain : Maîtrise Soin"
+  },
+  {
+    "id": 31,
+    "effect": "Boost : PA"
+  },
+  {
+    "id": 39,
+    "effect": "Gain : charac passée en paramètre"
+  },
+  {
+    "id": 40,
+    "effect": "Perte : charac passée en paramètre"
+  },
+  {
+    "id": 41,
+    "effect": "Boost : PM"
+  },
+  {
+    "id": 56,
+    "effect": "Deboost : PA"
+  },
+  {
+    "id": 57,
+    "effect": "Deboost : PM"
+  },
+  {
+    "id": 71,
+    "effect": "Gain : Résistance Dos"
+  },
+  {
+    "id": 80,
+    "effect": "Gain : Résistance Élémentaire"
+  },
+  {
+    "id": 82,
+    "effect": "Gain : Résistance Feu"
+  },
+  {
+    "id": 83,
+    "effect": "Gain : Résistance Eau"
+  },
+  {
+    "id": 84,
+    "effect": "Gain : Résistance Terre"
+  },
+  {
+    "id": 85,
+    "effect": "Gain : Résistance Air"
+  },
+  {
+    "id": 90,
+    "effect": "Perte : Résistance Élémentaire"
+  },
+  {
+    "id": 96,
+    "effect": "Perte : Résistance Terre (sans cap)"
+  },
+  {
+    "id": 97,
+    "effect": "Perte : Résistance Feu (sans cap)"
+  },
+  {
+    "id": 98,
+    "effect": "Perte : Résistance Eau (sans cap)"
+  },
+  {
+    "id": 100,
+    "effect": "Perte : Résistance Élémentaire (sans cap)"
+  },
+  {
+    "id": 120,
+    "effect": "Gain : Maîtrise Élémentaire"
+  },
+  {
+    "id": 122,
+    "effect": "Gain : Maîtrise Feu"
+  },
+  {
+    "id": 123,
+    "effect": "Gain : Maîtrise Terre"
+  },
+  {
+    "id": 124,
+    "effect": "Gain : Maîtrise Eau"
+  },
+  {
+    "id": 125,
+    "effect": "Gain : Maîtrise Air"
+  },
+  {
+    "id": 130,
+    "effect": "Perte : Maîtrise Élémentaire"
+  },
+  {
+    "id": 132,
+    "effect": "Perte : Maîtrise Feu"
+  },
+  {
+    "id": 149,
+    "effect": "Gain : Maîtrise Critique"
+  },
+  {
+    "id": 150,
+    "effect": "Gain : Coup Critique (%)"
+  },
+  {
+    "id": 160,
+    "effect": "Gain : Portée"
+  },
+  {
+    "id": 161,
+    "effect": "Perte : Portée"
+  },
+  {
+    "id": 162,
+    "effect": "Gain : Prospection"
+  },
+  {
+    "id": 166,
+    "effect": "Gain : Sagesse"
+  },
+  {
+    "id": 168,
+    "effect": "Perte : Coup Critique (%)"
+  },
+  {
+    "id": 171,
+    "effect": "Gain : Initiative"
+  },
+  {
+    "id": 172,
+    "effect": "Perte : Initiative"
+  },
+  {
+    "id": 173,
+    "effect": "Gain : Tacle"
+  },
+  {
+    "id": 174,
+    "effect": "Perte : Tacle"
+  },
+  {
+    "id": 175,
+    "effect": "Gain : Esquive"
+  },
+  {
+    "id": 176,
+    "effect": "Perte : Esquive"
+  },
+  {
+    "id": 177,
+    "effect": "Gain : Volonté"
+  },
+  {
+    "id": 180,
+    "effect": "Gain : Maîtrise Dos"
+  },
+  {
+    "id": 181,
+    "effect": "Perte : Maîtrise Dos"
+  },
+  {
+    "id": 183,
+    "effect": "Gain : Armure donnée"
+  },
+  {
+    "id": 185,
+    "effect": "Gain : Armure reçue"
+  },
+  {
+    "id": 191,
+    "effect": "Boost : PW"
+  },
+  {
+    "id": 192,
+    "effect": "Deboost : PW"
+  },
+  {
+    "id": 193,
+    "effect": "Gain : PW"
+  },
+  {
+    "id": 304,
+    "effect": "State : Applique un état"
+  },
+  {
+    "id": 330,
+    "effect": "REG : execute le groupe d'effets"
+  },
+  {
+    "id": 400,
+    "effect": "NullEffect : Effet Vide"
+  },
+  {
+    "id": 843,
+    "effect": "Area : Retire une zone en sélectionnant la zone comme cible"
+  },
+  {
+    "id": 865,
+    "effect": "REG : valeur du second effet fonction de celle du premier (2 effets enfants max)"
+  },
+  {
+    "id": 875,
+    "effect": "Gain : Parade"
+  },
+  {
+    "id": 876,
+    "effect": "Perte : Parade"
+  },
+  {
+    "id": 988,
+    "effect": "Gain : Résistance Critique"
+  },
+  {
+    "id": 999,
+    "effect": "REG : niveau des enfants fonction du niveau du caster/cible de cet effet"
+  },
+  {
+    "id": 1020,
+    "effect": "REG : niveau des enfants fonction de la valeur de l'effet déclencheur"
+  },
+  {
+    "id": 1052,
+    "effect": "Gain : Maîtrise Mêlée"
+  },
+  {
+    "id": 1053,
+    "effect": "Gain : Maîtrise Distance"
+  },
+  {
+    "id": 1055,
+    "effect": "Gain : Maîtrise Berserk"
+  },
+  {
+    "id": 1056,
+    "effect": "Perte : Maîtrise Critique"
+  },
+  {
+    "id": 1059,
+    "effect": "Perte : Maîtrise Mêlée"
+  },
+  {
+    "id": 1060,
+    "effect": "Perte : Maîtrise Distance"
+  },
+  {
+    "id": 1061,
+    "effect": "Perte : Maîtrise Berserk"
+  },
+  {
+    "id": 1062,
+    "effect": "Perte : Résistance Critique"
+  },
+  {
+    "id": 1063,
+    "effect": "Perte : Résistance Dos"
+  },
+  {
+    "id": 1068,
+    "effect": "Gain : Maîtrise Élémentaire dans un nombre variable d'éléments"
+  },
+  {
+    "id": 1069,
+    "effect": "Gain : Résistance Élémentaire dans un nombre variable d'éléments"
+  },
+  {
+    "id": 1083,
+    "effect": "Dommage : Lumière"
+  },
+  {
+    "id": 1084,
+    "effect": "Soin : Lumière"
+  },
+  {
+    "id": 2001,
+    "effect": "Job : Modifie la quantité d'objets récoltée"
+  }
+]

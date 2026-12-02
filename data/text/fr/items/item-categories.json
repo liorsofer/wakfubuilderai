@@ -1,0 +1,294 @@
+{
+  "101": {
+    "name": "Hache (Deux mains)",
+    "namePlural": "Haches (Deux mains)"
+  },
+  "103": {
+    "name": "Anneau",
+    "namePlural": "Anneaux"
+  },
+  "108": {
+    "name": "Baguette (Une main)",
+    "namePlural": "Baguettes (Une main)"
+  },
+  "110": {
+    "name": "Epée (Une main)",
+    "namePlural": "Epées (Une main)"
+  },
+  "111": {
+    "name": "Pelle (Deux mains)",
+    "namePlural": "Pelles (Deux mains)"
+  },
+  "112": {
+    "name": "Dague (Seconde main)",
+    "namePlural": "Dagues (Seconde main)"
+  },
+  "113": {
+    "name": "Bâton (Une main)",
+    "namePlural": "Bâtons (Une main)"
+  },
+  "114": {
+    "name": "Marteau (Deux mains)",
+    "namePlural": "Marteaux (Deux mains)"
+  },
+  "115": {
+    "name": "Aiguille (Une main)",
+    "namePlural": "Aiguilles (Une main)"
+  },
+  "117": {
+    "name": "Arc (Deux mains)",
+    "namePlural": "Arcs (Deux mains)"
+  },
+  "119": {
+    "name": "Bottes"
+  },
+  "120": {
+    "name": "Amulette",
+    "namePlural": "Amulettes"
+  },
+  "132": {
+    "name": "Cape",
+    "namePlural": "Capes"
+  },
+  "133": {
+    "name": "Ceinture",
+    "namePlural": "Ceintures"
+  },
+  "134": {
+    "name": "Casque",
+    "namePlural": "Casques"
+  },
+  "136": {
+    "name": "Plastron",
+    "namePlural": "Plastrons"
+  },
+  "138": {
+    "name": "Epaulettes"
+  },
+  "189": {
+    "name": "Bouclier (Seconde main)",
+    "namePlural": "Boucliers (Seconde main)"
+  },
+  "218": {
+    "name": "Sac",
+    "namePlural": "Sacs"
+  },
+  "223": {
+    "name": "Epée (Deux mains)",
+    "namePlural": "Epées (Deux mains)"
+  },
+  "253": {
+    "name": "Bâton (Deux mains)",
+    "namePlural": "Bâtons (Deux mains)"
+  },
+  "254": {
+    "name": "Carte (Une main)",
+    "namePlural": "Cartes (Une main)"
+  },
+  "281": {
+    "name": "Récolte du Mineur",
+    "namePlural": "Récoltes du Mineur"
+  },
+  "282": {
+    "name": "Récolte du Trappeur",
+    "namePlural": "Récoltes du Trappeur"
+  },
+  "294": {
+    "name": "Havre-Gemme",
+    "namePlural": "Havres-Gemmes"
+  },
+  "296": {
+    "name": "Vitrines"
+  },
+  "306": {
+    "name": "Récolte du Forestier",
+    "namePlural": "Récoltes du Forestier"
+  },
+  "308": {
+    "name": "Récolte du Pêcheur",
+    "namePlural": "Récoltes du Pêcheur"
+  },
+  "309": {
+    "name": "Récolte du Paysan",
+    "namePlural": "Récoltes du Paysan"
+  },
+  "313": {
+    "name": "Récolte de l'Herboriste",
+    "namePlural": "Récoltes de l'Herboriste"
+  },
+  "317": {
+    "name": "Clef",
+    "namePlural": "Clefs"
+  },
+  "327": {
+    "name": "Raffinage du Forestier"
+  },
+  "393": {
+    "name": "Raffinage du Paysan"
+  },
+  "415": {
+    "name": "Mobilier du Havre-Sac"
+  },
+  "419": {
+    "name": "Semence",
+    "namePlural": "Semences"
+  },
+  "447": {
+    "name": "Ateliers d'Artisanat"
+  },
+  "449": {
+    "name": "Décoration de Salle Marchande",
+    "namePlural": "Décorations de Salle Marchande"
+  },
+  "463": {
+    "name": "Raffinage de l'Herboriste"
+  },
+  "514": {
+    "name": "Raffinage du Mineur"
+  },
+  "515": {
+    "name": "Décoration de Salle Jardin",
+    "namePlural": "Décorations de Salle Jardin"
+  },
+  "531": {
+    "name": "Ressource de monstres",
+    "namePlural": "Ressources de monstres"
+  },
+  "537": {
+    "name": "Outil",
+    "namePlural": "Outils"
+  },
+  "546": {
+    "name": "Décoration de Havre-Sac",
+    "namePlural": "Décorations de Havre-Sac"
+  },
+  "551": {
+    "name": "Objet de Quête",
+    "namePlural": "Objets de Quête"
+  },
+  "566": {
+    "name": "Décoration de Havre-Sac",
+    "namePlural": "Décorations de Havre-Sac"
+  },
+  "567": {
+    "name": "Raffinage du Pêcheur"
+  },
+  "568": {
+    "name": "Raffinage du Trappeur"
+  },
+  "569": {
+    "name": "Composant Cuisinier",
+    "namePlural": "Composants Cuisinier"
+  },
+  "570": {
+    "name": "Composant Tailleur",
+    "namePlural": "Composants Tailleur"
+  },
+  "571": {
+    "name": "Composant Maître d'Armes",
+    "namePlural": "Composants Maître d'Armes"
+  },
+  "574": {
+    "name": "Composant Maroquinier",
+    "namePlural": "Composants Maroquinier"
+  },
+  "575": {
+    "name": "Composant Armurier",
+    "namePlural": "Composants Armurier"
+  },
+  "576": {
+    "name": "Composant Bijoutier",
+    "namePlural": "Composants Bijoutier"
+  },
+  "577": {
+    "name": "Composant Boulanger",
+    "namePlural": "Composants Boulanger"
+  },
+  "578": {
+    "name": "Composant Ebéniste",
+    "namePlural": "Composants Ebéniste"
+  },
+  "604": {
+    "name": "Panoplie",
+    "namePlural": "Panoplies"
+  },
+  "630": {
+    "name": "Téléportation"
+  },
+  "631": {
+    "name": "Boost métier"
+  },
+  "646": {
+    "name": "Emblème",
+    "namePlural": "Emblèmes"
+  },
+  "652": {
+    "name": "Havre Monde"
+  },
+  "687": {
+    "name": "Fragment de Relique",
+    "namePlural": "Fragments de Reliques"
+  },
+  "701": {
+    "name": "Décoration de Havre-Sac",
+    "namePlural": "Décorations de Havre-Sac"
+  },
+  "702": {
+    "name": "Décoration de Havre-Sac",
+    "namePlural": "Décorations de Havre-Sac"
+  },
+  "719": {
+    "name": "Recette",
+    "namePlural": "Recettes"
+  },
+  "738": {
+    "name": "Transformation",
+    "namePlural": "Transformations"
+  },
+  "739": {
+    "name": "Sioupère-Glou",
+    "namePlural": "Sioupère-Glous"
+  },
+  "745": {
+    "name": "Nourriture"
+  },
+  "746": {
+    "name": "Consommable"
+  },
+  "747": {
+    "name": "Consommable"
+  },
+  "809": {
+    "name": "Récolte diverses",
+    "namePlural": "Récoltes diverses"
+  },
+  "811": {
+    "name": "Enchantement"
+  },
+  "812": {
+    "name": "Parchemin de Sublimation",
+    "namePlural": "Parchemins de Sublimation"
+  },
+  "822": {
+    "name": "Ressource diverse",
+    "namePlural": "Ressources diverses"
+  },
+  "827": {
+    "name": "Apparence de Familiers",
+    "namePlural": "Apparences de Familiers"
+  },
+  "851": {
+    "name": "Raffinage d'Élevage"
+  },
+  "852": {
+    "name": "Ressource d'Élevage",
+    "namePlural": "Ressources d'Élevage"
+  },
+  "853": {
+    "name": "Bâtiments de Havre-Enclos"
+  },
+  "854": {
+    "name": "Archisphère",
+    "namePlural": "Archisphères"
+  }
+}

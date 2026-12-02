@@ -1,0 +1,506 @@
+{
+  "6": {
+    "name": "Api Tree"
+  },
+  "8": {
+    "name": "Birch"
+  },
+  "15": {
+    "name": "Hazel Tree"
+  },
+  "18": {
+    "name": "Barley"
+  },
+  "23": {
+    "name": "Wheat"
+  },
+  "37": {
+    "name": "Primitive Iron"
+  },
+  "60": {
+    "name": "Crowned Thistle"
+  },
+  "76": {
+    "name": "Babbage Plant"
+  },
+  "79": {
+    "name": "Artichoke"
+  },
+  "102": {
+    "name": "Gorsegoyle"
+  },
+  "139": {
+    "name": "Ash"
+  },
+  "150": {
+    "name": "Plain Flax"
+  },
+  "151": {
+    "name": "Reed Stem"
+  },
+  "152": {
+    "name": "Scented Clover"
+  },
+  "162": {
+    "name": "Pooplar"
+  },
+  "174": {
+    "name": "Charm"
+  },
+  "179": {
+    "name": "Cawwot Plant"
+  },
+  "242": {
+    "name": "Finest Sea Salt"
+  },
+  "243": {
+    "name": "Bright Copper"
+  },
+  "252": {
+    "name": "Shoal of Sturgeon"
+  },
+  "253": {
+    "name": "Shoal of Bow Meow Fish"
+  },
+  "254": {
+    "name": "Shoal of Moonfish"
+  },
+  "255": {
+    "name": "Shoal of Dragocarp"
+  },
+  "258": {
+    "name": "Shoal of Crabby Anchovies"
+  },
+  "259": {
+    "name": "Shoal of Loots"
+  },
+  "260": {
+    "name": "Shoal of Salamon"
+  },
+  "263": {
+    "name": "Weeping Willow"
+  },
+  "296": {
+    "name": "Orchid"
+  },
+  "298": {
+    "name": "Tuberbulb"
+  },
+  "315": {
+    "name": "Shoal of Hairy Rays"
+  },
+  "316": {
+    "name": "Shoal of Perch"
+  },
+  "317": {
+    "name": "Baby Redwood"
+  },
+  "330": {
+    "name": "Citronana Tree"
+  },
+  "334": {
+    "name": "Boabob"
+  },
+  "335": {
+    "name": "Dendron"
+  },
+  "347": {
+    "name": "Chestnut Tree"
+  },
+  "349": {
+    "name": "Iriss"
+  },
+  "350": {
+    "name": "Wild Mint"
+  },
+  "351": {
+    "name": "Fuzzy Fern"
+  },
+  "352": {
+    "name": "Nostril Algae"
+  },
+  "353": {
+    "name": "Oats"
+  },
+  "354": {
+    "name": "Melon"
+  },
+  "356": {
+    "name": "Rye"
+  },
+  "357": {
+    "name": "Mottled Mushroom"
+  },
+  "359": {
+    "name": "Classic Carbon"
+  },
+  "360": {
+    "name": "Shadowy Cobalt"
+  },
+  "361": {
+    "name": "Bronze Nugget"
+  },
+  "362": {
+    "name": "Shard of Flint"
+  },
+  "363": {
+    "name": "Rugged Quartz"
+  },
+  "365": {
+    "name": "Wholesome Zinc"
+  },
+  "366": {
+    "name": "Grievous Kroomium"
+  },
+  "369": {
+    "name": "Shoal of Breaded Fish"
+  },
+  "370": {
+    "name": "Shoal of Grawns"
+  },
+  "379": {
+    "name": "Vanilla Rice"
+  },
+  "380": {
+    "name": "Golden Makoffee"
+  },
+  "381": {
+    "name": "Watermelon"
+  },
+  "382": {
+    "name": "Corn"
+  },
+  "384": {
+    "name": "Beans"
+  },
+  "385": {
+    "name": "Funkus"
+  },
+  "386": {
+    "name": "Edelweiss"
+  },
+  "387": {
+    "name": "Cotton"
+  },
+  "388": {
+    "name": "Puffball"
+  },
+  "390": {
+    "name": "Royal Bauxite Ore"
+  },
+  "391": {
+    "name": "Blood Red Amethyst"
+  },
+  "392": {
+    "name": "Koral"
+  },
+  "393": {
+    "name": "Taroudium"
+  },
+  "395": {
+    "name": "Hazy Lead"
+  },
+  "396": {
+    "name": "Tadbole"
+  },
+  "397": {
+    "name": "Creeping Vine"
+  },
+  "398": {
+    "name": "Frozen Wood"
+  },
+  "400": {
+    "name": "Yew"
+  },
+  "401": {
+    "name": "Nodincludid"
+  },
+  "402": {
+    "name": "Shoal of Maskerel"
+  },
+  "403": {
+    "name": "Shoal of Grawfish"
+  },
+  "405": {
+    "name": "Shoal of Chehorses"
+  },
+  "406": {
+    "name": "Shoal of Eels"
+  },
+  "407": {
+    "name": "Shoal of Piri Pirhianas"
+  },
+  "523": {
+    "name": "Black Cawwot Plant"
+  },
+  "532": {
+    "name": "Marmalot"
+  },
+  "533": {
+    "name": "Mythwil"
+  },
+  "552": {
+    "name": "Cactus"
+  },
+  "553": {
+    "name": "Mosscandel"
+  },
+  "554": {
+    "name": "Desert Truffle"
+  },
+  "555": {
+    "name": "Mushray"
+  },
+  "556": {
+    "name": "Aloa Vera"
+  },
+  "557": {
+    "name": "Venutian"
+  },
+  "558": {
+    "name": "Sandy Ore"
+  },
+  "559": {
+    "name": "Black Gold Ore"
+  },
+  "560": {
+    "name": "Shoal of Scincus"
+  },
+  "562": {
+    "name": "Shoal of Hydawheys"
+  },
+  "569": {
+    "name": "Blood Elderberry"
+  },
+  "570": {
+    "name": "Sylvan Pine"
+  },
+  "571": {
+    "name": "Double Carat Sapphire"
+  },
+  "572": {
+    "name": "Sovereign Titanium Ore"
+  },
+  "575": {
+    "name": "Jollyflower"
+  },
+  "576": {
+    "name": "Sunflower"
+  },
+  "577": {
+    "name": "Eterny"
+  },
+  "578": {
+    "name": "Kamamile"
+  },
+  "579": {
+    "name": "Shoal of Troutuna"
+  },
+  "580": {
+    "name": "Hammer Shark"
+  },
+  "589": {
+    "name": "Dry Pine"
+  },
+  "590": {
+    "name": "Volcanic Plant"
+  },
+  "591": {
+    "name": "Strawberry"
+  },
+  "592": {
+    "name": "Sryanide Ore"
+  },
+  "593": {
+    "name": "Vandame"
+  },
+  "599": {
+    "name": "Dark Carbon"
+  },
+  "600": {
+    "name": "Amber"
+  },
+  "601": {
+    "name": "Kokonut"
+  },
+  "602": {
+    "name": "Divi Divi"
+  },
+  "603": {
+    "name": "Shoal of Knemo"
+  },
+  "604": {
+    "name": "Troubled Waters"
+  },
+  "605": {
+    "name": "Palm Rod"
+  },
+  "606": {
+    "name": "Maniok"
+  },
+  "607": {
+    "name": "Tahitiare"
+  },
+  "608": {
+    "name": "Grace"
+  },
+  "612": {
+    "name": "Cherry Tree"
+  },
+  "613": {
+    "name": "Pumpkin"
+  },
+  "614": {
+    "name": "Death Cap"
+  },
+  "615": {
+    "name": "Mercury"
+  },
+  "616": {
+    "name": "Shoal of Sea Boowolves"
+  },
+  "643": {
+    "name": "Precious Stones"
+  },
+  "644": {
+    "name": "Mahogany"
+  },
+  "645": {
+    "name": "Bramble"
+  },
+  "646": {
+    "name": "Sweat Jute"
+  },
+  "647": {
+    "name": "Chili"
+  },
+  "648": {
+    "name": "Momoss"
+  },
+  "649": {
+    "name": "Nettles"
+  },
+  "650": {
+    "name": "Silver"
+  },
+  "651": {
+    "name": "Obsidian"
+  },
+  "652": {
+    "name": "Salamander"
+  },
+  "653": {
+    "name": "Fish Bone"
+  },
+  "717": {
+    "name": "Mystical Sakura"
+  },
+  "761": {
+    "name": "Carya"
+  },
+  "762": {
+    "name": "Twisted Seaweed"
+  },
+  "763": {
+    "name": "Iced Cranberry"
+  },
+  "764": {
+    "name": "Hactus"
+  },
+  "765": {
+    "name": "Delphes Inium"
+  },
+  "766": {
+    "name": "Flowerflake"
+  },
+  "767": {
+    "name": "Frozen Garnet"
+  },
+  "768": {
+    "name": "Zircon"
+  },
+  "769": {
+    "name": "Schrymp"
+  },
+  "770": {
+    "name": "Oyster"
+  },
+  "781": {
+    "name": "Despair Tree"
+  },
+  "782": {
+    "name": "Nonbeeching"
+  },
+  "783": {
+    "name": "Demon Fruit"
+  },
+  "784": {
+    "name": "Evil Bean"
+  },
+  "785": {
+    "name": "Demonic Galinsoga"
+  },
+  "786": {
+    "name": "Thistlominator"
+  },
+  "787": {
+    "name": "Void Stone"
+  },
+  "788": {
+    "name": "Symbiotic Stone"
+  },
+  "789": {
+    "name": "Spitefish"
+  },
+  "790": {
+    "name": "Deceptifish"
+  },
+  "802": {
+    "name": "Wakfu Tree"
+  },
+  "824": {
+    "name": "Wakfu Tree"
+  },
+  "825": {
+    "name": "Celestial Flower"
+  },
+  "826": {
+    "name": "Al Howin Tree"
+  },
+  "833": {
+    "name": "Test Birch"
+  },
+  "834": {
+    "name": "Test Nettles"
+  },
+  "835": {
+    "name": "Sea Boss"
+  },
+  "836": {
+    "name": "Lunafish"
+  },
+  "837": {
+    "name": "Bloodiflower"
+  },
+  "838": {
+    "name": "Grambo Root"
+  },
+  "839": {
+    "name": "Zircomet"
+  },
+  "840": {
+    "name": "Fragmonnite"
+  },
+  "841": {
+    "name": "Primaniola"
+  },
+  "842": {
+    "name": "Rozen"
+  },
+  "843": {
+    "name": "Astracacia"
+  },
+  "844": {
+    "name": "Luzyl"
+  }
+}

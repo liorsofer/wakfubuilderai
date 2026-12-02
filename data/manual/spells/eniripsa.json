@@ -1,0 +1,275 @@
+{
+  "class": "Eniripsa",
+  "wiki": "https://wakfu.wiki.gg/wiki/Eniripsa",
+  "pageLastEdited": "3 October 2026",
+  "latestVersionOnPage": "1.92",
+  "source": "wakfu.wiki.gg, read 29 Nov 2026. Damage values are min-max (level 1 - max spell level). Not checked in game.",
+  "checkedInGame": false,
+  "spells": [
+    {
+      "name": "Alternative Cure",
+      "element": "fire",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Healing: 4-33. Target gets 20% of the Eniripsa's heals on others until at 100% HP"
+    },
+    {
+      "name": "Heal-splosion",
+      "element": "fire",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Damage: 3-83 in an area. Sadist Mark: Fire damage around the target when KO'd"
+    },
+    {
+      "name": "Guardian Fire",
+      "element": "fire",
+      "level": 9,
+      "cost": "4 AP",
+      "effect": "Healing: 8-61. Triad Mark: healed again if it falls below 50% max HP"
+    },
+    {
+      "name": "Corrosive Heal",
+      "element": "fire",
+      "level": 15,
+      "cost": "5 AP, 1 WP",
+      "effect": "Damage: 5-164. Hammle Mark (+1 Lvl) boosts the next three single-target damage spells and redistributes damage as healing"
+    },
+    {
+      "name": "Purifying Flame",
+      "element": "fire",
+      "level": 21,
+      "cost": "3 AP",
+      "effect": "Healing: 6-50 / Damage: 3-91. Refund Mark (Lvl 6-42); at 80%+ HP becomes a cross"
+    },
+    {
+      "name": "Invigoration",
+      "element": "water",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Healing: 4-35, Dodge: 1-49 / Damage: 2-65. Long range"
+    },
+    {
+      "name": "Healing Word",
+      "element": "water",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Healing: 6-50, Range +1 (max 3) for one turn / Damage: 3-91"
+    },
+    {
+      "name": "Infusion",
+      "element": "water",
+      "level": 11,
+      "cost": "4 AP",
+      "effect": "Healing: 4-33 + 4-33 at start of turn for 3 turns (stackable) / Damage: 4-121"
+    },
+    {
+      "name": "Revitalization",
+      "element": "water",
+      "level": 17,
+      "cost": "3 AP",
+      "effect": "Healing: 6-42 (cross), ally +10% damage inflicted (max 20%) / Damage: 3-76. At 80%+ HP: circle"
+    },
+    {
+      "name": "Regeneration",
+      "element": "water",
+      "level": 23,
+      "cost": "5 AP, 1 WP",
+      "effect": "Healing: 12-100 (target and caster), caster +20% heals performed (1 turn) / Damage: 6-182. Through obstacles"
+    },
+    {
+      "name": "Anatomy",
+      "element": "air",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Target above 80% HP: Damage: 5-152, otherwise 3-91. Penetrates Armor"
+    },
+    {
+      "name": "Psychosis",
+      "element": "air",
+      "level": 7,
+      "cost": "3 AP, 1 WP",
+      "effect": "Damage: 3-83 (cross). -20% damage inflicted and -20% Critical Hit (1 turn)"
+    },
+    {
+      "name": "Cross-Airs",
+      "element": "air",
+      "level": 13,
+      "cost": "2 AP",
+      "effect": "Damage: 2-60. Painful Collisions (Lvl 1-30): 1-30 on collision"
+    },
+    {
+      "name": "Infected Flask",
+      "element": "air",
+      "level": 19,
+      "cost": "4 AP, 2 WP",
+      "effect": "Damage: 4-102, 100% health steal. Gangrene (Lvl 4-102): repeats at end of the target's turn"
+    },
+    {
+      "name": "Lethargy",
+      "element": "air",
+      "level": 25,
+      "cost": "5 AP",
+      "effect": "Damage: 5-164. At 80%+ HP: +2-65 damage and 2-65 self-damage"
+    },
+    {
+      "name": "Against Nature",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 WP",
+      "effect": "Toggle: heal stats become damage stats (% heals → % damage, Healing Mastery → Elemental Mastery), -50% extra heals"
+    },
+    {
+      "name": "Coney",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Summons a Coney (Darth Coney with Against Nature); becomes a Super Coney next turn (2 WP)"
+    },
+    {
+      "name": "Repulsion",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Pushes 2 cells. With Against Nature: +1 Range and pushes 1 cell around the target"
+    },
+    {
+      "name": "Eniraser",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP, 1 WP",
+      "effect": "Revives a KO'd ally with 30% max HP. Once per ally per fight"
+    },
+    {
+      "name": "Fountain of Youth",
+      "element": "neutral",
+      "level": 15,
+      "cost": "2 AP, 2 MP",
+      "effect": "-20% HP, 15% heals performed, 3 Dodge (2 turns)"
+    },
+    {
+      "name": "Bond of Friendship",
+      "element": "neutral",
+      "level": 30,
+      "cost": "2 AP, 1 WP",
+      "effect": "Ally gains damage inflicted and resistance when hit for 3%+ max HP. One per team"
+    },
+    {
+      "name": "Transcendence",
+      "element": "neutral",
+      "level": 45,
+      "cost": "1 AP, 2 WP",
+      "effect": "Target loses all AP but is immune to damage for one turn. Once per fight"
+    },
+    {
+      "name": "Ban",
+      "element": "neutral",
+      "level": 60,
+      "cost": "2 AP",
+      "effect": "Removes 10% of caster's max HP in Armor and heals the Eniripsa that much. Incurable (Against Nature) or Crumbly (Lvl 5)"
+    },
+    {
+      "name": "Life-Saving Fountain",
+      "element": "neutral",
+      "level": 90,
+      "cost": "2 WP",
+      "effect": "Glyph: Light heals 1-25 to allies and enemies"
+    }
+  ],
+  "passives": [
+    {
+      "name": "Serial Marker",
+      "level": 10,
+      "effect": "Per mark placed: heals 2 in a 2-cell cross around the target. Fire spells +1 min Range, non-modifiable"
+    },
+    {
+      "name": "Vital Climax",
+      "level": 10,
+      "effect": "30% Heals received. HP condition becomes 100% HP"
+    },
+    {
+      "name": "Puncture",
+      "level": 15,
+      "effect": "At 80%+ HP: 30% Heals performed; takes 10% of heals performed as damage"
+    },
+    {
+      "name": "Precision Marking",
+      "level": 20,
+      "effect": "One mark of each type at a time. Triggering or consuming a mark: Propagator +10% of level"
+    },
+    {
+      "name": "Vampiripsa",
+      "level": 25,
+      "effect": "Propagator: -25% damage inflicted; steals 50% of Propagator damage"
+    },
+    {
+      "name": "Radiance",
+      "level": 30,
+      "effect": "End of turn per 2 Propagator levels: heals 1 in a circle. Propagator removed"
+    },
+    {
+      "name": "Presence",
+      "level": 35,
+      "effect": "End of turn isolated (3 cells): 2 MP (1 turn), lose Propagator. Otherwise +20% of level Propagator"
+    },
+    {
+      "name": "Doctor Without Barriers",
+      "level": 40,
+      "effect": "Propagator grows after damage instead of heals; boosts the next single-target heal"
+    },
+    {
+      "name": "Single Heal",
+      "level": 45,
+      "effect": "First single-target heal each turn +11; later heals -30% (1 turn)"
+    },
+    {
+      "name": "Super Coney II",
+      "level": 50,
+      "effect": "Coney: 2-turn cooldown, instant Super Coney that dies at end of turn"
+    },
+    {
+      "name": "Transgression",
+      "level": 55,
+      "effect": "With Against Nature: +75 Elemental Resistance, -2 max Range on elemental spells"
+    },
+    {
+      "name": "Delay",
+      "level": 60,
+      "effect": "Direct heals halved; each heal applies Delay (heals at start of turn)"
+    },
+    {
+      "name": "Wind Elixir",
+      "level": 65,
+      "effect": "3 Dodge per Propagator level; consuming it: -3 Lock per level on target. Lock 0 at fight start"
+    },
+    {
+      "name": "Apprentice Alchemist",
+      "level": 70,
+      "effect": "Propagator triggered: steals 1 MP. Propagator generation halved"
+    },
+    {
+      "name": "Anabarul Mark",
+      "level": 80,
+      "effect": "Repulsion triggers marks immediately but no longer pushes marked targets"
+    },
+    {
+      "name": "All for Me",
+      "level": 85,
+      "effect": "HP bonus: 800% of level. Coney max Range 1"
+    },
+    {
+      "name": "Unnatural Paradox",
+      "level": 90,
+      "effect": "Propagator generation doubled; Unnatural Remedies no longer raise it"
+    },
+    {
+      "name": "Ambivalence",
+      "level": 95,
+      "effect": "Against Nature 1-3 Range. Ally: -30% healing resistance, caster +30% heals (1 turn). Enemy: takes 20% of single-target healing"
+    },
+    {
+      "name": "Still Life",
+      "level": 100,
+      "effect": "Coney costs 3 AP; on death summons a Still Life glyph granting Range"
+    }
+  ]
+}

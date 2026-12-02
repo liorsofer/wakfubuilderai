@@ -1,0 +1,287 @@
+{
+  "class": "Rogue",
+  "wiki": "https://wakfu.wiki.gg/wiki/Rogue",
+  "pageLastEdited": "3 October 2026",
+  "latestVersionOnPage": "Hotfix 1.91.3",
+  "source": "wakfu.wiki.gg, read 29 Nov 2026. Damage values are min-max (level 1 - max spell level). Not checked in game.",
+  "checkedInGame": false,
+  "spells": [
+    {
+      "name": "Barbed Fire",
+      "element": "fire",
+      "level": null,
+      "cost": "4 AP",
+      "effect": "Damage: 4-121, cross (size 3). On a bomb: larger, pulls targets to the bomb"
+    },
+    {
+      "name": "Sticky Bomb",
+      "element": "fire",
+      "level": null,
+      "cost": "2 AP, 1 WP",
+      "effect": "Sticky Bomb (Lvl 4-111): explodes on death or after 3 turns for 4-111"
+    },
+    {
+      "name": "Execution",
+      "element": "fire",
+      "level": 9,
+      "cost": "3 AP",
+      "effect": "-50 Elemental Resistance; Damage: 5-98. Kill on the Rogue's turn: +2 AP and Powder"
+    },
+    {
+      "name": "Crosswise",
+      "element": "fire",
+      "level": 15,
+      "cost": "2 AP",
+      "effect": "Damage: 2-65, diagonal; pulls aligned bombs 5 cells"
+    },
+    {
+      "name": "Perforation",
+      "element": "fire",
+      "level": 21,
+      "cost": "5 AP, 1 WP",
+      "effect": "Damage: 6-197 (+3-98 on Armor). Escapist: ranged; Sneaky: melee"
+    },
+    {
+      "name": "Machine Gun",
+      "element": "earth",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Damage: 3-98; the Rogue moves away 2. On a bomb: teleport it 2 farther"
+    },
+    {
+      "name": "Blunderbuss",
+      "element": "earth",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Damage: 3-91; push 2. Escapist: cone (size 2)"
+    },
+    {
+      "name": "Encumbering Shot",
+      "element": "earth",
+      "level": 11,
+      "cost": "4 AP",
+      "effect": "Damage: 4-131; -3 MP. On a bomb: line (size 3)"
+    },
+    {
+      "name": "Boomerang Dagger",
+      "element": "earth",
+      "level": 17,
+      "cost": "3 AP",
+      "effect": "Damage: 3-91; Dagger Return levels"
+    },
+    {
+      "name": "Pulsar",
+      "element": "earth",
+      "level": 23,
+      "cost": "2 AP, 1 WP",
+      "effect": "Self: Pulsar +1. Other: Damage 3-91 +3-91 per Pulsar level"
+    },
+    {
+      "name": "Slap Shot",
+      "element": "air",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Damage: 2-55; +1 MP (1 turn). On a bomb: ±1 level"
+    },
+    {
+      "name": "Cheating",
+      "element": "air",
+      "level": 7,
+      "cost": "3 AP",
+      "effect": "Damage: 3-83, 100% health steal. On a bomb: switch places"
+    },
+    {
+      "name": "Longsword",
+      "element": "air",
+      "level": 13,
+      "cost": "4 AP",
+      "effect": "Damage: 5-164. Sneaky Blade (Lvl 2-82) on next mode change"
+    },
+    {
+      "name": "Carbine",
+      "element": "air",
+      "level": 13,
+      "cost": "4 AP",
+      "effect": "Damage: 4-102; 2 rebounds 5-127 and 6-153; bombs +10%"
+    },
+    {
+      "name": "Obliteration",
+      "element": "air",
+      "level": 25,
+      "cost": "4 AP, 1 WP",
+      "effect": "Damage: 4-111; +4% per bomb level exploded since last use (max 200)"
+    },
+    {
+      "name": "Detonation",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 AP",
+      "effect": "Chain-explodes bombs (radius 2); bombs +20% damage"
+    },
+    {
+      "name": "Boombot",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Summons a Boombot (max 1)"
+    },
+    {
+      "name": "Ruse",
+      "element": "neutral",
+      "level": null,
+      "cost": "2 AP, 1 WP",
+      "effect": "Self: free, toggles Escapist/Sneaky. Fighter: switch places. Bomb: +3 levels"
+    },
+    {
+      "name": "Dynamite",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 WP",
+      "effect": "Places a level-1 bomb (element from masteries); +1 level per Dynamite level"
+    },
+    {
+      "name": "Boot",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 AP, 1 WP",
+      "effect": "Moves the closest aligned bomb; on self/bomb: push 1 around"
+    },
+    {
+      "name": "Smoke Bombs",
+      "element": "neutral",
+      "level": 15,
+      "cost": "1 WP",
+      "effect": "Ally: -20% ranged damage received. Enemy: -20% ranged damage inflicted. No line-of-sight block (1 turn)"
+    },
+    {
+      "name": "Claw",
+      "element": "neutral",
+      "level": 30,
+      "cost": "1 MP, 1 WP",
+      "effect": "Escapist: move next to target. Sneaky: pull target and move behind it"
+    },
+    {
+      "name": "Evanescence",
+      "element": "neutral",
+      "level": 45,
+      "cost": "2 AP, 1 WP",
+      "effect": "Teleport across a bomb; next spell in the other mode +Light Damage 3-91"
+    },
+    {
+      "name": "Magnet",
+      "element": "neutral",
+      "level": 60,
+      "cost": "2 WP",
+      "effect": "On a bomb: attracts all aligned fighters 3 cells"
+    },
+    {
+      "name": "Fusillade",
+      "element": "neutral",
+      "level": 90,
+      "cost": "3 AP",
+      "effect": "All bombs explode; per bomb +10% direct damage and +1 MP (2 turns)"
+    }
+  ],
+  "passives": [
+    {
+      "name": "Powder Trail",
+      "level": 10,
+      "effect": "Summoning a bomb: Armor 5% max HP instead of 1 MP"
+    },
+    {
+      "name": "Boomarogue",
+      "level": 10,
+      "effect": "Boombot +2 AP and +2 MP, can target others, dies at end of its turn"
+    },
+    {
+      "name": "Explobomb",
+      "level": 15,
+      "effect": "Bombs explode when destroyed"
+    },
+    {
+      "name": "Pyrotechnist",
+      "level": 20,
+      "effect": "Bombs +2 levels when summoned, no evolution; 1 bomb per element per turn"
+    },
+    {
+      "name": "Fugitive",
+      "level": 25,
+      "effect": "Start of turn: swap with the nearest bomb (4 cells), stabilize it, heal 10% max HP"
+    },
+    {
+      "name": "Blade Master",
+      "level": 30,
+      "effect": "Dagger Return damage doubled; less Powder"
+    },
+    {
+      "name": "Elemental Bombs",
+      "level": 35,
+      "effect": "Explosion: Incurable, -2 MP, -1 Range (1 turn, max 3); bomb max level 6"
+    },
+    {
+      "name": "Reinforced Tunic",
+      "level": 40,
+      "effect": "Immune to allied bombs; end of turn per adjacent bomb: +30 Elemental Resistance (1 turn)"
+    },
+    {
+      "name": "Bomber Fan",
+      "level": 45,
+      "effect": "Bomb explodes: +1 AP (1 turn); bombs have 1 HP"
+    },
+    {
+      "name": "Surprise Shot",
+      "level": 50,
+      "effect": "Mode switch: Surprise Shot (Lvl 3-91) on the next elemental spell; Ruse Range 0"
+    },
+    {
+      "name": "Great Escape",
+      "level": 55,
+      "effect": "Ruse on self swaps with the farthest bomb (6 cells) and triggers it"
+    },
+    {
+      "name": "Rogue Master",
+      "level": 60,
+      "effect": "Start of turn: Rogue Master +1 (max 5); Ruse 2-turn cooldown"
+    },
+    {
+      "name": "Powder Keg",
+      "level": 65,
+      "effect": "+2 Powder; Dagger Return single-target"
+    },
+    {
+      "name": "Rusty Blade",
+      "level": 70,
+      "effect": "Escapist: elemental spells generate Rusty Blade, fixed range. Sneaky: consume it for Tetanus"
+    },
+    {
+      "name": "Minesweeper",
+      "level": 75,
+      "effect": "Ruse on a bomb costs no AP and doesn't level it"
+    },
+    {
+      "name": "Powder Wall",
+      "level": 80,
+      "effect": "Two aligned bombs under 5 cells apart form a damaging Powder Wall"
+    },
+    {
+      "name": "Kaboom",
+      "level": 85,
+      "effect": "Dynamite on fighters: ally +6% damage per level, enemy +8% explosion damage taken (1 turn, max 5)"
+    },
+    {
+      "name": "Jackpot",
+      "level": 90,
+      "effect": "Once per turn in Sneaky: swap with the first bomb placed and back at end of turn"
+    },
+    {
+      "name": "Tactician",
+      "level": 95,
+      "effect": "Moving a bomb: +1 AP, bomb -1 level (max 6 AP per turn)"
+    },
+    {
+      "name": "Time Bomb",
+      "level": 100,
+      "effect": "Sneaky: places a glyph that becomes a bomb (+2 levels) next turn"
+    }
+  ]
+}

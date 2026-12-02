@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project
+.idea/
+.vscode/
+node_modules/
+.env.*
+!.env.example
+Thumbs.db
+desktop.ini
+.DS_Store
+# raw downloads, re-created by scripts/sync.py
+wakfu-data/

@@ -1,0 +1,889 @@
+{
+  "7870": {
+    "name": "Burbujeo"
+  },
+  "2514": {
+    "name": "Vivacidad 90%"
+  },
+  "7714": {
+    "name": "Temeridad"
+  },
+  "5252": {
+    "name": "Sangre del Martirio"
+  },
+  "5253": {
+    "name": "Seh"
+  },
+  "6005": {
+    "name": "Velocidad"
+  },
+  "8784": {
+    "name": "Dofus Ébano"
+  },
+  "5216": {
+    "name": "Directivas"
+  },
+  "9070": {
+    "name": "Sello de Wakfu"
+  },
+  "5987": {
+    "name": "Determinación"
+  },
+  "7255": {
+    "name": "Control del Espacio II"
+  },
+  "6007": {
+    "name": "Buena Acción"
+  },
+  "8499": {
+    "name": "Quemadura Secundaria"
+  },
+  "6926": {
+    "name": "Revigorización"
+  },
+  "6815": {
+    "name": "Wakfu Berserker"
+  },
+  "5985": {
+    "name": "Emboscada"
+  },
+  "1616": {
+    "name": "Emblema de tymador"
+  },
+  "7722": {
+    "name": "Conservación"
+  },
+  "9373": {
+    "name": "Fuerza Púrpura"
+  },
+  "8375": {
+    "name": "Cota Singular"
+  },
+  "6930": {
+    "name": "Crítico táctico"
+  },
+  "8493": {
+    "name": "Balanza Crítica"
+  },
+  "6026": {
+    "name": "Influjo"
+  },
+  "6731": {
+    "name": "Dofus Turquesa"
+  },
+  "1609": {
+    "name": "Emblema de ocra"
+  },
+  "6033": {
+    "name": "Clamor"
+  },
+  "8381": {
+    "name": "Petulancia"
+  },
+  "5073": {
+    "name": "Inflexible"
+  },
+  "8387": {
+    "name": "Voluntad Indirecta"
+  },
+  "2848": {
+    "name": "Traje del Festival del Agua"
+  },
+  "6022": {
+    "name": "Terquedad"
+  },
+  "2513": {
+    "name": "Recuperación 33%"
+  },
+  "7865": {
+    "name": "Interceptación"
+  },
+  "5984": {
+    "name": "Sanación"
+  },
+  "6813": {
+    "name": "Respuesta ardiente"
+  },
+  "6014": {
+    "name": "Escapatoria lenta"
+  },
+  "8392": {
+    "name": "Guardado del Wakfu"
+  },
+  "5444": {
+    "name": "Ciencia del Posicionamiento"
+  },
+  "1348": {
+    "name": "Ytudondeta"
+  },
+  "8395": {
+    "name": "Valor Añadido"
+  },
+  "6331": {
+    "name": "Tolerancia"
+  },
+  "8494": {
+    "name": "Consuelo Crítico"
+  },
+  "9073": {
+    "name": "Castigo"
+  },
+  "7867": {
+    "name": "Huida"
+  },
+  "6032": {
+    "name": "Prosperidad"
+  },
+  "6329": {
+    "name": "Lobo Solitario"
+  },
+  "5174": {
+    "name": "Alternancia II"
+  },
+  "5989": {
+    "name": "Solidez"
+  },
+  "5077": {
+    "name": "Desenlace"
+  },
+  "5999": {
+    "name": "Dimensionalidad"
+  },
+  "6811": {
+    "name": "Arma sólida"
+  },
+  "6037": {
+    "name": "Experto en Anticipación"
+  },
+  "6821": {
+    "name": "Experto en armas ligeras"
+  },
+  "6822": {
+    "name": "Arcanos"
+  },
+  "5249": {
+    "name": "Manejo: Daga"
+  },
+  "6008": {
+    "name": "Vivacidad"
+  },
+  "6020": {
+    "name": "Barrera en Melé"
+  },
+  "6706": {
+    "name": "Furia II"
+  },
+  "7861": {
+    "name": "Fuerza Vital"
+  },
+  "8521": {
+    "name": "Ventilación"
+  },
+  "7088": {
+    "name": "Peso Pluma"
+  },
+  "6712": {
+    "name": "Resurrección"
+  },
+  "5082": {
+    "name": "Robusto"
+  },
+  "8508": {
+    "name": "Ventilación Secundaria"
+  },
+  "8385": {
+    "name": "Medida II"
+  },
+  "8400": {
+    "name": "Cáscara"
+  },
+  "7875": {
+    "name": "Distribución"
+  },
+  "8376": {
+    "name": "Calibrado II"
+  },
+  "8386": {
+    "name": "Voluntad Directa"
+  },
+  "6824": {
+    "name": "Vuelta vital"
+  },
+  "6929": {
+    "name": "Anticipación ofensiva"
+  },
+  "6001": {
+    "name": "Devolución de PA"
+  },
+  "7879": {
+    "name": "Abnegación"
+  },
+  "7876": {
+    "name": "Constante II"
+  },
+  "7873": {
+    "name": "Cara-a-cara"
+  },
+  "6827": {
+    "name": "Longitud de armadura"
+  },
+  "6011": {
+    "name": "Ruina cíclica"
+  },
+  "7717": {
+    "name": "Locura Vampírica"
+  },
+  "5175": {
+    "name": "Brisa"
+  },
+  "8393": {
+    "name": "Escudo Dorsal"
+  },
+  "8367": {
+    "name": "Arrogancia"
+  },
+  "8391": {
+    "name": "Escudo Crítico"
+  },
+  "8490": {
+    "name": "Control del Tiempo"
+  },
+  "5443": {
+    "name": "Salud de hierro"
+  },
+  "6036": {
+    "name": "Longitud"
+  },
+  "6031": {
+    "name": "Devolución de PM"
+  },
+  "5158": {
+    "name": "Manejo: Dos manos"
+  },
+  "8368": {
+    "name": "Modularidad"
+  },
+  "9067": {
+    "name": "Guardado Crítico"
+  },
+  "7079": {
+    "name": "Preparación Crítica"
+  },
+  "7106": {
+    "name": "Dofub'huritu"
+  },
+  "1354": {
+    "name": "Aura del Amor"
+  },
+  "6017": {
+    "name": "Espinas"
+  },
+  "9071": {
+    "name": "Anticipación Única"
+  },
+  "9370": {
+    "name": "Furor Púrpura"
+  },
+  "6826": {
+    "name": "Ser sensible"
+  },
+  "7256": {
+    "name": "Inflexibilidad II"
+  },
+  "8251": {
+    "name": "Dofus Marfil"
+  },
+  "6002": {
+    "name": "Aguante"
+  },
+  "6842": {
+    "name": "Coraje"
+  },
+  "7856": {
+    "name": "Provecho"
+  },
+  "7075": {
+    "name": "Combate Cercano"
+  },
+  "7069": {
+    "name": "Pacto de Anathar I"
+  },
+  "9364": {
+    "name": "Dofus Púrpura"
+  },
+  "1610": {
+    "name": "Emblema de sacrógrito"
+  },
+  "6708": {
+    "name": "Control del Espacio"
+  },
+  "6817": {
+    "name": "Robo de placaje"
+  },
+  "8399": {
+    "name": "Represalias"
+  },
+  "6828": {
+    "name": "Altruismo"
+  },
+  "6330": {
+    "name": "Secreto de la Vida"
+  },
+  "6004": {
+    "name": "Fragmentos de Luna"
+  },
+  "8132": {
+    "name": "Adrezo"
+  },
+  "1619": {
+    "name": "Emblema de osamodas"
+  },
+  "5993": {
+    "name": "Reprobación"
+  },
+  "8374": {
+    "name": "Más Allá del Parapeto"
+  },
+  "4570": {
+    "name": "Dofus Prismático",
+    "description": "Otorga +2 PA cada dos turnos."
+  },
+  "8388": {
+    "name": "Acribia"
+  },
+  "7077": {
+    "name": "Armadura Pesada"
+  },
+  "2570": {
+    "name": "Muralla 75%"
+  },
+  "8498": {
+    "name": "Últimas Resistencias"
+  },
+  "2505": {
+    "name": "Fortificación"
+  },
+  "5886": {
+    "name": "Eternidad"
+  },
+  "9060": {
+    "name": "Adrezo Secundario"
+  },
+  "9072": {
+    "name": "Absolución"
+  },
+  "6711": {
+    "name": "Energía Ancestral"
+  },
+  "6018": {
+    "name": "Esquiva Berserker"
+  },
+  "9064": {
+    "name": "Juicio"
+  },
+  "7719": {
+    "name": "Acumulación"
+  },
+  "6009": {
+    "name": "Crítico Berserker"
+  },
+  "8131": {
+    "name": "Alocentrismo"
+  },
+  "2572": {
+    "name": "Recuperación 66%"
+  },
+  "2512": {
+    "name": "Rabia"
+  },
+  "2064": {
+    "name": "Insignia de los santos"
+  },
+  "1621": {
+    "name": "Emblema de sram"
+  },
+  "7881": {
+    "name": "Voluntad de Hierro"
+  },
+  "8372": {
+    "name": "Vehemencia"
+  },
+  "6933": {
+    "name": "Pretensión"
+  },
+  "6034": {
+    "name": "Focalización"
+  },
+  "7071": {
+    "name": "Pacto de Anathar III"
+  },
+  "1612": {
+    "name": "Emblema de aniripsa"
+  },
+  "6834": {
+    "name": "Media vuelta"
+  },
+  "6927": {
+    "name": "Precaución"
+  },
+  "1608": {
+    "name": "Emblema de yopuka"
+  },
+  "8402": {
+    "name": "Ruptura Violenta"
+  },
+  "5990": {
+    "name": "Firmeza"
+  },
+  "6931": {
+    "name": "Neutralidad"
+  },
+  "7864": {
+    "name": "Evasión"
+  },
+  "8403": {
+    "name": "Ruptura PA"
+  },
+  "6021": {
+    "name": "Persistencia"
+  },
+  "6825": {
+    "name": "Destrucción"
+  },
+  "6707": {
+    "name": "Pilar"
+  },
+  "6637": {
+    "name": "Retirada de PW"
+  },
+  "1614": {
+    "name": "Emblema de xelor"
+  },
+  "5079": {
+    "name": "Alternancia"
+  },
+  "8497": {
+    "name": "Última Cura"
+  },
+  "8502": {
+    "name": "Congelación Secundaria"
+  },
+  "8383": {
+    "name": "Pesadez Involuntaria"
+  },
+  "1482": {
+    "name": "Traje de Ghul"
+  },
+  "1620": {
+    "name": "Emblema de steamer"
+  },
+  "8520": {
+    "name": "Telurismo"
+  },
+  "5992": {
+    "name": "Topología"
+  },
+  "5885": {
+    "name": "Inversión"
+  },
+  "8496": {
+    "name": "Última Armadura"
+  },
+  "5076": {
+    "name": "Preciso"
+  },
+  "8505": {
+    "name": "Telurismo Secundario"
+  },
+  "5983": {
+    "name": "Carnicería"
+  },
+  "6039": {
+    "name": "Influjo lento"
+  },
+  "6027": {
+    "name": "Furor"
+  },
+  "8390": {
+    "name": "Escapatoria Continua"
+  },
+  "8492": {
+    "name": "Medida III"
+  },
+  "5081": {
+    "name": "Brasero"
+  },
+  "6024": {
+    "name": "Anticipación Berserker"
+  },
+  "6090": {
+    "name": "Sanación"
+  },
+  "7073": {
+    "name": "Pacto de Anathar V"
+  },
+  "5450": {
+    "name": "Stasificación"
+  },
+  "6013": {
+    "name": "Estragos secundarios"
+  },
+  "6041": {
+    "name": "Experto en Golpes Críticos"
+  },
+  "2571": {
+    "name": "Berserk 75%"
+  },
+  "5445": {
+    "name": "Anatomía"
+  },
+  "6814": {
+    "name": "Influjo del Wakfu"
+  },
+  "6818": {
+    "name": "Robo de esquiva"
+  },
+  "1618": {
+    "name": "Emblema de feca"
+  },
+  "8384": {
+    "name": "Pilar II"
+  },
+  "8382": {
+    "name": "Ahínco"
+  },
+  "5074": {
+    "name": "Constante"
+  },
+  "6025": {
+    "name": "Pozo de Vitalidad"
+  },
+  "6709": {
+    "name": "Longevidad"
+  },
+  "751": {
+    "name": "Ardiente",
+    "description": "Cuando comienzas tu turno, los enemigos que tengas en cuerpo a cuerpo sufren daños."
+  },
+  "9077": {
+    "name": "Emblema de Relojero V"
+  },
+  "7868": {
+    "name": "Interposición"
+  },
+  "5250": {
+    "name": "Exceso"
+  },
+  "5449": {
+    "name": "Concentración Elemental"
+  },
+  "7863": {
+    "name": "Influjo Paradójico"
+  },
+  "8489": {
+    "name": "Cota Singular"
+  },
+  "6812": {
+    "name": "Potencia bruta"
+  },
+  "6012": {
+    "name": "Placaje Berserker"
+  },
+  "1615": {
+    "name": "Emblema de anutrof"
+  },
+  "7258": {
+    "name": "Asimilación"
+  },
+  "9078": {
+    "name": "Emblema de Relojero VI"
+  },
+  "5980": {
+    "name": "Ruina"
+  },
+  "1284": {
+    "name": "Makabranillo Ksión"
+  },
+  "8394": {
+    "name": "Propagación"
+  },
+  "8398": {
+    "name": "Sanguinolencia"
+  },
+  "6832": {
+    "name": "Mano aliada"
+  },
+  "8379": {
+    "name": "Lunático II"
+  },
+  "5981": {
+    "name": "Devastación"
+  },
+  "9062": {
+    "name": "Bote"
+  },
+  "1583": {
+    "name": "Medio peheme"
+  },
+  "8518": {
+    "name": "Quemadura"
+  },
+  "2932": {
+    "name": "Traje de Adal"
+  },
+  "7257": {
+    "name": "Centinela"
+  },
+  "7078": {
+    "name": "Temporización"
+  },
+  "7081": {
+    "name": "Bloqueo"
+  },
+  "5248": {
+    "name": "Manejo: Escudo"
+  },
+  "9369": {
+    "name": "Puro Fuego"
+  },
+  "6932": {
+    "name": "Abandono"
+  },
+  "5448": {
+    "name": "Fuerza Hercúlea"
+  },
+  "7712": {
+    "name": "Locura"
+  },
+  "8366": {
+    "name": "Último Instante"
+  },
+  "7878": {
+    "name": "Caos"
+  },
+  "6042": {
+    "name": "Estupefacción"
+  },
+  "6016": {
+    "name": "Emboscada alejada"
+  },
+  "5078": {
+    "name": "Rompecarcasa"
+  },
+  "5080": {
+    "name": "Confianza"
+  },
+  "7076": {
+    "name": "Caparazón"
+  },
+  "6000": {
+    "name": "Teoría de la Materia"
+  },
+  "1613": {
+    "name": "Emblema de sadida"
+  },
+  "5982": {
+    "name": "Estragos"
+  },
+  "8389": {
+    "name": "Visión Intermedia"
+  },
+  "2515": {
+    "name": "Berserk 50%"
+  },
+  "7880": {
+    "name": "Compromiso"
+  },
+  "7252": {
+    "name": "Exceso II"
+  },
+  "6831": {
+    "name": "Último aliento"
+  },
+  "6328": {
+    "name": "Integridad"
+  },
+  "3416": {
+    "name": "Boost PA"
+  },
+  "1478": {
+    "name": "Insignia de bruja"
+  },
+  "6705": {
+    "name": "Furia"
+  },
+  "5986": {
+    "name": "Escapatoria"
+  },
+  "7855": {
+    "name": "Vuelta de Armadura"
+  },
+  "5994": {
+    "name": "Frenesí"
+  },
+  "6714": {
+    "name": "Apacible"
+  },
+  "6029": {
+    "name": "Muralla"
+  },
+  "5452": {
+    "name": "Aura de Llamas"
+  },
+  "6010": {
+    "name": "Visibilidad"
+  },
+  "7872": {
+    "name": "Contacto"
+  },
+  "2574": {
+    "name": "Recuperación 25%"
+  },
+  "3233": {
+    "name": "Emblema de zobal"
+  },
+  "6023": {
+    "name": "Soltura"
+  },
+  "7711": {
+    "name": "Arte del Escondite"
+  },
+  "5988": {
+    "name": "Tenacidad"
+  },
+  "7860": {
+    "name": "Agilidad Vital"
+  },
+  "1480": {
+    "name": "Insignia de Jacko"
+  },
+  "6823": {
+    "name": "Relaciones sociales"
+  },
+  "1617": {
+    "name": "Emblema de pandawa"
+  },
+  "7070": {
+    "name": "Pacto de Anathar II"
+  },
+  "5453": {
+    "name": "Guardia Levantada"
+  },
+  "9372": {
+    "name": "Influencia Púrpura"
+  },
+  "9074": {
+    "name": "Secreto Crítico"
+  },
+  "6038": {
+    "name": "Envoltorio Rocoso"
+  },
+  "7713": {
+    "name": "Caparagolpiza"
+  },
+  "6019": {
+    "name": "Barrera a Distancia"
+  },
+  "8380": {
+    "name": "Aplomo Natural"
+  },
+  "4960": {
+    "name": "Boost PM"
+  },
+  "7853": {
+    "name": "Caparazón Sanguinario"
+  },
+  "6833": {
+    "name": "Pie firme"
+  },
+  "7882": {
+    "name": "Desmesurado"
+  },
+  "6829": {
+    "name": "Manía"
+  },
+  "7877": {
+    "name": "Elementalismo"
+  },
+  "2413": {
+    "name": "Muralla 50%"
+  },
+  "6819": {
+    "name": "Contraataque"
+  },
+  "2411": {
+    "name": "Recuperación 50%"
+  },
+  "5991": {
+    "name": "Ligereza"
+  },
+  "5075": {
+    "name": "Medida"
+  },
+  "9066": {
+    "name": "Diagnóstico"
+  },
+  "5370": {
+    "name": "Pacto Wakfu"
+  },
+  "6928": {
+    "name": "Crítico técnico"
+  },
+  "6006": {
+    "name": "Guardado"
+  },
+  "6830": {
+    "name": "Naturaleza"
+  },
+  "2931": {
+    "name": "Traje de Paso"
+  },
+  "2573": {
+    "name": "Recuperación 75%"
+  },
+  "7862": {
+    "name": "Influjo Vital"
+  },
+  "7072": {
+    "name": "Pacto de Anathar IV"
+  },
+  "7859": {
+    "name": "Fuerza Ligera"
+  },
+  "6816": {
+    "name": "Arma incurable"
+  },
+  "6030": {
+    "name": "Ciclotimia"
+  },
+  "5446": {
+    "name": "Brutalidad"
+  },
+  "8519": {
+    "name": "Congelación"
+  },
+  "5976": {
+    "name": "Arma de Luz"
+  },
+  "1611": {
+    "name": "Emblema de zurcarák"
+  },
+  "2636": {
+    "name": "Transferencia Telúrica"
+  },
+  "7254": {
+    "name": "Lunático"
+  },
+  "1973": {
+    "name": "Traje de Wabbit"
+  },
+  "7874": {
+    "name": "Hipermétrope"
+  },
+  "7115": {
+    "name": "Ambición"
+  },
+  "8370": {
+    "name": "Calibrado"
+  }
+}

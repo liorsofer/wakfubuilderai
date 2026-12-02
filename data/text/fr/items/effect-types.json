@@ -1,0 +1,224 @@
+{
+  "1": {
+    "template": "Dommage [el0] : [#1]{[+3]? % des PV:}{[+3]?{[1=3]? max:{[2=3]? courants:{[3=3]? manquants:{[4=3]? max:{[5=3]? courants:{[6=3]? manquants:}}}}}}:}{[+3]?{[4<3]? du lanceur:{[7<3]? de la cible:}}:}{[-2]?{[0=2]? [ecnbi] [ecnbr]:}:}{[+2]?{[2=2]? [ecnbi]:}:}{[+2]?{[1=2]? [ecnbr]:}:}"
+  },
+  "20": {
+    "template": "[#charac HP] [#1] PV"
+  },
+  "21": {
+    "template": "[#charac HP] -[#1] Point{[>1]?s:} de Vie"
+  },
+  "24": {
+    "template": "Soin [el0] (Vol de vie) : [#1]{[-2]?{[0=2]? [ecnbi]:}:}"
+  },
+  "26": {
+    "template": "[#charac HEAL_IN_PERCENT] [#1] Maîtrise Soin"
+  },
+  "31": {
+    "template": "[#charac AP] [#1] PA"
+  },
+  "39": {
+    "template": "[#1]{[~2]?%:} [#3]"
+  },
+  "40": {
+    "template": "-[#1]{[~2]? %:} [#3]"
+  },
+  "41": {
+    "template": "[#charac MP] [#1] PM"
+  },
+  "56": {
+    "template": "[#charac AP] -[#1] PA max"
+  },
+  "57": {
+    "template": "[#charac MP] -[#1] PM max"
+  },
+  "71": {
+    "template": "[#charac RES_BACKSTAB] [#1] Résistance Dos"
+  },
+  "80": {
+    "template": "[#charac RES_IN_PERCENT] [#1] Résistance Élémentaire"
+  },
+  "82": {
+    "template": "[#charac RES_FIRE_PERCENT] [#1] Résistance Feu"
+  },
+  "83": {
+    "template": "[#charac RES_WATER_PERCENT] [#1] Résistance Eau"
+  },
+  "84": {
+    "template": "[#charac RES_EARTH_PERCENT] [#1] Résistance Terre"
+  },
+  "85": {
+    "template": "[#charac RES_AIR_PERCENT] [#1] Résistance Air"
+  },
+  "90": {
+    "template": "[#charac RES_IN_PERCENT] -[#1] Résistance élémentaire"
+  },
+  "96": {
+    "template": "[#charac RES_EARTH_PERCENT] -[#1] Résistance Terre"
+  },
+  "97": {
+    "template": "[#charac RES_FIRE_PERCENT] -[#1] Résistance Feu"
+  },
+  "98": {
+    "template": "[#charac RES_WATER_PERCENT] -[#1] Résistance Eau"
+  },
+  "100": {
+    "template": "[#charac RES_IN_PERCENT] -[#1] Résistance élémentaire"
+  },
+  "120": {
+    "template": "[#charac DMG_IN_PERCENT] [#1] Maîtrise Élémentaire"
+  },
+  "122": {
+    "template": "[#charac DMG_FIRE_PERCENT] [#1] Maîtrise Feu"
+  },
+  "123": {
+    "template": "[#charac DMG_EARTH_PERCENT] [#1] Maîtrise Terre"
+  },
+  "124": {
+    "template": "[#charac DMG_WATER_PERCENT] [#1] Maîtrise Eau"
+  },
+  "125": {
+    "template": "[#charac DMG_AIR_PERCENT] [#1] Maîtrise Air"
+  },
+  "130": {
+    "template": "[#charac DMG_IN_PERCENT] -[#1] Maîtrise Élémentaire"
+  },
+  "132": {
+    "template": "[#charac DMG_FIRE_PERCENT] -[#1] Maîtrise Feu"
+  },
+  "149": {
+    "template": "[#charac CRITICAL_BONUS] [#1] Maîtrise Critique"
+  },
+  "150": {
+    "template": "[#charac FEROCITY] [#1] % Coup critique"
+  },
+  "160": {
+    "template": "[#charac RANGE] [#1] Portée"
+  },
+  "161": {
+    "template": "[#charac RANGE] -[#1] Portée"
+  },
+  "162": {
+    "template": "[#charac PROSPECTION] [#1] Prospection"
+  },
+  "166": {
+    "template": "[#charac WISDOM] [#1] Sagesse"
+  },
+  "168": {
+    "template": "[#charac FEROCITY] -[#1] % Coup critique"
+  },
+  "171": {
+    "template": "[#charac INIT] [#1] Initiative"
+  },
+  "172": {
+    "template": "[#charac INIT] -[#1] Initiative"
+  },
+  "173": {
+    "template": "[#charac TACKLE] [#1] Tacle"
+  },
+  "174": {
+    "template": "[#charac TACKLE] -[#1] Tacle"
+  },
+  "175": {
+    "template": "[#charac DODGE] [#1] Esquive"
+  },
+  "176": {
+    "template": "[#charac DODGE] -[#1] Esquive"
+  },
+  "177": {
+    "template": "[#charac WILLPOWER] [#1] Volonté"
+  },
+  "180": {
+    "template": "[#charac BACKSTAB_BONUS] [#1] Maîtrise Dos"
+  },
+  "181": {
+    "template": "[#charac BACKSTAB_BONUS] -[#1] Maîtrise Dos"
+  },
+  "183": {
+    "template": "[#charac ARMOR_GIVEN] [#1] % Armure donnée"
+  },
+  "185": {
+    "template": "[#charac ARMOR_RECEIVED] [#1] % Armure reçue"
+  },
+  "191": {
+    "template": "[#charac WP] [#1] PW"
+  },
+  "192": {
+    "template": "[#charac WP] -[#1] PW max"
+  },
+  "193": {
+    "template": "[#charac WP] [#1] PW"
+  },
+  "304": {
+    "template": "[#1] {[99>3]?:{[0<3]?:{[~3]?([#3] %):}}}"
+  },
+  "330": {
+    "template": ""
+  },
+  "400": {
+    "template": ""
+  },
+  "843": {
+    "template": ""
+  },
+  "865": {
+    "template": ""
+  },
+  "875": {
+    "template": "[#charac BLOCK] [#1] % Parade"
+  },
+  "876": {
+    "template": "[#charac BLOCK] -[#1] % Parade"
+  },
+  "988": {
+    "template": "[#charac CRITICAL_RES] [#1] Résistance Critique"
+  },
+  "999": {
+    "template": ""
+  },
+  "1020": {
+    "template": ""
+  },
+  "1052": {
+    "template": "[#charac MELEE_DMG] [#1] Maîtrise Mêlée"
+  },
+  "1053": {
+    "template": "[#charac RANGED_DMG] [#1] Maîtrise Distance"
+  },
+  "1055": {
+    "template": "[#charac BERSERK_DMG] [#1] Maîtrise Berserk"
+  },
+  "1056": {
+    "template": "[#charac CRITICAL_BONUS] -[#1] Maîtrise Critique"
+  },
+  "1059": {
+    "template": "[#charac MELEE_DMG] -[#1] Maîtrise Mêlée"
+  },
+  "1060": {
+    "template": "[#charac RANGED_DMG] -[#1] Maîtrise Distance"
+  },
+  "1061": {
+    "template": "[#charac BERSERK_DMG] -[#1] Maîtrise Berserk"
+  },
+  "1062": {
+    "template": "[#charac CRITICAL_RES] -[#1] Résistance Critique"
+  },
+  "1063": {
+    "template": "[#charac RES_BACKSTAB] -[#1] Résistance Dos"
+  },
+  "1068": {
+    "template": "[#charac DMG_IN_PERCENT] {[~3]?[#1] Maîtrise [#3]:[#1] Maîtrise sur [#2] élément{[>2]?s:}}"
+  },
+  "1069": {
+    "template": "[#charac RES_IN_PERCENT] {[~3]?[#1] Résistance [#3]:[#1] Résistance sur [#2] élément{[>2]?s:}}"
+  },
+  "1083": {
+    "template": "Dommage [el6] : [#1]{[+3]? % des PV:}{[+3]?{[1=3]? max:{[2=3]? courants:{[3=3]? manquants:{[4=3]? max:{[5=3]? courants:{[6=3]? manquants:}}}}}}:}{[+3]?{[4<3]? du lanceur:{[7<3]? de la cible:}}:}{[-2]?{[0=2]? [ecnbi] [ecnbr]:}:}{[+2]?{[2=2]? [ecnbi]:}:}{[+2]?{[1=2]? [ecnbr]:}:}"
+  },
+  "1084": {
+    "template": "Soin [el6] : [#1]{[+3]? % des PV:}{[+3]?{[1=3]? max:{[2=3]? courants:{[3=3]? manquants:{[4=3]? max:{[5=3]? courants:{[6=3]? manquants:}}}}}}:}{[+3]?{[4<3]? du lanceur:{[7<3]? de la cible:}}:}{[-2]?{[0=2]? [ecnbi] [ecnbr]:}:}{[+2]?{[2=2]? [ecnbi]:}:}{[+2]?{[1=2]? [ecnbr]:}:}"
+  },
+  "2001": {
+    "template": "[#1] % Quantité Récolte{[~2]? en [#2]:}"
+  }
+}

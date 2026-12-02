@@ -1,0 +1,305 @@
+{
+  "class": "Huppermage",
+  "wiki": "https://wakfu.wiki.gg/wiki/Huppermage",
+  "pageLastEdited": "3 October 2026",
+  "latestVersionOnPage": "1.93",
+  "source": "wakfu.wiki.gg, read 29 Nov 2026. Damage values are min-max (level 1 - max spell level). Not checked in game.",
+  "checkedInGame": false,
+  "spells": [
+    {
+      "name": "Energy Flux",
+      "element": "fire",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Damage: 2-65. Tellu'rune: -20% Block (1 turn). Aqua'rune: ally 20% Critical Hit (1 turn). Aer'rune: area size 3"
+    },
+    {
+      "name": "Luminescent Disc",
+      "element": "fire",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Damage: 2-60. With exactly 3 runes: target takes 20% extra damage (2 turns); consumes all runes"
+    },
+    {
+      "name": "Light of Dawn",
+      "element": "fire",
+      "level": 21,
+      "cost": "2 AP, 50 QB",
+      "effect": "Damage: 2-65. Incan'rune: 20% damage weakness in the last rune's element (2 turns)"
+    },
+    {
+      "name": "Downpour",
+      "element": "water",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Enemy Damage: 2-55; ally Healing 4-30. Each cast repeats on previous targets"
+    },
+    {
+      "name": "Walloping",
+      "element": "water",
+      "level": 7,
+      "cost": "2 AP",
+      "effect": "Enemy Damage: 2-70; ally Healing 4-38. Aqua'rune: Transparent (1 turn)"
+    },
+    {
+      "name": "Vestige",
+      "element": "water",
+      "level": 23,
+      "cost": "2 AP, 50 QB",
+      "effect": "Enemy Damage: 2-70; ally Healing 4-38. Incan'rune: ally +20% damage; Tellu'rune: enemy -20% damage; Aer'rune: cross"
+    },
+    {
+      "name": "Rock Slide",
+      "element": "earth",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Damage: 2-65. Incan'rune: double removals; Aqua'rune: -1 AP; Aer'rune: -1 MP"
+    },
+    {
+      "name": "Rift",
+      "element": "earth",
+      "level": 9,
+      "cost": "2 AP",
+      "effect": "Enemy Damage: 2-60. Ally and caster 2-799 Armor (doubled with Tellu'rune)"
+    },
+    {
+      "name": "Backband",
+      "element": "earth",
+      "level": 25,
+      "cost": "2 AP, 50 QB",
+      "effect": "Damage: 2-60, -2 MP. Caster +10 Force of Will per rune"
+    },
+    {
+      "name": "Diurnal Butterflies",
+      "element": "air",
+      "level": null,
+      "cost": "2 AP",
+      "effect": "Damage: 2-65. Incan'rune: double moves; Aqua'rune: attract 1; Tellu'rune: push 1"
+    },
+    {
+      "name": "Dancing Shadows",
+      "element": "air",
+      "level": 11,
+      "cost": "2 AP",
+      "effect": "Damage: 2-60, teleports target 2 cells farther (4 with exactly 2 runes)"
+    },
+    {
+      "name": "Mirage",
+      "element": "air",
+      "level": 27,
+      "cost": "2 AP, 50 QB",
+      "effect": "Switch places, Damage: 2-60. Aer'rune: +3 min/max range"
+    },
+    {
+      "name": "Resonance",
+      "element": "light",
+      "level": 13,
+      "cost": "4 AP",
+      "effect": "Light Damage: 4-121. Incan'rune: cone; Tellu'rune: ignores Armor; Aer'rune: no line of sight"
+    },
+    {
+      "name": "Light Arrow",
+      "element": "light",
+      "level": 15,
+      "cost": "6 AP, 200 QB",
+      "effect": "Light Damage: 10-317. Last rune: Incan line 3; Aqua -1 AP; Tellu 5-158 on Armor; Aer push 2 (3-105 collision)"
+    },
+    {
+      "name": "Moonbeam",
+      "element": "light",
+      "level": 17,
+      "cost": "4 AP",
+      "effect": "Light Damage: 4-131 in a vertical line; spreads through a Wisp. Tellu'rune: steals 20% as Armor"
+    },
+    {
+      "name": "Shiny Orbs",
+      "element": "light",
+      "level": 19,
+      "cost": "3 AP, 100 QB",
+      "effect": "Twice: Light Damage 2-63 / Healing 5-35. Abundance +10 per rune"
+    },
+    {
+      "name": "Twilight Beam",
+      "element": "light",
+      "level": 29,
+      "cost": "4 AP",
+      "effect": "Light Damage: 4-131. Incan'rune: +0.5% damage per remaining QB%"
+    },
+    {
+      "name": "Glistening Tears",
+      "element": "light",
+      "level": 31,
+      "cost": "3 AP",
+      "effect": "Light Damage: 3-98 / Healing 6-53. Aqua'rune: caster heals 6-53"
+    },
+    {
+      "name": "Light Sword",
+      "element": "light",
+      "level": 33,
+      "cost": "2 AP, 100 QB",
+      "effect": "Twice: Light Damage 2-51 (2x1 cone). 30% health steal per rune"
+    },
+    {
+      "name": "Glistening Halo",
+      "element": "light",
+      "level": 35,
+      "cost": "2 AP, 50 QB",
+      "effect": "Mark (Lvl 3-98): on death or retarget, Light Damage 3-98 in size 3, chains to other halos"
+    },
+    {
+      "name": "Heart of Light",
+      "element": "neutral",
+      "level": null,
+      "cost": null,
+      "effect": "Heart (1 turn) of the last rune's element; converts best elemental mastery to that element (+20%)"
+    },
+    {
+      "name": "Will-o'-the-Wisp",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 AP",
+      "effect": "Places a Wisp saving the last rune; reclaiming it returns the rune and gives a random spell. Max 2"
+    },
+    {
+      "name": "Elemental Cycle",
+      "element": "neutral",
+      "level": null,
+      "cost": "1 AP, +50 QB per use this turn",
+      "effect": "Turns the last rune into its Nemesis rune, or generates it"
+    },
+    {
+      "name": "Solar Stronghold",
+      "element": "neutral",
+      "level": null,
+      "cost": "3 AP",
+      "effect": "Ally 100 Elemental Resistance; when hit and caster has 50+ QB: generates that element's rune for 50 QB"
+    },
+    {
+      "name": "Runic Overcharge",
+      "element": "neutral",
+      "level": 15,
+      "cost": "2 AP, 200 QB",
+      "effect": "Ally Healing 12-92, consumes all runes: Incan doubles; Aqua +1 AP; Tellu 40 Elemental Resistance; Aer +1 MP (1 turn)"
+    },
+    {
+      "name": "Wall of Energy",
+      "element": "neutral",
+      "level": 30,
+      "cost": "150 QB",
+      "effect": "Wall (1 turn) blocking line of sight; crossing it costs MP"
+    },
+    {
+      "name": "Visio Imperum",
+      "element": "neutral",
+      "level": 45,
+      "cost": "2 AP",
+      "effect": "Penalty by last rune: Incurable / Crumbly / Stabilized / ±3 range"
+    },
+    {
+      "name": "Principio Valere",
+      "element": "neutral",
+      "level": 60,
+      "cost": "2 AP",
+      "effect": "Movement by last rune: swap / to Wisp / across target / teleport"
+    },
+    {
+      "name": "Runification",
+      "element": "neutral",
+      "level": 90,
+      "cost": "50 QB per rune",
+      "effect": "+10% damage and +10% heals per rune (1 turn); halved on an ally"
+    }
+  ],
+  "passives": [
+    {
+      "name": "Dynamo",
+      "level": 10,
+      "effect": "Runes disappear at end of turn"
+    },
+    {
+      "name": "Antithesis",
+      "level": 10,
+      "effect": "Elemental Cycle consumes the last rune to gain the other runes; 2-turn recast"
+    },
+    {
+      "name": "Elemental Distension",
+      "level": 15,
+      "effect": "Under Heart of Light: matching spells +2 Range"
+    },
+    {
+      "name": "Light Link",
+      "level": 20,
+      "effect": "Summoning a Wisp swaps places with it"
+    },
+    {
+      "name": "Fullness",
+      "level": 25,
+      "effect": "Recovering a rune from a Wisp: Abundance +25 (only at max level)"
+    },
+    {
+      "name": "Universality",
+      "level": 30,
+      "effect": "End of turn per rune: Incan 15% damage, Aqua 15% heals, Tellu 75 Elemental Resistance, Aer 2 Range (1 turn); costs QB"
+    },
+    {
+      "name": "Sensextension",
+      "level": 35,
+      "effect": "Under Heart of Light, QB regeneration depends on the element"
+    },
+    {
+      "name": "Runic Profusion",
+      "level": 40,
+      "effect": "End of turn: Abundance +15 per rune; QB gains -20%"
+    },
+    {
+      "name": "Quadramental Absorption",
+      "level": 45,
+      "effect": "20 Force of Will; 20 QB per AP/MP/Range removal; -10% Light damage inflicted"
+    },
+    {
+      "name": "Elemental Refraction",
+      "level": 50,
+      "effect": "Heart of Light's element can change with elemental spells"
+    },
+    {
+      "name": "Soul Altruism",
+      "level": 55,
+      "effect": "Under Heart of Light: +15% heals, no Heart damage bonus; healing gives 30 QB"
+    },
+    {
+      "name": "New Breath",
+      "level": 60,
+      "effect": "Wisp +3 Range; recasting moves it; max 1 Wisp"
+    },
+    {
+      "name": "Soul Development",
+      "level": 65,
+      "effect": "Under Heart of Light: -100 resistance in the Heart element, +100 in all others; mastery +10% instead of 20%"
+    },
+    {
+      "name": "Pulsation",
+      "level": 70,
+      "effect": "Summoning a Wisp attracts aligned targets 2 cells; recovering it repels them"
+    },
+    {
+      "name": "Runic Save",
+      "level": 75,
+      "effect": "With exactly 1 rune, saves the other 3 onto the Wisp; Wisp once per turn"
+    },
+    {
+      "name": "Soul Initiative",
+      "level": 80,
+      "effect": "Heart of Light first in a turn: +2 AP; other elemental masteries set to 0"
+    },
+    {
+      "name": "Elemental Combination",
+      "level": 85,
+      "effect": "Nemesis rune via Elemental Cycle: Abundance +15; Abundance cap 60"
+    },
+    {
+      "name": "Runic Transcendence",
+      "level": 90,
+      "effect": "With all 4 runes QB gains doubled; otherwise halved"
+    }
+  ]
+}

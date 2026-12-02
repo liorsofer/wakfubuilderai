@@ -1,0 +1,33 @@
+{
+  "about": "How runes (enchantments, 'shards' in Ankama's files) work in builds. The rune list itself comes from Ankama's data: items with shardsParameters in data/game/items/items.json (color, double-bonus slots, value per level, item level needed per rune level). This file adds what that data doesn't say.",
+  "sources": [
+    "Ankama game data: items.json, shardsParameters (17 runes)",
+    "MethodWakfu, L'Enchantement: https://methodwakfu.com/optimisation/enchantement/ (max value per socket at rune level 11: Elemental Mastery 22, Melee/Critical/Rear Mastery 33, Life 88, resistances 27; level 11 needs item level 216)",
+    "Ankama devblog 2019 (old, max rune level 10): https://www.wakfu.com/en/mmorpg/news/devblog/tickets/1001290-devblog-enchantement"
+  ],
+  "valueRule": "Each rune has a label effect, then value formulas p0 + p1 x runeLevel: one for rune levels 1-5, one for 6-9, one for 10-11 (resistance runes have a single formula for all levels). Normal value = floor of that; a double slot gives 2 x normal. Checked in game (Melee, doubled): 2, 6, 8, 12, 14, 20, 30, 38, 48, 60, 66 for rune levels 1-11; resistance 27 / 54 at level 11. Rune level = highest level the item's level allows.",
+  "planning": {
+    "socketsPerItem": 4,
+    "colorsFree": true,
+    "note": "In game an item gets 1-4 sockets with random colors (white accepts any rune) and you reroll them. For planning, every item that can take runes is given 4 sockets of the colors the build needs.",
+    "whiteSocketsPerItem": 2,
+    "whiteNote": "White sockets take any rune and count as any color of a sublimation's pattern. The builder may use up to whiteSocketsPerItem white sockets on each item that carries a sublimation, so that item keeps its best (doubled) runes."
+  },
+  "positions": {
+    "0": "HEAD",
+    "3": "SHOULDERS",
+    "4": "NECK",
+    "5": "CHEST",
+    "7": "LEFT_HAND",
+    "8": "RIGHT_HAND",
+    "10": "BELT",
+    "12": "LEGS",
+    "13": "BACK",
+    "15": "FIRST_WEAPON",
+    "_note": "Ankama's equipment position numbers used in doubleBonusPosition. Checked against the devblog's 'doubled on' column for all 17 runes."
+  },
+  "removed": {
+    "27095": "Single-Target Mastery: Ankama marks it 'bonus to be updated'; no longer offered in game",
+    "27096": "Area Mastery: Ankama marks it 'bonus to be updated'; no longer offered in game"
+  }
+}

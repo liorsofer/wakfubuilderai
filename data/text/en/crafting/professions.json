@@ -1,0 +1,44 @@
+{
+  "40": {
+    "name": "Baker"
+  },
+  "64": {
+    "name": "Farmer"
+  },
+  "71": {
+    "name": "Lumberjack"
+  },
+  "72": {
+    "name": "Herbalist"
+  },
+  "73": {
+    "name": "Miner"
+  },
+  "74": {
+    "name": "Trapper"
+  },
+  "75": {
+    "name": "Fisherman"
+  },
+  "76": {
+    "name": "Chef"
+  },
+  "77": {
+    "name": "Armorer"
+  },
+  "78": {
+    "name": "Jeweler"
+  },
+  "79": {
+    "name": "Tailor"
+  },
+  "80": {
+    "name": "Leather Dealer"
+  },
+  "81": {
+    "name": "Handyman"
+  },
+  "83": {
+    "name": "Weapons Master"
+  }
+}
