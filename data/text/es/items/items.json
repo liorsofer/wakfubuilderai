@@ -33711,34 +33711,28 @@
     "description": "Permite desbloquear esta apariencia de equipable."
   },
   "33519": {
-    "name": "Pourtourbière",
-    "description": "Ce pourtour est spécialement conçu pour le sauvetage en zone marécageuse. Après avoir accroché une corde à l'une de ses ramifications, envoyez-le comme une bouée de sauvetage.",
-    "fallbackFrom": "fr"
+    "name": "Cinturbera",
+    "description": "Este aro está especialmente diseñado para el rescate en zonas pantanosas. Tras haber enganchado una cuerda a una de sus ramificaciones, lánzalo como un salvavidas."
   },
   "33520": {
-    "name": "Fractalisman",
-    "description": "Plus vous le regardez de près, plus vous le regardez de loin.",
-    "fallbackFrom": "fr"
+    "name": "Fractalismán",
+    "description": "Cuanto más de cerca lo miras, más de lejos lo ves."
   },
   "33521": {
-    "name": "Ramheaume",
-    "description": "Un outil indispensable pour vérifier le niveau du sol.",
-    "fallbackFrom": "fr"
+    "name": "Ramelmo",
+    "description": "Una herramienta indispensable para comprobar si el suelo está nivelado."
   },
   "33522": {
-    "name": "Bague fleurie",
-    "description": "Son doux parfum permet d'oublier la douleur des échardes qui s'enfoncent dans le doigt.",
-    "fallbackFrom": "fr"
+    "name": "Sortija florida",
+    "description": "Su dulce perfume te hará olvidar el dolor de las astillas que se clavan en el dedo."
   },
   "33523": {
-    "name": "Lunettes incognito",
-    "description": "- Toc toc ! \n\n- Qui est là ?\n\n- Peter.\n\n- Peter qui?\n\n- Peter Déhèrtéki",
-    "fallbackFrom": "fr"
+    "name": "Gafas incógnito",
+    "description": "- ¡Toc, toc! \n\n- ¿Quién es?\n\n- Kelly.\n\n- ¿Kelly?\n\n- ¡Qué l'importa!"
   },
   "33524": {
-    "name": "Ceintush",
-    "description": "Venue d'une île lointaine, la Ceintush a diverses propriétés magiques absolument incroyables. La plus impressionnante est, sans doute, de faire le tour de votre taille de façon parfaitement ajustée. C'est un peu plus gadget, mais la Ceintush peut aussi modifier la causalité des événements et intervenir sur les destins des aventuriers en proie à un funeste sort. Enfin, cette ceinture rend son porteur amical, souriant et de bon conseil.",
-    "fallbackFrom": "fr"
+    "name": "Cintush",
+    "description": "Proveniente de una isla lejana, el cintush cuenta con varias propiedades mágicas absolutamente increíbles. La más impresionante es, sin duda, la de dar la vuelta a tu cintura con un perfecto ajuste. Es un poco más artilugio, pero el cintush también puede modificar la causalidad de los acontecimientos e intervenir en los destinos de los aventureros asediados por un funesto destino. Por último, este cinturón hace que quien lo lleve sea amigable, sonriente y dé buenos consejos."
   },
   "33525": {
     "name": "Los zapatocones",
@@ -33781,44 +33775,36 @@
     "description": "Si lo utilizas como una bomba de baño, transformara tu bañera en pantano."
   },
   "33535": {
-    "name": "Casque de Freefleur",
-    "description": "Certaines choses dans l'univers sont incompatibles. En ce sens, et par respect pour la mode, évitez de porter ce casque avec un Torse Aillane.",
-    "fallbackFrom": "fr"
+    "name": "Casco de Freezétalo",
+    "description": "Ciertas cosas del universo son incompatibles. En este sentido, y por respeto a la moda, evita llevar este casco con una coraza Yayín."
   },
   "33536": {
-    "name": "Casque de Freefleur",
-    "description": "Certaines choses dans l'univers sont incompatibles. En ce sens, et par respect pour la mode, évitez de porter ce casque avec un Torse Aillane.",
-    "fallbackFrom": "fr"
+    "name": "Casco de Freezétalo",
+    "description": "Ciertas cosas del universo son incompatibles. En este sentido, y por respeto a la moda, evita llevar este casco con una coraza Yayín."
   },
   "33537": {
-    "name": "Pendentif Leuri",
-    "description": "Son éclat sans pareil fut obtenu en cristallisant une Fleur voluptueuse au détriment de son parfum.",
-    "fallbackFrom": "fr"
+    "name": "Colgante florigante",
+    "description": "Su brillo sin igual se obtuvo cristalizando una flor voluptuosa a costa de su perfume."
   },
   "33538": {
-    "name": "Pendentif Leuri",
-    "description": "Son éclat sans pareil fut obtenu en cristallisant une Fleur voluptueuse au détriment de son parfum.",
-    "fallbackFrom": "fr"
+    "name": "Colgante florigante",
+    "description": "Su brillo sin igual se obtuvo cristalizando una flor voluptuosa a costa de su perfume."
   },
   "33539": {
-    "name": "Bague vaseuse",
-    "description": "Comme les blagues vaseuses, elle est de mauvais goût.",
-    "fallbackFrom": "fr"
+    "name": "Sortija embarrada",
+    "description": "Como un mal chiste, cuanto más lo explicas, más te embarras."
   },
   "33540": {
-    "name": "Nénuture",
-    "description": "Une ceinture aussi mignonne que son nom !",
-    "fallbackFrom": "fr"
+    "name": "Cintenúfar",
+    "description": "¡Un cinturón tan bonito como su nombre!"
   },
   "33541": {
-    "name": "Épaulianes",
-    "description": "Telles des cheveux, leurs lianes ne cessent de pousser. Avec le temps, elles pourront aussi vous servir de cape.",
-    "fallbackFrom": "fr"
+    "name": "Hombrilianas",
+    "description": "Como si de cabellos se tratara, sus lianas no dejan de crecer. Con el tiempo, también podrán servirte de capa."
   },
   "33542": {
-    "name": "Voile Ibilis",
-    "description": "Vous avez beau la repasser encore et encore, elle semble toujours courbée.",
-    "fallbackFrom": "fr"
+    "name": "Velo íbilis",
+    "description": "Por mucho que se planche una y otra vez, siempre parece curvado."
   },
   "33543": {
     "name": "Cappalga",
@@ -33837,177 +33823,140 @@
     "description": "Estas hombreras se fabrican a partir de la madera de una criatura que se sentía terriblemente sola. Al ponértelas, sientes como se te llenan los ojos de lágrimas."
   },
   "33547": {
-    "name": "Pyrabottes",
-    "description": "Elles vous porteront jusqu'à l'Élysée.",
-    "fallbackFrom": "fr"
+    "name": "Pyrabotas",
+    "description": "Te llevarán hasta el Elíseo."
   },
   "33548": {
-    "name": "Ponchaud",
-    "description": "Il tient chaud, surtout sous les ponts.",
-    "fallbackFrom": "fr"
+    "name": "Ponchorno",
+    "description": "Mantiene el calor, especialmente bajo los puentes."
   },
   "33549": {
-    "name": "Sonicordon",
-    "description": "La vitesse conférée par cette ceinture est telle qu'il en devient difficile de vous suivre du regard avec des yeux normaux.",
-    "fallbackFrom": "fr"
+    "name": "Sonicordón",
+    "description": "La velocidad que confiere este cinturón es tal que a alguien con ojos normales le costará seguirte con la mirada."
   },
   "33550": {
-    "name": "Abulette",
-    "description": "Le bijoutier à l'origine de cette amulette était un véritable génie. Il a laissé derrière lui une minuscule gravure inscrite sur la pierre incrustée au centre de sa création. Essayez de la frotter pour en déchiffrer sa signification.",
-    "fallbackFrom": "fr"
+    "name": "Abuleto",
+    "description": "El joyero que creó este amuleto era un auténtico genio. Dejó tras de sí un diminuto grabado inscrito en la piedra incrustada en el centro de su creación. Intenta frotarlo para descifrar su significado."
   },
   "33551": {
-    "name": "Houppelande Arwine",
-    "description": "Le tissu qui compose cette houppelande est issu d'un Hominideux sociable, particulièrement avec ceux ayant un goût prononcé pour le naturalisme.",
-    "fallbackFrom": "fr"
+    "name": "Hopalanda Rwin",
+    "description": "El tejido que compone esta hopalanda procede de un hominídeo sociable, especialmente con aquellos que tienen un gusto pronunciado por pavonearse al natural."
   },
   "33552": {
-    "name": "Torse Aillane",
-    "description": "Ce torse est d'une résistance hors norme. Plus il encaisse de coups, plus il devient puissant. Lorsqu'il est sur le point de se briser, son pelage change de couleur et dévoile de nouvelles capacités.",
-    "fallbackFrom": "fr"
+    "name": "Coraza Yayín",
+    "description": "Este torso posee una resistencia fuera de lo común. Cuantos más golpes recibe, más poderoso se vuelve. Cuando está a punto de romperse, su pelaje cambia de color y revela nuevas capacidades."
   },
   "33553": {
-    "name": "Ceinturon Alter",
-    "description": "Son cristal possède un fort pouvoir convecteur parfait pour concentrer les rayons lumineux.",
-    "fallbackFrom": "fr"
+    "name": "Cinturón Quirk",
+    "description": "Su cristal posee un gran poder convector, perfecto para concentrar los rayos luminosos."
   },
   "33554": {
     "name": "Espejo de Calip",
     "description": "Este espejo de pura perfección refleja tanto y tan bien como Calip. El ingenioso aventurero también era conocido por ser un archivista excepcional, cuyo saber se reflejaba en todo el Mundo de los Doce. Su nivel de conocimiento solo era comparable a su desmesurada empatía, ya que Calip acudía de buen grado en ayuda de los aventureros que lo necesitaban. El espejo está hecho de tal manera que brilla con la luz exterior, pero no tiene luz en su interior. Al no poder mirarse a sí mismo, ignora que puede estar tan turbado."
   },
   "33555": {
-    "name": "Chevux Congue",
-    "description": "Une chevulure qui dédouble la force de celui qui la porte. Attention à ne pas devenir un guerrier espiègle.",
-    "fallbackFrom": "fr"
+    "name": "Pelukong",
+    "description": "Una cabellera que duplica la fuerza de quien la lleva. Cuidado con no convertirse en un guerrero bromista."
   },
   "33556": {
-    "name": "Chevux Congue",
-    "description": "Une chevulure qui dédouble la force de celui qui la porte. Attention à ne pas devenir un guerrier espiègle.",
-    "fallbackFrom": "fr"
+    "name": "Pelukong",
+    "description": "Una cabellera que duplica la fuerza de quien la lleva. Cuidado con no convertirse en un guerrero bromista."
   },
   "33557": {
-    "name": "Cape Umain",
-    "description": "Il arrive que la partie fourrure de cette cape se mette à bouger toute seule pour saisir des objets, un peu comme une troisième main. Peut-être qu'en l'améliorant un peu, vous pourriez obtenir une cape ambidextre.",
-    "fallbackFrom": "fr"
+    "name": "Capa Ypom",
+    "description": "A veces, la parte peluda de esta capa se mueve sola para manipular objetos, como si fuese una tercera mano. Tal vez, si la mejoras un poco, ostentarías una capa ambipompeada."
   },
   "33558": {
-    "name": "Cape Umain",
-    "description": "Il arrive que la partie fourrure de cette cape se mette à bouger toute seule pour saisir des objets, un peu comme une troisième main. Peut-être qu'en l'améliorant un peu, vous pourriez obtenir une cape ambidextre.",
-    "fallbackFrom": "fr"
+    "name": "Capa Ypom",
+    "description": "A veces, la parte peluda de esta capa se mueve sola para manipular objetos, como si fuese una tercera mano. Tal vez, si la mejoras un poco, ostentarías una capa ambipompeada."
   },
   "33559": {
-    "name": "Chaussures à Fiki",
-    "description": "Des chaussures qui donnent envie de remercier et d'écraser des bananes tout en chantant.",
-    "fallbackFrom": "fr"
+    "name": "Calzafrikis",
+    "description": "Unos zapatos que dan ganas de dar las gracias y aplastar plátanos mientras cantas."
   },
   "33560": {
-    "name": "Chaussures à Fiki",
-    "description": "Des chaussures qui donnent envie de remercier et d'écraser des bananes tout en chantant.",
-    "fallbackFrom": "fr"
+    "name": "Calzafrikis",
+    "description": "Unos zapatos que dan ganas de dar las gracias y aplastar plátanos mientras cantas."
   },
   "33561": {
-    "name": "Plastroi Louis",
-    "description": "Un plastron rouge comme une fleur rouge !",
-    "fallbackFrom": "fr"
+    "name": "Reilouiciente",
+    "description": "¡Una coraza roja como la flor roja!"
   },
   "33562": {
-    "name": "Plastroi Louis",
-    "description": "Un plastron rouge comme une fleur rouge !",
-    "fallbackFrom": "fr"
+    "name": "Reilouiciente",
+    "description": "¡Una coraza roja como la flor roja!"
   },
   "33563": {
-    "name": "Cordon Kécongue",
-    "description": "Une ceinture de sécurité à attacher en cas de tonneau.",
-    "fallbackFrom": "fr"
+    "name": "Cordón Quicón",
+    "description": "Abróchese el cinturón en caso de embotellamiento o embarrilamiento masivo."
   },
   "33564": {
-    "name": "Enmanneau",
-    "description": "Cet anneau renferme l'esprit d'un ancien roi Hominideux craint par les lenalds et les serpents.",
-    "fallbackFrom": "fr"
+    "name": "Enmanillo",
+    "description": "Este anillo encierra el espíritu de un antiguo rey hominídeo temido por los zollos y las serpientes."
   },
   "33565": {
-    "name": "Winst Heaume",
-    "description": "Un heaume capable de capter l'électricité statique et de vous rendre canon. Lors d'un affrontement, il fera ressortir la rage primordiale qui est en vous.",
-    "fallbackFrom": "fr"
+    "name": "Winstocado",
+    "description": "Un yelmo capaz de captar la electricidad estática y hacerte irresistible. En combate, sacará a relucir la ira primigenia que llevas dentro."
   },
   "33566": {
-    "name": "Winst Heaume",
-    "description": "Un heaume capable de capter l'électricité statique et de vous rendre canon. Lors d'un affrontement, il fera ressortir la rage primordiale qui est en vous.",
-    "fallbackFrom": "fr"
+    "name": "Winstocado",
+    "description": "Un yelmo capaz de captar la electricidad estática y hacerte irresistible. En combate, sacará a relucir la ira primigenia que llevas dentro."
   },
   "33567": {
-    "name": "Césarmulette",
-    "description": "Passée autour du cou de n'importe quelle créature, elle lui donne la capacité d'exprimer son refus : Non !",
-    "fallbackFrom": "fr"
+    "name": "Césarmuleto",
+    "description": "Se coloca alrededor del cuello de cualquier criatura para otorgarle la capacidad de expresar su negativa: \"¡No!\""
   },
   "33568": {
-    "name": "Césarmulette",
-    "description": "Passée autour du cou de n'importe quelle créature, elle lui donne la capacité d'exprimer son refus : Non !",
-    "fallbackFrom": "fr"
+    "name": "Césarmuleto",
+    "description": "Se coloca alrededor del cuello de cualquier criatura para otorgarle la capacidad de expresar su negativa: \"¡No!\""
   },
   "33569": {
-    "name": "Babouches",
-    "description": "Le meilleur moyen de les obtenir est de les chiper à quelqu'un d'autre.",
-    "fallbackFrom": "fr"
+    "name": "Babuchafús",
+    "description": "A los hominídeos conocerás, y lo mismo que ellos monearás. Tú, yo y las babuchafús."
   },
   "33570": {
-    "name": "Épaulettok",
-    "description": "Les doigts incrustés dans ses épaulettes sont très pratiques pour se balancer de branche en branche tout en poussant des cris stridents.",
-    "fallbackFrom": "fr"
+    "name": "Homterkas",
+    "description": "Los dedos incrustados en estas hombreras son perfectos para ir de rama en rama pegando berridos selváticos."
   },
   "33571": {
-    "name": "Anneau Jojojo",
-    "description": "L'anneau Jojojo est un anneau costaud pour complot à gros cerveau.",
-    "fallbackFrom": "fr"
+    "name": "Anillo Jojojo",
+    "description": "El anillo Jojojo es un anillo recio para maquinaciones de cerebros opulentos."
   },
   "33572": {
-    "name": "Cimedexterre",
-    "description": "Inerte durant la journée, cette arme ne révèle son véritable potentiel qu'une fois la nuit tombée.",
-    "fallbackFrom": "fr"
+    "name": "Cimidexterra",
+    "description": "Inerte durante el día, esta arma no revela su verdadero potencial hasta que cae la noche."
   },
   "33573": {
-    "name": "La Convectrice",
-    "description": "La légende raconte que cette amulette fut imaginée à partir d'une révélation obtenue après avoir heurté sa tête contre une chasse d'eau en voulant changer une horloge.",
-    "fallbackFrom": "fr"
+    "name": "El Condensador",
+    "description": "La leyenda cuenta que este amuleto nació de una revelación obtenida tras golpearse la cabeza contra la cisterna mientras intentaba colgar un reloj."
   },
   "33574": {
-    "name": "La Convectrice",
-    "description": "La légende raconte que cette amulette fut imaginée à partir d'une révélation obtenue après avoir heurté sa tête contre une chasse d'eau en voulant changer une horloge.",
-    "fallbackFrom": "fr"
+    "name": "El Condensador",
+    "description": "La leyenda cuenta que este amuleto nació de una revelación obtenida tras golpearse la cabeza contra la cisterna mientras intentaba colgar un reloj."
   },
   "33575": {
-    "name": "La Doudoune",
-    "description": "Plus personne n'osera vous traiter de mauviette !",
-    "fallbackFrom": "fr"
+    "name": "El chaleco plumífero",
+    "description": "¡Nadie volverá a atreverse a llamarte gallina!"
   },
   "33576": {
-    "name": "La Doudoune",
-    "description": "Plus personne n'osera vous traiter de mauviette !",
-    "fallbackFrom": "fr"
+    "name": "El chaleco plumífero",
+    "description": "¡Nadie volverá a atreverse a llamarte gallina!"
   },
   "33577": {
-    "name": "Cape de Doc",
-    "description": "Nom de Djaul !",
-    "fallbackFrom": "fr"
+    "name": "Capa de Doc",
+    "description": "¡En nombre de Djaul! ¿Qué es un gigawabbit?"
   },
   "33578": {
-    "name": "Épaulettes de Laure et Anne",
-    "description": "Atteignez la vitesse de la lumière : 88 mille à l'heure !",
-    "fallbackFrom": "fr"
+    "name": "Hombreras de Lore y Anne",
+    "description": "Alcanza la velocidad de la luz: ¡88 millas por hora!"
   },
   "33598": {
-    "name": "Archiemblème - Involucre",
-    "description": "¡Archiemblema, archigenial!",
-    "fallbackFrom": "fr"
+    "name": "Archiemblema - Involucro",
+    "description": "¡Archiemblema, archigenial!"
   },
   "33599": {
-    "name": "Archiemblème - Houtant l'orangé",
-    "description": "¡Archiemblema, archigenial!",
-    "fallbackFrom": "fr"
-  },
-  "33683": {
-    "name": "Amulette d'Elys",
-    "fallbackFrom": "fr"
+    "name": "Archiemblema - Anaranjután",
+    "description": "¡Archiemblema, archigenial!"
   },
   "33697": {
     "name": "Machete",
@@ -34025,7 +33974,7 @@
   },
   "33701": {
     "name": "Picomán",
-    "description": "Pica. Cava. Extrae tu cosecha. Déjate llevar: \"Hi-ho, hi-ho, marchemos al hogar\"."
+    "description": "Pica. Cava. Extrae tu cargamento. Déjate llevar: \"Hi-ho, hi-ho, marchemos al hogar\"."
   },
   "33702": {
     "name": "El buen pico",
@@ -34037,11 +33986,11 @@
   },
   "33704": {
     "name": "Caña de pescar de madera",
-    "description": "Una caña de madera es mejor que una de bambú, pesca más lejos... Pero no es de lo mejorcito, ¡que lo sepas!"
+    "description": "Una caña de pescar de madera es mejor que una de bambú: pesca más lejos... Eso sí, ¡sigue sin ser LA caña!"
   },
   "33705": {
     "name": "Caña Íbola",
-    "description": "Una caña de madera es mejor que una de bambú: pesca más lejos. Eso sí, ¡sigue sin ser LA caña!"
+    "description": "Una caña de pescar de madera es mejor que una de bambú: pesca más lejos... Eso sí, ¡sigue sin ser LA caña!"
   },
   "33706": {
     "name": "Guadaña",
@@ -34064,12 +34013,12 @@
     "description": "Cuentan que Panoramist utilizaba esta hoz para recolectar los pelos de su nariz. Lo que no cuentan es con qué se fabricó..."
   },
   "33711": {
-    "name": "Hoz Ayer",
-    "description": "Aunque parezca que esta hoz fue fabricada ayer, ¡ha llovido bastante desde entonces!"
+    "name": "Hozayerro",
+    "description": "Ha cometido muchos yerros, pero nadie diría que nació ayer."
   },
   "33712": {
     "name": "Hacha de madera",
-    "description": "Esta hacha casi no tiene filo, así que corta, pero tienes que darle fuerte..."
+    "description": "Te lo repetimos por enésima vez: \"machaca más de lo que corta...\""
   },
   "33713": {
     "name": "Hachilla del leñador",
@@ -34084,28 +34033,23 @@
     "description": "Es el disfraz perfecto para jugar al escondite en un pantano. Bueno, siempre y cuando se te dé bien el buceo en apnea."
   },
   "33717": {
-    "name": "Bague vaseuse",
-    "description": "Comme les blagues vaseuses, elle est de mauvais goût.",
-    "fallbackFrom": "fr"
+    "name": "Sortija embarrada",
+    "description": "Como un mal chiste, cuanto más lo explicas, más te embarras."
   },
   "33718": {
-    "name": "Pyrabottes",
-    "description": "Elles vous porteront jusqu'à l'Élysée.",
-    "fallbackFrom": "fr"
+    "name": "Pyrabotas",
+    "description": "Te llevarán hasta el Elíseo."
   },
   "33719": {
-    "name": "Cordon Kécongue",
-    "description": "Une ceinture de sécurité à attacher en cas de tonneau.",
-    "fallbackFrom": "fr"
+    "name": "Cordón Quicón",
+    "description": "Abróchese el cinturón en caso de embotellamiento o embarrilamiento masivo."
   },
   "33720": {
-    "name": "Cimedexterre",
-    "description": "Inerte durant la journée, cette arme ne révèle son véritable potentiel qu'une fois la nuit tombée.",
-    "fallbackFrom": "fr"
+    "name": "Cimidexterra",
+    "description": "Inerte durante el día, esta arma no revela su verdadero potencial hasta que cae la noche."
   },
   "33721": {
-    "name": "Cape de Doc",
-    "description": "Nom de Djaul !",
-    "fallbackFrom": "fr"
+    "name": "Capa de Doc",
+    "description": "¡En nombre de Djaul! ¿Qué es un gigawabbit?"
   }
 }

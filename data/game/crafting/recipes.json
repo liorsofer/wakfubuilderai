@@ -43622,5 +43622,61 @@
     "xpRatio": 16200,
     "isUpgrade": false,
     "upgradeItemId": 0
+  },
+  {
+    "id": 10254,
+    "categoryId": 81,
+    "level": 51,
+    "xpRatio": 450,
+    "isUpgrade": false,
+    "upgradeItemId": 0
+  },
+  {
+    "id": 10255,
+    "categoryId": 81,
+    "level": 51,
+    "xpRatio": 450,
+    "isUpgrade": false,
+    "upgradeItemId": 0
+  },
+  {
+    "id": 10256,
+    "categoryId": 81,
+    "level": 51,
+    "xpRatio": 3000,
+    "isUpgrade": false,
+    "upgradeItemId": 0
+  },
+  {
+    "id": 10257,
+    "categoryId": 81,
+    "level": 51,
+    "xpRatio": 3000,
+    "isUpgrade": false,
+    "upgradeItemId": 0
+  },
+  {
+    "id": 10258,
+    "categoryId": 80,
+    "level": 51,
+    "xpRatio": 450,
+    "isUpgrade": false,
+    "upgradeItemId": 0
+  },
+  {
+    "id": 10259,
+    "categoryId": 74,
+    "level": 51,
+    "xpRatio": 450,
+    "isUpgrade": false,
+    "upgradeItemId": 0
+  },
+  {
+    "id": 10260,
+    "categoryId": 76,
+    "level": 111,
+    "xpRatio": 300,
+    "isUpgrade": false,
+    "upgradeItemId": 0
   }
 ]

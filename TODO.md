@@ -37,6 +37,12 @@ Items marked **(you)** need you: game knowledge, files, or a decision.
 - [ ] **(you)** Send 2–3 builds you trust (Zenith or WakForge links) to use as tests
 - [ ] Tests: the solver should match or beat those builds
 
+## After each game update
+
+- [ ] **(you)** Run `python scripts/patch_notes.py`, then go through `docs/patch-notes.md` (it lists what may affect `data/manual/`)
+- [ ] **(you)** Run `python scripts/sync.py` when `patch_notes.py` says the game data is behind
+- [ ] From the first scan (1.89–1.94.1), still to apply: Sacrier passives that add Melee Mastery to Dodge / Lock and swap Melee and Distance Mastery (1.93), the Colossal epic (all Block becomes Critical Hit, 1.91), the 1.93 "Berserk" state (it lasts the whole turn once below 50% HP). Class spell pages in `data/manual/spells/` predate the reworks of Sram (1.91), Ecaflip, Masqueraider, Xelor, Huppermage (1.92), Pandawa, Rogue, Sacrier (1.93): they only feed the Library, not the builder
+
 ## Community data
 
 - [ ] **(you)** Run `python scripts/wakfuli_sublimations.py` (all levels 20–245) to fill `data/community/sublimation-popularity.json`, and again now and then to follow the meta (`--levels 245` refreshes one level)

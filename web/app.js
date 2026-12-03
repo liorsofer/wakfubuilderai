@@ -327,6 +327,9 @@ async function runSolve() {
     btn.disabled = false; $("#promptBtn").disabled = false;
   }
 }
+// pets and Lucky Charms are always counted at their max level, so their level is not shown
+const isPetItem = (it) => (it.slots || []).includes("PET");
+
 /* ---------- common sublimations (Wakfuli public builds): suggestions only, the player picks ---------- */
 async function loadPopular() {
   const key = `${state.form.char_class}:${state.form.level}`;
@@ -474,7 +477,7 @@ function renderDoll() {
       icon(it.gfx, t("slotNames")[slot]),
       el("div", { class: "slot-text" },
         el("div", { class: "slot-name" }, it.name),
-        el("div", { class: "slot-meta" }, `${t("slotNames")[slot]}, ${t("lvl")} ${it.level}${state.form.locked.includes(it.id) ? " 🔒" : ""}`),
+        el("div", { class: "slot-meta" }, `${t("slotNames")[slot]}${slot === "PET" ? "" : `, ${t("lvl")} ${it.level}`}${state.form.locked.includes(it.id) ? " 🔒" : ""}`),
         it.runes?.length ? runePips(it.runes) : null,
         subNote(it),
         (it.choices || []).some((c) => c.kind === "res" || c.n < 4) ? choicesNote(it) : null));
@@ -593,7 +596,7 @@ function openItem(it) {
   dlg.replaceChildren(...[
     el("div", { class: "card-head" }, icon(it.gfx), el("div", {},
       el("div", { class: "card-title" }, it.name),
-      el("div", { class: "card-meta" }, `${t("rarities")[it.rarity] || it.rarity}, ${t("lvl")} ${it.level}${it.twoHanded ? ", 2H" : ""}`))),
+      el("div", { class: "card-meta" }, `${t("rarities")[it.rarity] || it.rarity}${isPetItem(it) ? "" : `, ${t("lvl")} ${it.level}`}${it.twoHanded ? ", 2H" : ""}`))),
     el("ul", {}, ...statLines(it).map((l) => el("li", {}, l))),
     condNote(it),
     choicesNote(it),
@@ -844,7 +847,7 @@ function renderItemCards() {
   if (!f.rows.length) { cards.replaceChildren(el("p", { class: "empty-state" }, t("noItems"))); $("#itemMore").replaceChildren(); return; }
   cards.replaceChildren(...f.rows.map((it) => el("button", { class: `card r-${it.rarity}`, onclick: () => openItem(it) },
     el("div", { class: "card-head" }, icon(it.gfx), el("div", {}, el("div", { class: "card-title" }, it.name),
-      el("div", { class: "card-meta" }, `${t("rarities")[it.rarity] || it.rarity} ${(state.meta.itemTypes[it.type] || "").toLowerCase()}, ${t("lvl")} ${it.level}`))),
+      el("div", { class: "card-meta" }, `${t("rarities")[it.rarity] || it.rarity} ${(state.meta.itemTypes[it.type] || "").toLowerCase()}${isPetItem(it) ? "" : `, ${t("lvl")} ${it.level}`}`))),
     el("ul", {}, ...statLines(it).slice(0, 6).map((l) => el("li", {}, l))),
     condNote(it))));
   $("#itemMore").replaceChildren(f.rows.length < f.total

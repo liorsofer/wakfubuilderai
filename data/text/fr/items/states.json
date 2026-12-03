@@ -1,746 +1,238 @@
 {
-  "7870": {
-    "name": "Pétillance"
+  "7879": {
+    "name": "Abnégation"
   },
-  "2514": {
-    "name": "Vivacité 90 %"
-  },
-  "7714": {
-    "name": "Témérité"
-  },
-  "5252": {
-    "name": "Sang de la déchirure"
-  },
-  "5253": {
-    "name": "Wé"
+  "7874": {
+    "name": "Hypermétrope"
   },
   "6005": {
     "name": "Vélocité"
   },
-  "8784": {
-    "name": "Dofus Ébène"
+  "6705": {
+    "name": "Furie"
   },
-  "5216": {
-    "name": "Directives"
-  },
-  "9070": {
-    "name": "Sceau de Wakfu"
-  },
-  "5987": {
-    "name": "Détermination"
-  },
-  "7255": {
-    "name": "Contrôle de l'espace II"
-  },
-  "6007": {
-    "name": "Bonne action"
-  },
-  "8499": {
-    "name": "Brûlure secondaire"
-  },
-  "6926": {
-    "name": "Revigoration"
-  },
-  "6815": {
-    "name": "Wakfu Berserk"
-  },
-  "5985": {
-    "name": "Embuscade"
-  },
-  "1616": {
-    "name": "Emblème du Roublard"
-  },
-  "7722": {
-    "name": "Conservation"
-  },
-  "9373": {
-    "name": "Force pourpre"
-  },
-  "8375": {
-    "name": "Cuirasse singulière"
-  },
-  "6930": {
-    "name": "Critique tactique"
-  },
-  "8493": {
-    "name": "Balance critique"
-  },
-  "6026": {
-    "name": "Influence"
-  },
-  "6731": {
-    "name": "Dofus Turquoise"
-  },
-  "1609": {
-    "name": "Emblème du Cra"
-  },
-  "6033": {
-    "name": "Clameur"
-  },
-  "8381": {
-    "name": "Pétulance"
-  },
-  "5073": {
-    "name": "Inflexible"
-  },
-  "8387": {
-    "name": "Volonté indirecte"
-  },
-  "2848": {
-    "name": "Costume du Waterfestival"
-  },
-  "6022": {
-    "name": "Opiniâtreté"
-  },
-  "2513": {
-    "name": "Requinquage 33 %"
-  },
-  "7865": {
-    "name": "Interception"
-  },
-  "5984": {
-    "name": "Cicatrisation"
-  },
-  "6813": {
-    "name": "Retour enflammé"
-  },
-  "6014": {
-    "name": "Dérobade lente"
-  },
-  "8392": {
-    "name": "Sauvegarde du Wakfu"
-  },
-  "5444": {
-    "name": "Science du placement"
-  },
-  "1348": {
-    "name": "Etoi Eskeutula"
-  },
-  "8395": {
-    "name": "Valeur ajoutée"
-  },
-  "6331": {
-    "name": "Tolérance"
-  },
-  "8494": {
-    "name": "Consolation critique"
-  },
-  "9073": {
-    "name": "Châtiment"
-  },
-  "7867": {
-    "name": "Fuite"
-  },
-  "6032": {
-    "name": "Prospérité"
-  },
-  "6329": {
-    "name": "Loup Solitaire"
-  },
-  "5174": {
-    "name": "Alternance II"
-  },
-  "5989": {
-    "name": "Solidité"
-  },
-  "5077": {
-    "name": "Dénouement"
-  },
-  "5999": {
-    "name": "Dimensionnalité"
-  },
-  "6811": {
-    "name": "Arme solide"
-  },
-  "6037": {
-    "name": "Expert des Parades"
-  },
-  "6821": {
-    "name": "Expert des armes légères"
-  },
-  "6822": {
-    "name": "Arcanes"
-  },
-  "5249": {
-    "name": "Maniement : Dague"
-  },
-  "6008": {
-    "name": "Vivacité"
-  },
-  "6020": {
-    "name": "Barrière Mêlée"
-  },
-  "6706": {
-    "name": "Furie II"
-  },
-  "7861": {
-    "name": "Force vitale"
-  },
-  "8521": {
-    "name": "Ventilation"
-  },
-  "7088": {
-    "name": "Poids plume"
-  },
-  "6712": {
-    "name": "Renaissance"
-  },
-  "5082": {
-    "name": "Robuste"
-  },
-  "8508": {
-    "name": "Ventilation secondaire"
-  },
-  "8385": {
-    "name": "Mesure II"
-  },
-  "8400": {
-    "name": "Coque"
-  },
-  "7875": {
-    "name": "Distribution"
-  },
-  "8376": {
-    "name": "Calibrage II"
-  },
-  "8386": {
-    "name": "Volonté directe"
-  },
-  "6824": {
-    "name": "Retour vital"
+  "1284": {
+    "name": "Makabrano Ksion"
   },
   "6929": {
     "name": "Parade offensive"
   },
-  "6001": {
-    "name": "Retour PA"
+  "8389": {
+    "name": "Vision intermédiaire"
   },
-  "7879": {
-    "name": "Abnégation"
-  },
-  "7876": {
-    "name": "Constant II"
-  },
-  "7873": {
-    "name": "Face-à-face"
-  },
-  "6827": {
-    "name": "Longueur d'armure"
-  },
-  "6011": {
-    "name": "Ruine cyclique"
-  },
-  "7717": {
-    "name": "Folie vampirique"
-  },
-  "5175": {
-    "name": "Brise"
-  },
-  "8393": {
-    "name": "Bouclier dorsal"
-  },
-  "8367": {
-    "name": "Arrogance"
-  },
-  "8391": {
-    "name": "Bouclier critique"
-  },
-  "8490": {
-    "name": "Contrôle du temps"
-  },
-  "5443": {
-    "name": "Santé de fer"
-  },
-  "6036": {
-    "name": "Longueur"
-  },
-  "6031": {
-    "name": "Retour PM"
-  },
-  "5158": {
-    "name": "Maniement : Deux mains"
-  },
-  "8368": {
-    "name": "Modularité"
-  },
-  "9067": {
-    "name": "Sauvegarde critique"
-  },
-  "7079": {
-    "name": "Préparation critique"
-  },
-  "7106": {
-    "name": "Dofushu"
-  },
-  "1354": {
-    "name": "Aura de l'Amour"
-  },
-  "6017": {
-    "name": "Epines"
-  },
-  "9071": {
-    "name": "Parade unique"
-  },
-  "9370": {
-    "name": "Fureur pourpre"
-  },
-  "6826": {
-    "name": "Être sensible"
+  "6000": {
+    "name": "Théorie de la matière"
   },
   "7256": {
     "name": "Inflexibilité II"
   },
-  "8251": {
-    "name": "Dofus Ivoire"
-  },
-  "6002": {
-    "name": "Endurance"
-  },
-  "6842": {
-    "name": "Courage"
-  },
-  "7856": {
-    "name": "Profit"
-  },
-  "7075": {
-    "name": "Combat rapproché"
-  },
-  "7069": {
-    "name": "Pacte d'Anathar I"
-  },
-  "9364": {
-    "name": "Dofus Pourpre"
-  },
-  "1610": {
-    "name": "Emblème du Sacrieur"
-  },
-  "6708": {
-    "name": "Contrôle de l'espace"
-  },
-  "6817": {
-    "name": "Vol de Tacle"
-  },
-  "8399": {
-    "name": "Représailles"
-  },
-  "6828": {
-    "name": "Altruisme"
-  },
-  "6330": {
-    "name": "Secret de la vie"
-  },
-  "6004": {
-    "name": "Ecailles de Lune"
-  },
-  "8132": {
-    "name": "Apprêt"
-  },
-  "1619": {
-    "name": "Emblème d'Osamodas"
-  },
-  "5993": {
-    "name": "Réprobation"
-  },
-  "8374": {
-    "name": "Par-delà la barrière"
-  },
-  "4570": {
-    "name": "Dofus Prismatique",
-    "description": "Accorde +2 PA un tour sur deux"
-  },
-  "8388": {
-    "name": "Acribie"
-  },
-  "7077": {
-    "name": "Armure lourde"
-  },
-  "2570": {
-    "name": "Muraille 75 %"
-  },
-  "8498": {
-    "name": "Dernières résistances"
-  },
-  "2505": {
-    "name": "Fortification"
-  },
-  "5886": {
-    "name": "Eternité"
-  },
-  "9060": {
-    "name": "Apprêt secondaire"
-  },
-  "9072": {
-    "name": "Absolution"
-  },
-  "6711": {
-    "name": "Énergie ancestrale"
-  },
-  "6018": {
-    "name": "Esquive Berserk"
-  },
-  "9064": {
-    "name": "Jugement"
-  },
-  "7719": {
-    "name": "Accumulation"
-  },
-  "6009": {
-    "name": "Critique Berserk"
-  },
-  "8131": {
-    "name": "Allocentrisme"
-  },
-  "2572": {
-    "name": "Requinquage 66 %"
-  },
-  "2512": {
-    "name": "Rage"
-  },
-  "2064": {
-    "name": "Insigne des Mérydes"
-  },
-  "1621": {
-    "name": "Emblème du Sram"
-  },
   "7881": {
     "name": "Volonté de fer"
+  },
+  "2932": {
+    "name": "Costume d'Adale"
+  },
+  "7076": {
+    "name": "Carapace"
   },
   "8372": {
     "name": "Véhémence"
   },
-  "6933": {
-    "name": "Prétention"
+  "5252": {
+    "name": "Sang de la déchirure"
   },
-  "6034": {
-    "name": "Focalisation"
+  "8392": {
+    "name": "Sauvegarde du Wakfu"
   },
-  "7071": {
-    "name": "Pacte d'Anathar III"
+  "5452": {
+    "name": "Aura de flammes"
   },
-  "1612": {
-    "name": "Emblème d'Eniripsa"
-  },
-  "6834": {
-    "name": "Volte-face"
-  },
-  "6927": {
-    "name": "Précaution"
-  },
-  "1608": {
-    "name": "Emblème du Iop"
-  },
-  "8402": {
-    "name": "Rupture violente"
-  },
-  "5990": {
-    "name": "Fermeté"
-  },
-  "6931": {
-    "name": "Neutralité"
-  },
-  "7864": {
-    "name": "Evasion"
-  },
-  "8403": {
-    "name": "Rupture PA"
-  },
-  "6021": {
-    "name": "Persistance"
-  },
-  "6825": {
-    "name": "Destruction"
-  },
-  "6707": {
-    "name": "Pilier"
-  },
-  "6637": {
-    "name": "Retrait de PW"
-  },
-  "1614": {
-    "name": "Emblème du Xelor"
-  },
-  "5079": {
-    "name": "Alternance"
-  },
-  "8497": {
-    "name": "Dernier soin"
-  },
-  "8502": {
-    "name": "Gel secondaire"
-  },
-  "8383": {
-    "name": "Lourdeur involontaire"
+  "6007": {
+    "name": "Bonne action"
   },
   "1482": {
     "name": "Costume de Goule"
   },
-  "1620": {
-    "name": "Emblème du Steamer"
+  "6933": {
+    "name": "Prétention"
   },
-  "8520": {
-    "name": "Tellurisme"
+  "6004": {
+    "name": "Ecailles de Lune"
   },
-  "5992": {
-    "name": "Topologie"
+  "6036": {
+    "name": "Longueur"
   },
-  "5885": {
-    "name": "Inversion"
+  "6928": {
+    "name": "Critique technique"
   },
-  "8496": {
-    "name": "Dernière armure"
+  "7088": {
+    "name": "Poids plume"
   },
-  "5076": {
-    "name": "Précis"
+  "9369": {
+    "name": "Tout feu tout flamme"
   },
-  "8505": {
-    "name": "Tellurisme secondaire"
+  "7867": {
+    "name": "Fuite"
   },
-  "5983": {
-    "name": "Carnage"
+  "6709": {
+    "name": "Longévité"
   },
-  "6039": {
-    "name": "Influence lente"
+  "8374": {
+    "name": "Par-delà la barrière"
   },
-  "6027": {
-    "name": "Fureur"
-  },
-  "8390": {
-    "name": "Dérobade continue"
+  "8383": {
+    "name": "Lourdeur involontaire"
   },
   "8492": {
     "name": "Mesure III"
   },
-  "5081": {
-    "name": "Brasero"
-  },
-  "6024": {
-    "name": "Parade Berserk"
-  },
-  "6090": {
-    "name": "Cicatrisation"
-  },
-  "7073": {
-    "name": "Pacte d'Anathar V"
-  },
-  "5450": {
-    "name": "Stasification"
-  },
   "6013": {
     "name": "Ravage secondaire"
   },
-  "6041": {
-    "name": "Expert des Coups critiques"
+  "6930": {
+    "name": "Critique tactique"
   },
-  "2571": {
-    "name": "Berserk 75 %"
+  "2064": {
+    "name": "Insigne des Mérydes"
   },
-  "5445": {
-    "name": "Anatomie"
+  "5076": {
+    "name": "Précis"
   },
-  "6814": {
-    "name": "Influence du Wakfu"
-  },
-  "6818": {
-    "name": "Vol d'Esquive"
-  },
-  "1618": {
-    "name": "Emblème du Feca"
-  },
-  "8384": {
-    "name": "Pilier II"
-  },
-  "8382": {
-    "name": "Empressement"
-  },
-  "5074": {
-    "name": "Constant"
-  },
-  "6025": {
-    "name": "Puits de Vitalité"
-  },
-  "6709": {
-    "name": "Longévité"
+  "8367": {
+    "name": "Arrogance"
   },
   "751": {
     "name": "Enflammé",
     "description": "Lorsque vous commencez votre tour, les adversaires à votre corps à corps subissent des dégâts."
   },
-  "9077": {
-    "name": "Emblème de l'horloger V"
+  "7713": {
+    "name": "Tabass'Carapace"
   },
-  "7868": {
-    "name": "Interposition"
+  "1621": {
+    "name": "Emblème du Sram"
   },
-  "5250": {
-    "name": "Excès"
+  "6816": {
+    "name": "Arme incurable"
   },
-  "5449": {
-    "name": "Concentration élémentaire"
+  "1480": {
+    "name": "Insigne de Jacko"
   },
-  "7863": {
-    "name": "Influence paradoxale"
+  "6833": {
+    "name": "Pied ferme"
   },
-  "8489": {
-    "name": "Cuirasse singulière II"
+  "7255": {
+    "name": "Contrôle de l'espace II"
   },
-  "6812": {
-    "name": "Puissance brute"
+  "6813": {
+    "name": "Retour enflammé"
   },
-  "6012": {
-    "name": "Tacle Berserk"
+  "9370": {
+    "name": "Fureur pourpre"
   },
-  "1615": {
-    "name": "Emblème d'Enutrof"
+  "9372": {
+    "name": "Influence pourpre"
   },
-  "7258": {
-    "name": "Assimilation"
+  "1354": {
+    "name": "Aura de l'Amour"
   },
-  "9078": {
-    "name": "Emblème de l'horloger VI"
+  "7075": {
+    "name": "Combat rapproché"
   },
-  "5980": {
-    "name": "Ruine"
+  "6002": {
+    "name": "Endurance"
   },
-  "1284": {
-    "name": "Makabrano Ksion"
+  "7071": {
+    "name": "Pacte d'Anathar III"
   },
-  "8394": {
-    "name": "Propagation"
+  "5453": {
+    "name": "Garde Levée"
   },
-  "8398": {
-    "name": "Sanguinolence"
+  "5993": {
+    "name": "Réprobation"
   },
-  "6832": {
-    "name": "Main forte"
+  "6825": {
+    "name": "Destruction"
   },
-  "8379": {
-    "name": "Lunatique II"
+  "7877": {
+    "name": "Élémentalisme"
   },
-  "5981": {
-    "name": "Dévastation"
+  "5446": {
+    "name": "Brutalité"
   },
-  "9062": {
-    "name": "Élan"
-  },
-  "1583": {
-    "name": "Le demi pay aime"
-  },
-  "8518": {
-    "name": "Brûlure"
-  },
-  "2932": {
-    "name": "Costume d'Adale"
-  },
-  "7257": {
-    "name": "Sentinelle"
-  },
-  "7078": {
-    "name": "Temporisation"
-  },
-  "7081": {
-    "name": "Verrouillage"
-  },
-  "5248": {
-    "name": "Maniement : Bouclier"
-  },
-  "9369": {
-    "name": "Tout feu tout flamme"
-  },
-  "6932": {
-    "name": "Abandon"
-  },
-  "5448": {
-    "name": "Force herculéenne"
-  },
-  "7712": {
-    "name": "Folie"
-  },
-  "8366": {
-    "name": "Dernier instant"
-  },
-  "7878": {
-    "name": "Chaos"
-  },
-  "6042": {
-    "name": "Stupéfaction"
-  },
-  "6016": {
-    "name": "Embuscade écartée"
+  "7873": {
+    "name": "Face-à-face"
   },
   "5078": {
     "name": "Fracass'carcasse"
   },
-  "5080": {
-    "name": "Confiance"
-  },
-  "7076": {
-    "name": "Carapace"
-  },
-  "6000": {
-    "name": "Théorie de la matière"
-  },
-  "1613": {
-    "name": "Emblème du Sadida"
-  },
-  "5982": {
-    "name": "Ravage"
-  },
-  "8389": {
-    "name": "Vision intermédiaire"
-  },
-  "2515": {
-    "name": "Berserk 50 %"
-  },
-  "7880": {
-    "name": "Engagement"
-  },
-  "7252": {
-    "name": "Excès II"
-  },
-  "6831": {
-    "name": "Dernier souffle"
-  },
-  "6328": {
-    "name": "Intégrité"
-  },
-  "3416": {
-    "name": "Boost PA"
-  },
-  "1478": {
-    "name": "Insigne de Sorcier"
-  },
-  "6705": {
-    "name": "Furie"
-  },
   "5986": {
     "name": "Dérobade"
   },
-  "7855": {
-    "name": "Retour d'Armure"
+  "9071": {
+    "name": "Parade unique"
   },
-  "5994": {
-    "name": "Frénésie"
+  "9078": {
+    "name": "Emblème de l'horloger VI"
   },
-  "6714": {
-    "name": "Paisible"
+  "5080": {
+    "name": "Confiance"
   },
-  "6029": {
-    "name": "Muraille"
+  "1619": {
+    "name": "Emblème d'Osamodas"
   },
-  "5452": {
-    "name": "Aura de flammes"
+  "5992": {
+    "name": "Topologie"
   },
-  "6010": {
-    "name": "Visibilité"
+  "6828": {
+    "name": "Altruisme"
+  },
+  "6827": {
+    "name": "Longueur d'armure"
+  },
+  "7077": {
+    "name": "Armure lourde"
+  },
+  "8381": {
+    "name": "Pétulance"
+  },
+  "8387": {
+    "name": "Volonté indirecte"
+  },
+  "6014": {
+    "name": "Dérobade lente"
   },
   "7872": {
     "name": "Contact"
   },
-  "2574": {
-    "name": "Requinquage 25 %"
+  "6010": {
+    "name": "Visibilité"
   },
-  "3233": {
-    "name": "Emblème du Zobal"
+  "6019": {
+    "name": "Barrière Distance"
+  },
+  "6831": {
+    "name": "Dernier souffle"
+  },
+  "8393": {
+    "name": "Bouclier dorsal"
+  },
+  "5994": {
+    "name": "Frénésie"
+  },
+  "6037": {
+    "name": "Expert des Parades"
+  },
+  "8496": {
+    "name": "Dernière armure"
+  },
+  "7069": {
+    "name": "Pacte d'Anathar I"
+  },
+  "8395": {
+    "name": "Valeur ajoutée"
+  },
+  "1610": {
+    "name": "Emblème du Sacrieur"
   },
   "6023": {
     "name": "Aisance"
@@ -748,142 +240,650 @@
   "7711": {
     "name": "Art du cachement"
   },
-  "5988": {
-    "name": "Ténacité"
-  },
-  "7860": {
-    "name": "Agilité vitale"
-  },
-  "1480": {
-    "name": "Insigne de Jacko"
-  },
-  "6823": {
-    "name": "Relations sociales"
-  },
-  "1617": {
-    "name": "Emblème du Pandawa"
-  },
   "7070": {
     "name": "Pacte d'Anathar II"
   },
-  "5453": {
-    "name": "Garde Levée"
+  "8394": {
+    "name": "Propagation"
   },
-  "9372": {
-    "name": "Influence pourpre"
-  },
-  "9074": {
-    "name": "Secret critique"
-  },
-  "6038": {
-    "name": "Enveloppe rocheuse"
-  },
-  "7713": {
-    "name": "Tabass'Carapace"
-  },
-  "6019": {
-    "name": "Barrière Distance"
-  },
-  "8380": {
-    "name": "Aplomb naturel"
-  },
-  "4960": {
-    "name": "Boost PM"
-  },
-  "7853": {
-    "name": "Carapace sanguine"
-  },
-  "6833": {
-    "name": "Pied ferme"
-  },
-  "7882": {
-    "name": "Démesuré"
-  },
-  "6829": {
-    "name": "Manie"
-  },
-  "7877": {
-    "name": "Élémentalisme"
-  },
-  "2413": {
-    "name": "Muraille 50 %"
-  },
-  "6819": {
-    "name": "Contre-attaque"
-  },
-  "2411": {
-    "name": "Requinquage 50 %"
-  },
-  "5991": {
-    "name": "Légèreté"
-  },
-  "5075": {
-    "name": "Mesure"
-  },
-  "9066": {
-    "name": "Diagnostic"
-  },
-  "5370": {
-    "name": "Pacte Wakfu"
-  },
-  "6928": {
-    "name": "Critique technique"
-  },
-  "6006": {
-    "name": "Sauvegarde"
-  },
-  "6830": {
-    "name": "Nature"
+  "6331": {
+    "name": "Tolérance"
   },
   "2931": {
     "name": "Costume de Passage"
   },
-  "2573": {
-    "name": "Requinquage 75 %"
+  "7714": {
+    "name": "Témérité"
   },
   "7862": {
     "name": "Influence vitale"
   },
-  "7072": {
-    "name": "Pacte d'Anathar IV"
+  "8399": {
+    "name": "Représailles"
   },
-  "7859": {
-    "name": "Force légère"
+  "3233": {
+    "name": "Emblème du Zobal"
   },
-  "6816": {
-    "name": "Arme incurable"
+  "7865": {
+    "name": "Interception"
+  },
+  "8370": {
+    "name": "Calibrage"
+  },
+  "7073": {
+    "name": "Pacte d'Anathar V"
+  },
+  "6830": {
+    "name": "Nature"
+  },
+  "1615": {
+    "name": "Emblème d'Enutrof"
+  },
+  "7864": {
+    "name": "Evasion"
+  },
+  "6033": {
+    "name": "Clameur"
+  },
+  "6842": {
+    "name": "Courage"
+  },
+  "5989": {
+    "name": "Solidité"
+  },
+  "6637": {
+    "name": "Retrait de PW"
+  },
+  "6031": {
+    "name": "Retour PM"
+  },
+  "8388": {
+    "name": "Acribie"
+  },
+  "5370": {
+    "name": "Pacte Wakfu"
+  },
+  "7861": {
+    "name": "Force vitale"
+  },
+  "7106": {
+    "name": "Dofushu"
+  },
+  "5158": {
+    "name": "Maniement : Deux mains"
+  },
+  "6706": {
+    "name": "Furie II"
+  },
+  "6824": {
+    "name": "Retour vital"
+  },
+  "8520": {
+    "name": "Tellurisme"
+  },
+  "6025": {
+    "name": "Puits de Vitalité"
+  },
+  "5444": {
+    "name": "Science du placement"
+  },
+  "6024": {
+    "name": "Parade Berserk"
+  },
+  "6029": {
+    "name": "Muraille"
+  },
+  "9073": {
+    "name": "Châtiment"
+  },
+  "8497": {
+    "name": "Dernier soin"
+  },
+  "6016": {
+    "name": "Embuscade écartée"
+  },
+  "5082": {
+    "name": "Robuste"
+  },
+  "6027": {
+    "name": "Fureur"
+  },
+  "8502": {
+    "name": "Gel secondaire"
+  },
+  "8385": {
+    "name": "Mesure II"
+  },
+  "6712": {
+    "name": "Renaissance"
+  },
+  "6834": {
+    "name": "Volte-face"
+  },
+  "6041": {
+    "name": "Expert des Coups critiques"
+  },
+  "5250": {
+    "name": "Excès"
+  },
+  "7717": {
+    "name": "Folie vampirique"
+  },
+  "6039": {
+    "name": "Influence lente"
+  },
+  "1618": {
+    "name": "Emblème du Feca"
+  },
+  "6826": {
+    "name": "Être sensible"
   },
   "6030": {
     "name": "Cyclothymie"
   },
-  "5446": {
-    "name": "Brutalité"
+  "7258": {
+    "name": "Assimilation"
   },
-  "8519": {
-    "name": "Gel"
+  "7853": {
+    "name": "Carapace sanguine"
   },
-  "5976": {
-    "name": "Arme de Lumière"
+  "8382": {
+    "name": "Empressement"
   },
-  "1611": {
-    "name": "Emblème d'Ecaflip"
+  "8521": {
+    "name": "Ventilation"
   },
-  "2636": {
-    "name": "Transfert Tellurique"
+  "6008": {
+    "name": "Vivacité"
   },
-  "7254": {
-    "name": "Lunatique"
+  "5999": {
+    "name": "Dimensionnalité"
+  },
+  "5885": {
+    "name": "Inversion"
+  },
+  "7072": {
+    "name": "Pacte d'Anathar IV"
+  },
+  "1478": {
+    "name": "Insigne de Sorcier"
+  },
+  "8402": {
+    "name": "Rupture violente"
+  },
+  "7081": {
+    "name": "Verrouillage"
+  },
+  "5443": {
+    "name": "Santé de fer"
+  },
+  "5450": {
+    "name": "Stasification"
+  },
+  "8251": {
+    "name": "Dofus Ivoire"
+  },
+  "1609": {
+    "name": "Emblème du Cra"
+  },
+  "1613": {
+    "name": "Emblème du Sadida"
+  },
+  "6017": {
+    "name": "Epines"
+  },
+  "2411": {
+    "name": "Requinquage 50 %"
+  },
+  "6329": {
+    "name": "Loup Solitaire"
+  },
+  "1614": {
+    "name": "Emblème du Xelor"
+  },
+  "6018": {
+    "name": "Esquive Berserk"
+  },
+  "2505": {
+    "name": "Fortification"
+  },
+  "6090": {
+    "name": "Cicatrisation"
+  },
+  "8131": {
+    "name": "Allocentrisme"
+  },
+  "6832": {
+    "name": "Main forte"
+  },
+  "7860": {
+    "name": "Agilité vitale"
+  },
+  "8379": {
+    "name": "Lunatique II"
+  },
+  "6819": {
+    "name": "Contre-attaque"
+  },
+  "6020": {
+    "name": "Barrière Mêlée"
+  },
+  "8490": {
+    "name": "Contrôle du temps"
+  },
+  "8403": {
+    "name": "Rupture PA"
+  },
+  "4570": {
+    "name": "Dofus Prismatique",
+    "description": "Accorde +2 PA un tour sur deux"
+  },
+  "5079": {
+    "name": "Alternance"
+  },
+  "8505": {
+    "name": "Tellurisme secondaire"
+  },
+  "5249": {
+    "name": "Maniement : Dague"
+  },
+  "7868": {
+    "name": "Interposition"
+  },
+  "8499": {
+    "name": "Brûlure secondaire"
+  },
+  "1608": {
+    "name": "Emblème du Iop"
+  },
+  "9060": {
+    "name": "Apprêt secondaire"
+  },
+  "5988": {
+    "name": "Ténacité"
+  },
+  "5448": {
+    "name": "Force herculéenne"
+  },
+  "8784": {
+    "name": "Dofus Ébène"
+  },
+  "9373": {
+    "name": "Force pourpre"
+  },
+  "3416": {
+    "name": "Boost PA"
+  },
+  "6829": {
+    "name": "Manie"
+  },
+  "8493": {
+    "name": "Balance critique"
+  },
+  "1617": {
+    "name": "Emblème du Pandawa"
+  },
+  "2570": {
+    "name": "Muraille 75 %"
+  },
+  "1620": {
+    "name": "Emblème du Steamer"
+  },
+  "7870": {
+    "name": "Pétillance"
+  },
+  "6818": {
+    "name": "Vol d'Esquive"
+  },
+  "6714": {
+    "name": "Paisible"
+  },
+  "9067": {
+    "name": "Sauvegarde critique"
+  },
+  "6009": {
+    "name": "Critique Berserk"
+  },
+  "8132": {
+    "name": "Apprêt"
+  },
+  "6038": {
+    "name": "Enveloppe rocheuse"
+  },
+  "5073": {
+    "name": "Inflexible"
+  },
+  "6011": {
+    "name": "Ruine cyclique"
+  },
+  "5216": {
+    "name": "Directives"
+  },
+  "6708": {
+    "name": "Contrôle de l'espace"
+  },
+  "6034": {
+    "name": "Focalisation"
+  },
+  "7859": {
+    "name": "Force légère"
+  },
+  "7719": {
+    "name": "Accumulation"
+  },
+  "8386": {
+    "name": "Volonté directe"
+  },
+  "9070": {
+    "name": "Sceau de Wakfu"
+  },
+  "7876": {
+    "name": "Constant II"
+  },
+  "5987": {
+    "name": "Détermination"
   },
   "1973": {
     "name": "Costume de Wabbit"
   },
-  "7874": {
-    "name": "Hypermétrope"
+  "5981": {
+    "name": "Dévastation"
+  },
+  "7078": {
+    "name": "Temporisation"
+  },
+  "2513": {
+    "name": "Requinquage 33 %"
+  },
+  "8391": {
+    "name": "Bouclier critique"
+  },
+  "6815": {
+    "name": "Wakfu Berserk"
+  },
+  "8376": {
+    "name": "Calibrage II"
+  },
+  "6932": {
+    "name": "Abandon"
+  },
+  "2574": {
+    "name": "Requinquage 25 %"
+  },
+  "1611": {
+    "name": "Emblème d'Ecaflip"
+  },
+  "7880": {
+    "name": "Engagement"
+  },
+  "5984": {
+    "name": "Cicatrisation"
+  },
+  "7079": {
+    "name": "Préparation critique"
+  },
+  "6330": {
+    "name": "Secret de la vie"
+  },
+  "6001": {
+    "name": "Retour PA"
   },
   "7115": {
     "name": "Ambition"
   },
-  "8370": {
-    "name": "Calibrage"
+  "8398": {
+    "name": "Sanguinolence"
+  },
+  "8498": {
+    "name": "Dernières résistances"
+  },
+  "5980": {
+    "name": "Ruine"
+  },
+  "8494": {
+    "name": "Consolation critique"
+  },
+  "6006": {
+    "name": "Sauvegarde"
+  },
+  "2571": {
+    "name": "Berserk 75 %"
+  },
+  "6022": {
+    "name": "Opiniâtreté"
+  },
+  "6021": {
+    "name": "Persistance"
+  },
+  "7875": {
+    "name": "Distribution"
+  },
+  "6812": {
+    "name": "Puissance brute"
+  },
+  "2413": {
+    "name": "Muraille 50 %"
+  },
+  "6926": {
+    "name": "Revigoration"
+  },
+  "7252": {
+    "name": "Excès II"
+  },
+  "9364": {
+    "name": "Dofus Pourpre"
+  },
+  "6731": {
+    "name": "Dofus Turquoise"
+  },
+  "9072": {
+    "name": "Absolution"
+  },
+  "1612": {
+    "name": "Emblème d'Eniripsa"
+  },
+  "7257": {
+    "name": "Sentinelle"
+  },
+  "5449": {
+    "name": "Concentration élémentaire"
+  },
+  "5445": {
+    "name": "Anatomie"
+  },
+  "8518": {
+    "name": "Brûlure"
+  },
+  "6042": {
+    "name": "Stupéfaction"
+  },
+  "5077": {
+    "name": "Dénouement"
+  },
+  "1616": {
+    "name": "Emblème du Roublard"
+  },
+  "8384": {
+    "name": "Pilier II"
+  },
+  "6821": {
+    "name": "Expert des armes légères"
+  },
+  "5991": {
+    "name": "Légèreté"
+  },
+  "6814": {
+    "name": "Influence du Wakfu"
+  },
+  "5982": {
+    "name": "Ravage"
+  },
+  "8366": {
+    "name": "Dernier instant"
+  },
+  "6032": {
+    "name": "Prospérité"
+  },
+  "1348": {
+    "name": "Etoi Eskeutula"
+  },
+  "8519": {
+    "name": "Gel"
+  },
+  "6927": {
+    "name": "Précaution"
+  },
+  "5983": {
+    "name": "Carnage"
+  },
+  "6026": {
+    "name": "Influence"
+  },
+  "5253": {
+    "name": "Wé"
+  },
+  "2848": {
+    "name": "Costume du Waterfestival"
+  },
+  "5174": {
+    "name": "Alternance II"
+  },
+  "8508": {
+    "name": "Ventilation secondaire"
+  },
+  "4960": {
+    "name": "Boost PM"
+  },
+  "2514": {
+    "name": "Vivacité 90 %"
+  },
+  "9064": {
+    "name": "Jugement"
+  },
+  "7712": {
+    "name": "Folie"
+  },
+  "2636": {
+    "name": "Transfert Tellurique"
+  },
+  "5985": {
+    "name": "Embuscade"
+  },
+  "5175": {
+    "name": "Brise"
+  },
+  "7722": {
+    "name": "Conservation"
+  },
+  "5081": {
+    "name": "Brasero"
+  },
+  "8375": {
+    "name": "Cuirasse singulière"
+  },
+  "5074": {
+    "name": "Constant"
+  },
+  "8368": {
+    "name": "Modularité"
+  },
+  "6811": {
+    "name": "Arme solide"
+  },
+  "6823": {
+    "name": "Relations sociales"
+  },
+  "7855": {
+    "name": "Retour d'Armure"
+  },
+  "6822": {
+    "name": "Arcanes"
+  },
+  "7856": {
+    "name": "Profit"
+  },
+  "5976": {
+    "name": "Arme de Lumière"
+  },
+  "7863": {
+    "name": "Influence paradoxale"
+  },
+  "8400": {
+    "name": "Coque"
+  },
+  "6012": {
+    "name": "Tacle Berserk"
+  },
+  "6817": {
+    "name": "Vol de Tacle"
+  },
+  "8489": {
+    "name": "Cuirasse singulière II"
+  },
+  "9066": {
+    "name": "Diagnostic"
+  },
+  "9062": {
+    "name": "Élan"
+  },
+  "1583": {
+    "name": "Le demi pay aime"
+  },
+  "2512": {
+    "name": "Rage"
+  },
+  "6931": {
+    "name": "Neutralité"
+  },
+  "6711": {
+    "name": "Énergie ancestrale"
+  },
+  "7878": {
+    "name": "Chaos"
+  },
+  "9074": {
+    "name": "Secret critique"
+  },
+  "2515": {
+    "name": "Berserk 50 %"
+  },
+  "5075": {
+    "name": "Mesure"
+  },
+  "5248": {
+    "name": "Maniement : Bouclier"
+  },
+  "6328": {
+    "name": "Intégrité"
+  },
+  "9077": {
+    "name": "Emblème de l'horloger V"
+  },
+  "8380": {
+    "name": "Aplomb naturel"
+  },
+  "8390": {
+    "name": "Dérobade continue"
+  },
+  "5990": {
+    "name": "Fermeté"
+  },
+  "2572": {
+    "name": "Requinquage 66 %"
+  },
+  "7254": {
+    "name": "Lunatique"
+  },
+  "2573": {
+    "name": "Requinquage 75 %"
+  },
+  "7882": {
+    "name": "Démesuré"
+  },
+  "5886": {
+    "name": "Eternité"
+  },
+  "6707": {
+    "name": "Pilier"
   }
 }

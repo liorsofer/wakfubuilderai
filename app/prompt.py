@@ -448,22 +448,48 @@ def _item_name(item_id: int) -> str:
     return get_data().items[item_id].public()["name"]
 
 
+def _typo_distance(a: str, b: str) -> int:
+    """Edits between two words (insert, delete, change, swap two neighbours): 'stasifcation' -> 'satisfaction' is 3."""
+    d = [[i + j if i * j == 0 else 0 for j in range(len(b) + 1)] for i in range(len(a) + 1)]
+    for i in range(1, len(a) + 1):
+        for j in range(1, len(b) + 1):
+            d[i][j] = min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] != b[j - 1]))
+            if i > 1 and j > 1 and a[i - 1] == b[j - 2] and a[i - 2] == b[j - 1]:
+                d[i][j] = min(d[i][j], d[i - 2][j - 2] + 1)
+    return d[-1][-1]
+
+
+def _close(word: str, name_words: list[str]) -> bool:
+    """A typo of one of the name's words: short words must be exact, longer ones may have a few typos."""
+    if word in name_words:
+        return True
+    allowed = 3 if len(word) >= 10 else 2 if len(word) >= 7 else 1 if len(word) >= 5 else 0
+    return allowed > 0 and any(abs(len(w) - len(word)) <= allowed and _typo_distance(word, w) <= allowed for w in name_words)
+
+
 def find_item(phrase: str, level: int) -> int | None:
     """'clockmaker v' -> the id of 'Clockmaker V Emblem': every word of the phrase is a word of the name
-    (so 'v' never matches 'VI'); the fewest extra words wins, then the highest level up to the character's."""
-    words = re.findall(r"[a-z0-9'éèêàç-]+", phrase.lower())
+    (so 'v' never matches 'VI'); the fewest extra words wins, then the highest level up to the character's.
+    "(lvl 20)" in the phrase picks that item level. If no name matches exactly, typos are allowed
+    ('stasifcation ring' -> Satisfaction Ring)."""
+    text = phrase.lower()
+    want_level = _num(r"(?:lvl|level|lv)\.?\s*(\d{1,3})", text)
+    text = re.sub(r"\(?\s*(?:lvl|level|lv)\.?\s*\d{1,3}\s*\)?", " ", text)
+    words = re.findall(r"[a-z0-9'éèêàç-]+", text)
     if not words or not any(len(w) >= 4 for w in words):
         return None
-    best = None
-    for it in get_data().items.values():
-        if it.level > level:
-            continue
-        name = re.findall(r"[a-z0-9'éèêàç-]+", it.public()["name"].lower())
-        if all(w in name for w in words):
-            key = (-(len(name) - len(words)), it.level, it.rarity)
-            if best is None or key > best[0]:
-                best = (key, it.id)
-    return best[1] if best else None
+    items = [(it, re.findall(r"[a-z0-9'éèêàç-]+", it.public()["name"].lower()))
+             for it in get_data().items.values() if it.level <= level]
+    for exact in (True, False):
+        best = None
+        for it, name in items:
+            if all((w in name) if exact else _close(w, name) for w in words):
+                key = (it.level == want_level, -(len(name) - len(words)), it.level, it.rarity)
+                if best is None or key > best[0]:
+                    best = (key, it.id)
+        if best:
+            return best[1]
+    return None
 
 
 def _item_mentions(text: str, level: int) -> tuple[list[int], list[int]]:

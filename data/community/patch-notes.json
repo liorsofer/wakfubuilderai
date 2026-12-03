@@ -1,0 +1,15 @@
+{
+ "about": "Patch-note lines that may affect the builder's hand-written data. Made by scripts/patch_notes.py.",
+ "readAt": "2026-12-03",
+ "lastVersionRead": "1.94.1",
+ "gameData": "Our game data: 1.94.3.64. Ankama's current version: 1.94.3.65. Run `python scripts/sync.py` to update items and sublimations.",
+ "updates": [
+  {
+   "version": "1.94",
+   "title": "November 26, 2026: Update 1.94 - Bellaphones",
+   "url": "/en/mmorpg/news/patch-notes/1773153-bellaphones",
+   "lines": [],
+   "hotfixes": []
+  }
+ ]
+}

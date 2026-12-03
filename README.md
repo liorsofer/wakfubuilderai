@@ -43,6 +43,16 @@ Then:
 
 Not counted yet: runes, sublimation effects, conditional effects ("below 50% HP…"), pets and mounts. See `TODO.md`.
 
+## Keeping the data up to date
+
+| What | Where it comes from | How to refresh |
+|---|---|---|
+| Items, sublimations, recipes (game files) | Ankama's CDN | `python scripts/sync.py` |
+| Changes to the hand-written data (`data/manual/`) | [Official patch notes](https://www.wakfu.com/en/mmorpg/news/patch-notes) | `python scripts/patch_notes.py` |
+| Which sublimations players use | Wakfuli public builds | `python scripts/wakfuli_sublimations.py` |
+
+`scripts/patch_notes.py` reads every update and hotfix newer than its last run (first run: from 1.89), keeps the changelog lines that may affect the builder's hand-written data (class rules and passives, sublimation effects, item conditions, combat and characteristic rules), and writes them as a checklist to `docs/patch-notes.md`, with the files each line may affect. It also tells you when the game data is behind Ankama's current version, so you know to run `sync.py`. Options: `--since 1.85` to re-read older updates, `--all-lines` to keep every line.
+
 ## Community data: which sublimations players use
 
 `scripts/wakfuli_sublimations.py` reads the public builds on [Wakfuli](https://wakfuli.com/builder/public) (no account needed) and counts, per class and level, how many builds use each normal, epic and relic sublimation. The result goes to `data/community/sublimation-popularity.json`.

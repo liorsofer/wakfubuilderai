@@ -74960,6 +74960,16 @@
     }
   },
   {
+    "id": 31073,
+    "level": 127,
+    "rarity": 2,
+    "itemTypeId": 103,
+    "graphicParameters": {
+      "gfxId": 10331073,
+      "femaleGfxId": 10331073
+    }
+  },
+  {
     "id": 31074,
     "level": 136,
     "rarity": 3,
@@ -75007,6 +75017,16 @@
     "graphicParameters": {
       "gfxId": 12031076,
       "femaleGfxId": 12031076
+    }
+  },
+  {
+    "id": 31079,
+    "level": 126,
+    "rarity": 2,
+    "itemTypeId": 132,
+    "graphicParameters": {
+      "gfxId": 13231079,
+      "femaleGfxId": 13231079
     }
   },
   {
@@ -83380,6 +83400,16 @@
     }
   },
   {
+    "id": 33493,
+    "level": 51,
+    "rarity": 1,
+    "itemTypeId": 282,
+    "graphicParameters": {
+      "gfxId": 28233493,
+      "femaleGfxId": 28233493
+    }
+  },
+  {
     "id": 33495,
     "level": 51,
     "rarity": 1,
@@ -83407,6 +83437,16 @@
     "graphicParameters": {
       "gfxId": 53133497,
       "femaleGfxId": 53133497
+    }
+  },
+  {
+    "id": 33499,
+    "level": 51,
+    "rarity": 1,
+    "itemTypeId": 282,
+    "graphicParameters": {
+      "gfxId": 28233500,
+      "femaleGfxId": 28233500
     }
   },
   {
@@ -83786,7 +83826,7 @@
     "itemTypeId": 136,
     "graphicParameters": {
       "gfxId": 13633575,
-      "femaleGfxId": 34733576
+      "femaleGfxId": 34733575
     }
   },
   {

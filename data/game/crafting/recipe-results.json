@@ -32716,5 +32716,47 @@
     "productedItemId": 33721,
     "productOrder": 0,
     "productedItemQuantity": 1
+  },
+  {
+    "recipeId": 10254,
+    "productedItemId": 22479,
+    "productOrder": 0,
+    "productedItemQuantity": 1
+  },
+  {
+    "recipeId": 10255,
+    "productedItemId": 22479,
+    "productOrder": 0,
+    "productedItemQuantity": 1
+  },
+  {
+    "recipeId": 10256,
+    "productedItemId": 31011,
+    "productOrder": 0,
+    "productedItemQuantity": 1
+  },
+  {
+    "recipeId": 10257,
+    "productedItemId": 31011,
+    "productOrder": 0,
+    "productedItemQuantity": 1
+  },
+  {
+    "recipeId": 10258,
+    "productedItemId": 21040,
+    "productOrder": 0,
+    "productedItemQuantity": 1
+  },
+  {
+    "recipeId": 10259,
+    "productedItemId": 21627,
+    "productOrder": 0,
+    "productedItemQuantity": 1
+  },
+  {
+    "recipeId": 10260,
+    "productedItemId": 33057,
+    "productOrder": 0,
+    "productedItemQuantity": 1
   }
 ]

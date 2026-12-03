@@ -33711,34 +33711,28 @@
     "description": "Can be used to unlock this equipment skin."
   },
   "33519": {
-    "name": "Pourtourbière",
-    "description": "Ce pourtour est spécialement conçu pour le sauvetage en zone marécageuse. Après avoir accroché une corde à l'une de ses ramifications, envoyez-le comme une bouée de sauvetage.",
-    "fallbackFrom": "fr"
+    "name": "Boglife Belt",
+    "description": "This belt was specially designed for swamp rescue operations. Attach a rope to one of its loops, then throw it like a life preserver."
   },
   "33520": {
     "name": "Fractalisman",
-    "description": "Plus vous le regardez de près, plus vous le regardez de loin.",
-    "fallbackFrom": "fr"
+    "description": "The closer you look, the further you see."
   },
   "33521": {
-    "name": "Ramheaume",
-    "description": "Un outil indispensable pour vérifier le niveau du sol.",
-    "fallbackFrom": "fr"
+    "name": "Helm and Decker",
+    "description": "An essential tool for measuring the flatness of the ground."
   },
   "33522": {
-    "name": "Bague fleurie",
-    "description": "Son doux parfum permet d'oublier la douleur des échardes qui s'enfoncent dans le doigt.",
-    "fallbackFrom": "fr"
+    "name": "Flowery Ring",
+    "description": "Its delicate scent is a nice distraction from the razor-sharp thorns digging into your finger."
   },
   "33523": {
-    "name": "Lunettes incognito",
-    "description": "- Toc toc ! \n\n- Qui est là ?\n\n- Peter.\n\n- Peter qui?\n\n- Peter Déhèrtéki",
-    "fallbackFrom": "fr"
+    "name": "Incognito Glasses",
+    "description": "\"Knock knock!\" \n\n\"Who's there?\"\n\n\"Hooda.\"\n\n\"Hooda who?\"\n\n\"A famous adventurer, Hooda Hekkeryú!\""
   },
   "33524": {
-    "name": "Ceintush",
-    "description": "Venue d'une île lointaine, la Ceintush a diverses propriétés magiques absolument incroyables. La plus impressionnante est, sans doute, de faire le tour de votre taille de façon parfaitement ajustée. C'est un peu plus gadget, mais la Ceintush peut aussi modifier la causalité des événements et intervenir sur les destins des aventuriers en proie à un funeste sort. Enfin, cette ceinture rend son porteur amical, souriant et de bon conseil.",
-    "fallbackFrom": "fr"
+    "name": "Ushbelt",
+    "description": "Crafted on a faraway island, the Ushbelt has a number of truly incredible magical properties. The most impressive of these is surely its ability to fit perfectly to any wearer's waist. On the more technical side, the Ushbelt can also affect causal forces to change the course of fate for adventurers at risk of a miserable end. Last but not least, this belt makes its wearer friendly, cheerful, and resourceful."
   },
   "33525": {
     "name": "Slumpers",
@@ -33781,44 +33775,36 @@
     "description": "Use it as a bath bomb to turn your tub into a swamp."
   },
   "33535": {
-    "name": "Casque de Freefleur",
-    "description": "Certaines choses dans l'univers sont incompatibles. En ce sens, et par respect pour la mode, évitez de porter ce casque avec un Torse Aillane.",
-    "fallbackFrom": "fr"
+    "name": "Friezflower Helmet",
+    "description": "Some things in the universe are simply incompatible. That's why, even aside from the fashion aspect, you should avoid pairing this helmet with a Saiyastron."
   },
   "33536": {
-    "name": "Casque de Freefleur",
-    "description": "Certaines choses dans l'univers sont incompatibles. En ce sens, et par respect pour la mode, évitez de porter ce casque avec un Torse Aillane.",
-    "fallbackFrom": "fr"
+    "name": "Friezflower Helmet",
+    "description": "Some things in the universe are simply incompatible. That's why, even aside from the fashion aspect, you should avoid pairing this helmet with a Saiyastron."
   },
   "33537": {
-    "name": "Pendentif Leuri",
-    "description": "Son éclat sans pareil fut obtenu en cristallisant une Fleur voluptueuse au détriment de son parfum.",
-    "fallbackFrom": "fr"
+    "name": "Petal Pendant",
+    "description": "It gets its unparalleled shine from a crystallized voluptuous flower... at the cost of its delicate scent, unfortunately."
   },
   "33538": {
-    "name": "Pendentif Leuri",
-    "description": "Son éclat sans pareil fut obtenu en cristallisant une Fleur voluptueuse au détriment de son parfum.",
-    "fallbackFrom": "fr"
+    "name": "Petal Pendant",
+    "description": "It gets its unparalleled shine from a crystallized voluptuous flower... at the cost of its delicate scent, unfortunately."
   },
   "33539": {
-    "name": "Bague vaseuse",
-    "description": "Comme les blagues vaseuses, elle est de mauvais goût.",
-    "fallbackFrom": "fr"
+    "name": "Sludge Ring",
+    "description": "Sludge rings: not just for toilets anymore!"
   },
   "33540": {
-    "name": "Nénuture",
-    "description": "Une ceinture aussi mignonne que son nom !",
-    "fallbackFrom": "fr"
+    "name": "Lily Belt",
+    "description": "A belt that's every bit as beautiful as a flowering lily pad. But does it float the same?"
   },
   "33541": {
-    "name": "Épaulianes",
-    "description": "Telles des cheveux, leurs lianes ne cessent de pousser. Avec le temps, elles pourront aussi vous servir de cape.",
-    "fallbackFrom": "fr"
+    "name": "Vineswinger Epaulettes",
+    "description": "The vines on these epaulettes never stop growing. In time, they might develop into a full cape."
   },
   "33542": {
-    "name": "Voile Ibilis",
-    "description": "Vous avez beau la repasser encore et encore, elle semble toujours courbée.",
-    "fallbackFrom": "fr"
+    "name": "Convolvuveil",
+    "description": "No matter how much you iron it, it still looks curved."
   },
   "33543": {
     "name": "Kelp Cape",
@@ -33837,181 +33823,144 @@
     "description": "These epaulettes were made from the wood of a terribly lonely creature. Putting them on will bring tears to your eyes."
   },
   "33547": {
-    "name": "Pyrabottes",
-    "description": "Elles vous porteront jusqu'à l'Élysée.",
-    "fallbackFrom": "fr"
+    "name": "Pyraboots",
+    "description": "They'll take you straight to Elysium."
   },
   "33548": {
-    "name": "Ponchaud",
-    "description": "Il tient chaud, surtout sous les ponts.",
-    "fallbackFrom": "fr"
+    "name": "Ponchozy",
+    "description": "A cozy poncho. Obviously."
   },
   "33549": {
-    "name": "Sonicordon",
-    "description": "La vitesse conférée par cette ceinture est telle qu'il en devient difficile de vous suivre du regard avec des yeux normaux.",
-    "fallbackFrom": "fr"
+    "name": "Sonic Sash",
+    "description": "With this belt on, you'll be so fast that normal eyes won't be able to track you."
   },
   "33550": {
-    "name": "Abulette",
-    "description": "Le bijoutier à l'origine de cette amulette était un véritable génie. Il a laissé derrière lui une minuscule gravure inscrite sur la pierre incrustée au centre de sa création. Essayez de la frotter pour en déchiffrer sa signification.",
-    "fallbackFrom": "fr"
+    "name": "Abulet",
+    "description": "You could say that the jeweler who created this amulet was a real genius. He left a tiny engraving on the stone embedded in the center... Try rubbing it to discover its meaning."
   },
   "33551": {
-    "name": "Houppelande Arwine",
-    "description": "Le tissu qui compose cette houppelande est issu d'un Hominideux sociable, particulièrement avec ceux ayant un goût prononcé pour le naturalisme.",
-    "fallbackFrom": "fr"
+    "name": "Darwinogown",
+    "description": "This gown was woven from the fur of a friendly Hominidoid with a knack for the natural sciences."
   },
   "33552": {
-    "name": "Torse Aillane",
-    "description": "Ce torse est d'une résistance hors norme. Plus il encaisse de coups, plus il devient puissant. Lorsqu'il est sur le point de se briser, son pelage change de couleur et dévoile de nouvelles capacités.",
-    "fallbackFrom": "fr"
+    "name": "Saiyastron",
+    "description": "This plastron is extraordinarily tough. The more hits it takes, the more powerful it becomes. Just when it's about to break, its pelt changes color and reveals new abilities."
   },
   "33553": {
-    "name": "Ceinturon Alter",
-    "description": "Son cristal possède un fort pouvoir convecteur parfait pour concentrer les rayons lumineux.",
-    "fallbackFrom": "fr"
+    "name": "Quirk Belt",
+    "description": "Its crystal uses a powerful convective force to focus light rays."
   },
   "33554": {
     "name": "Calip Mirror",
     "description": "This flawless mirror is as brilliant and reflective as Calip himself. The ingenious adventurer was also known as an exceptional archivist whose knowledge was reflected throughout the World of Twelve. The depth of his knowledge was matched only by the breadth of his empathy, as Calip never hesitated to check in on adventurers in need. The mirror is made so that it shines from the light, but it has no light within it. Since it can't look at itself, it doesn't realize that its mood can be so cloudy."
   },
   "33555": {
-    "name": "Chevux Congue",
-    "description": "Une chevulure qui dédouble la force de celui qui la porte. Attention à ne pas devenir un guerrier espiègle.",
-    "fallbackFrom": "fr"
+    "name": "Wu Kong Wig",
+    "description": "A wig that instantly doubles its wearer's strength. Just be careful it doesn't turn you into a mischievous warrior."
   },
   "33556": {
-    "name": "Chevux Congue",
-    "description": "Une chevulure qui dédouble la force de celui qui la porte. Attention à ne pas devenir un guerrier espiègle.",
-    "fallbackFrom": "fr"
+    "name": "Wu Kong Wig",
+    "description": "A wig that instantly doubles its wearer's strength. Just be careful it doesn't turn you into a mischievous warrior."
   },
   "33557": {
-    "name": "Cape Umain",
-    "description": "Il arrive que la partie fourrure de cette cape se mette à bouger toute seule pour saisir des objets, un peu comme une troisième main. Peut-être qu'en l'améliorant un peu, vous pourriez obtenir une cape ambidextre.",
-    "fallbackFrom": "fr"
+    "name": "Caipom",
+    "description": "The fur part of this cape sometimes starts moving on its own to grab nearby items, a bit like a third hand. Maybe if you upgrade it, you can get an ambidextrous cape."
   },
   "33558": {
-    "name": "Cape Umain",
-    "description": "Il arrive que la partie fourrure de cette cape se mette à bouger toute seule pour saisir des objets, un peu comme une troisième main. Peut-être qu'en l'améliorant un peu, vous pourriez obtenir une cape ambidextre.",
-    "fallbackFrom": "fr"
+    "name": "Caipom",
+    "description": "The fur part of this cape sometimes starts moving on its own to grab nearby items, a bit like a third hand. Maybe if you upgrade it, you can get an ambidextrous cape."
   },
   "33559": {
-    "name": "Chaussures à Fiki",
-    "description": "Des chaussures qui donnent envie de remercier et d'écraser des bananes tout en chantant.",
-    "fallbackFrom": "fr"
+    "name": "Rafikicks",
+    "description": "These shoes give you a strange urge to gratefully mash bananas with a song in your heart."
   },
   "33560": {
-    "name": "Chaussures à Fiki",
-    "description": "Des chaussures qui donnent envie de remercier et d'écraser des bananes tout en chantant.",
-    "fallbackFrom": "fr"
+    "name": "Rafikicks",
+    "description": "These shoes give you a strange urge to gratefully mash bananas with a song in your heart."
   },
   "33561": {
-    "name": "Plastroi Louis",
-    "description": "Un plastron rouge comme une fleur rouge !",
-    "fallbackFrom": "fr"
+    "name": "King Louie Breastplate",
+    "description": "With this breastplate as red as any red flower, all the other adventures will wanna be like you!"
   },
   "33562": {
-    "name": "Plastroi Louis",
-    "description": "Un plastron rouge comme une fleur rouge !",
-    "fallbackFrom": "fr"
+    "name": "King Louie Breastplate",
+    "description": "With this breastplate as red as any red flower, all the other adventures will wanna be like you!"
   },
   "33563": {
-    "name": "Cordon Kécongue",
-    "description": "Une ceinture de sécurité à attacher en cas de tonneau.",
-    "fallbackFrom": "fr"
+    "name": "Donkey Cord",
+    "description": "Strap on this safety belt before your next barrel roll."
   },
   "33564": {
-    "name": "Enmanneau",
-    "description": "Cet anneau renferme l'esprit d'un ancien roi Hominideux craint par les lenalds et les serpents.",
-    "fallbackFrom": "fr"
+    "name": "Enma Ring",
+    "description": "This ring contains the spirit of an ancient Hominidoid king feared by Lenalds and snakes alike."
   },
   "33565": {
-    "name": "Winst Heaume",
-    "description": "Un heaume capable de capter l'électricité statique et de vous rendre canon. Lors d'un affrontement, il fera ressortir la rage primordiale qui est en vous.",
-    "fallbackFrom": "fr"
+    "name": "Winsthelm",
+    "description": "This helmet can capture static electricity and imbue you with ultimate power. In close combat, it will bring out your primal rage."
   },
   "33566": {
-    "name": "Winst Heaume",
-    "description": "Un heaume capable de capter l'électricité statique et de vous rendre canon. Lors d'un affrontement, il fera ressortir la rage primordiale qui est en vous.",
-    "fallbackFrom": "fr"
+    "name": "Winsthelm",
+    "description": "This helmet can capture static electricity and imbue you with ultimate power. In close combat, it will bring out your primal rage."
   },
   "33567": {
-    "name": "Césarmulette",
-    "description": "Passée autour du cou de n'importe quelle créature, elle lui donne la capacité d'exprimer son refus : Non !",
-    "fallbackFrom": "fr"
+    "name": "Caesarmulet",
+    "description": "Can be placed around any creature's neck to allow it to express its resistance: \"No!\""
   },
   "33568": {
-    "name": "Césarmulette",
-    "description": "Passée autour du cou de n'importe quelle créature, elle lui donne la capacité d'exprimer son refus : Non !",
-    "fallbackFrom": "fr"
+    "name": "Caesarmulet",
+    "description": "Can be placed around any creature's neck to allow it to express its resistance: \"No!\""
   },
   "33569": {
-    "name": "Babouches",
-    "description": "Le meilleur moyen de les obtenir est de les chiper à quelqu'un d'autre.",
-    "fallbackFrom": "fr"
+    "name": "Bootsies",
+    "description": "The best way to get them is to swipe them from someone else."
   },
   "33570": {
-    "name": "Épaulettok",
-    "description": "Les doigts incrustés dans ses épaulettes sont très pratiques pour se balancer de branche en branche tout en poussant des cris stridents.",
-    "fallbackFrom": "fr"
+    "name": "Terkepaulettes",
+    "description": "The fingers built into these epaulettes are very useful for swinging from branch to branch while howling wildly."
   },
   "33571": {
-    "name": "Anneau Jojojo",
-    "description": "L'anneau Jojojo est un anneau costaud pour complot à gros cerveau.",
-    "fallbackFrom": "fr"
+    "name": "Jojojo Ring",
+    "description": "The Jojojo ring's just the thing to go toe-to-toe in the ring."
   },
   "33572": {
-    "name": "Cimedexterre",
-    "description": "Inerte durant la journée, cette arme ne révèle son véritable potentiel qu'une fois la nuit tombée.",
-    "fallbackFrom": "fr"
+    "name": "Scimidexter",
+    "description": "Little more than a dusty museum piece by day, this weapon only reveals its true potential at night."
   },
   "33573": {
-    "name": "La Convectrice",
-    "description": "La légende raconte que cette amulette fut imaginée à partir d'une révélation obtenue après avoir heurté sa tête contre une chasse d'eau en voulant changer une horloge.",
-    "fallbackFrom": "fr"
+    "name": "The Capacitor",
+    "description": "Legend has it that this amulet's design was based on a vision triggered when the creator hit their head on a toilet tank while trying to fix a clock."
   },
   "33574": {
-    "name": "La Convectrice",
-    "description": "La légende raconte que cette amulette fut imaginée à partir d'une révélation obtenue après avoir heurté sa tête contre une chasse d'eau en voulant changer une horloge.",
-    "fallbackFrom": "fr"
+    "name": "The Capacitor",
+    "description": "Legend has it that this amulet's design was based on a vision triggered when the creator hit their head on a toilet tank while trying to fix a clock."
   },
   "33575": {
-    "name": "La Doudoune",
-    "description": "Plus personne n'osera vous traiter de mauviette !",
-    "fallbackFrom": "fr"
+    "name": "The Puffer",
+    "description": "Just let them try and call you chicken now!"
   },
   "33576": {
-    "name": "La Doudoune",
-    "description": "Plus personne n'osera vous traiter de mauviette !",
-    "fallbackFrom": "fr"
+    "name": "The Puffer",
+    "description": "Just let them try and call you chicken now!"
   },
   "33577": {
-    "name": "Cape de Doc",
-    "description": "Nom de Djaul !",
-    "fallbackFrom": "fr"
+    "name": "Doc Cape",
+    "description": "Great Djaul!"
   },
   "33578": {
-    "name": "Épaulettes de Laure et Anne",
-    "description": "Atteignez la vitesse de la lumière : 88 mille à l'heure !",
-    "fallbackFrom": "fr"
+    "name": "Delorry-Anne Epaulettes",
+    "description": "Battle at the speed of light: 88 miles an hour!"
   },
   "33598": {
-    "name": "Archiemblème - Involucre",
-    "description": "This archseal is the real archdeal!",
-    "fallbackFrom": "fr"
+    "name": "Archseal - Involucre",
+    "description": "This archseal is the real archdeal!"
   },
   "33599": {
-    "name": "Archiemblème - Houtant l'orangé",
-    "description": "This archseal is the real archdeal!",
-    "fallbackFrom": "fr"
-  },
-  "33683": {
-    "name": "Amulette d'Elys",
-    "fallbackFrom": "fr"
+    "name": "Archseal - Orange Utang",
+    "description": "This archseal is the real archdeal!"
   },
   "33697": {
     "name": "Cutlass",
-    "description": "This cutlass is actually a piece of Crackler that was found on the floor and decorated with rock art to make it appear more manly."
+    "description": "This cutlass is actually a piece of Crackler that was found on the ground and decorated with rock art to make it appear more manly."
   },
   "33698": {
     "name": "Coonan Cutlass"
@@ -34020,24 +33969,24 @@
     "name": "Upper Cutlass"
   },
   "33700": {
-    "name": "Pick",
-    "description": "Enutrof expressions have a unique simplicity... for example 'Make sure you bring a pick with you when you go digging.' Simple but true. Oh so true."
+    "name": "Pickaxe",
+    "description": "Enutrof expressions have a unique simplicity... like \"Make sure you bring a pick with you when you go digging.\" Simple but true. Oh so true."
   },
   "33701": {
     "name": "Goldigger's Pick",
-    "description": "Mine, pick, then, as you carry the fruits of your labor home, sing: \"Hi-ho, hi-ho, it's home from work we go!\""
+    "description": "Mine, pick, and then, as you carry the fruits of your labor home, sing: \"Heigh-ho, heigh-ho, it's home from work we go!\""
   },
   "33702": {
     "name": "The Right Pick",
-    "description": "Always ready at its owner's back for card games that aren't going in the right direction."
+    "description": "Always ready in its owner's back pocket for card games that aren't going in the right direction."
   },
   "33703": {
     "name": "Fishing Rod",
-    "description": "It bites? It doesn't? Ohh! A seashell!"
+    "description": "A bite? Not a bite? Ohh! I got a chefish!"
   },
   "33704": {
     "name": "Wooden Fishing Rod",
-    "description": "A fishing rod made of wood is better than one made of bamboo, it goes much further... It's still not the best, though, you know!"
+    "description": "A wooden rod is better than a bamboo one because it fishes further... You can do even better, though!"
   },
   "33705": {
     "name": "Hotte Rod",
@@ -34045,31 +33994,31 @@
   },
   "33706": {
     "name": "Scythe",
-    "description": "This scythe's handle is about as sturdy as a piece of paper. You should just about manage to harvest some Wheat with it."
+    "description": "This scythe's handle is about as sturdy as a piece of paper. You should just about manage to harvest some wheat with it."
   },
   "33707": {
     "name": "Broocefore Scythe",
-    "description": "Nice to scythe you, to scythe you nice! This scythe will allow you to collect A FEW more grains per harvest."
+    "description": "Nice to scythe you, to scythe you... nice! This scythe will allow you to collect A FEW more grains per harvest."
   },
   "33708": {
     "name": "Psilo Scythe",
-    "description": "Equipping this tool/weapon can lead to disturbing hallucinations, although some find it very pleasant and eye-opening."
+    "description": "Equipping this scythe can lead to disturbing hallucinations, although some find it very pleasant and eye-opening."
   },
   "33709": {
     "name": "Billhook",
-    "description": "A tool cleverly designed to...  Cut. Yes, but with two blades, for greater accuracy and closeness!"
+    "description": "A tool cleverly designed to... cut stuff. But with two blades, for improved accuracy and closeness!"
   },
   "33710": {
     "name": "Esk Billhook",
-    "description": "It is claimed that Getafiks used this billhook to harvest his own nasal hair. No one knows what he did with it..."
+    "description": "They say Getafiks used this billhook to harvest his own nasal hair. No one knows what he did with it..."
   },
   "33711": {
     "name": "Banana Billhook",
-    "description": "This Billhook was not created on a banana boat. Nor was it made yesterday!"
+    "description": "This billhook was not created on a banana boat. Try not to slip up around it."
   },
   "33712": {
     "name": "Wooden Hatchet",
-    "description": "About as sharp as a sack of wet mice, but just as heavy."
+    "description": "About as sharp as a sack of wet mice, and just as heavy."
   },
   "33713": {
     "name": "Lumberjack Hatchet",
@@ -34077,35 +34026,30 @@
   },
   "33714": {
     "name": "Toomoowook",
-    "description": "This ax's blade is so blunt that you couldn't cut wood with it properly if your life depended on it."
+    "description": "This ax's blade is so blunt that you couldn't cut wood with it if your life depended on it."
   },
   "33716": {
     "name": "Lotus Flower Hat",
     "description": "The perfect disguise for playing hide-and-seek in a swamp... as long as you can hold your breath long enough."
   },
   "33717": {
-    "name": "Bague vaseuse",
-    "description": "Comme les blagues vaseuses, elle est de mauvais goût.",
-    "fallbackFrom": "fr"
+    "name": "Sludge Ring",
+    "description": "Sludge rings: not just for toilets anymore!"
   },
   "33718": {
-    "name": "Pyrabottes",
-    "description": "Elles vous porteront jusqu'à l'Élysée.",
-    "fallbackFrom": "fr"
+    "name": "Pyraboots",
+    "description": "They'll take you straight to Elysium."
   },
   "33719": {
-    "name": "Cordon Kécongue",
-    "description": "Une ceinture de sécurité à attacher en cas de tonneau.",
-    "fallbackFrom": "fr"
+    "name": "Donkey Cord",
+    "description": "Strap on this safety belt before your next barrel roll."
   },
   "33720": {
-    "name": "Cimedexterre",
-    "description": "Inerte durant la journée, cette arme ne révèle son véritable potentiel qu'une fois la nuit tombée.",
-    "fallbackFrom": "fr"
+    "name": "Scimidexter",
+    "description": "Little more than a dusty museum piece by day, this weapon only reveals its true potential at night."
   },
   "33721": {
-    "name": "Cape de Doc",
-    "description": "Nom de Djaul !",
-    "fallbackFrom": "fr"
+    "name": "Doc Cape",
+    "description": "Great Djaul!"
   }
 }
